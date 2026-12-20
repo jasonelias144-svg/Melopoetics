@@ -1,0 +1,51 @@
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>The lower entry</title>
+        <respStmt>
+          <persName role="composer">J. S. Bach</persName>
+        </respStmt>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef keysig="1s" meter.count="6" meter.unit="8">
+            <staffGrp>
+              <staffDef n="1" lines="5" clef.shape="F" clef.line="4">
+                <instrDef midi.instrnum="46" midi.channel="1"/>
+              </staffDef>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="1" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <beam>
+                    <note xml:id="q0p0" pname="g" oct="3" dur="8"/>
+                    <note xml:id="q0p12" pname="a" oct="3" dur="16"/>
+                    <note xml:id="q0p18" pname="b" oct="3" dur="16"/>
+                    <note xml:id="q0p24" pname="c" oct="4" dur="16"/>
+                    <note xml:id="q0p30" pname="d" oct="4" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p36" pname="e" oct="4" dur="16"/>
+                    <note xml:id="q0p42" pname="d" oct="4" dur="16"/>
+                    <note xml:id="q0p48" pname="c" oct="4" dur="16"/>
+                    <note xml:id="q0p54" pname="d" oct="4" dur="16"/>
+                    <note xml:id="q0p60" pname="e" oct="4" dur="8"/>
+                  </beam>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="82"/>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

@@ -1,0 +1,312 @@
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Thread of silver</title>
+        <respStmt>
+          <persName role="composer">Codex (AI)</persName>
+        </respStmt>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef keysig="1s" meter.count="3" meter.unit="4">
+            <staffGrp symbol="bracket" bar.thru="true">
+              <staffDef n="1" lines="5" clef.shape="G" clef.line="2">
+                <label>S</label>
+                <labelAbbr>S</labelAbbr>
+                <instrDef midi.instrnum="46" midi.channel="1"/>
+              </staffDef>
+              <staffDef n="2" lines="5" clef.shape="G" clef.line="2">
+                <label>A</label>
+                <labelAbbr>A</labelAbbr>
+                <instrDef midi.instrnum="53" midi.channel="2"/>
+              </staffDef>
+              <staffDef n="3" lines="5" clef.shape="F" clef.line="4">
+                <label>B</label>
+                <labelAbbr>B</labelAbbr>
+                <instrDef midi.instrnum="73" midi.channel="3"/>
+              </staffDef>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="1" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <beam>
+                    <note xml:id="q0p0" pname="d" oct="5" dur="8"/>
+                    <note xml:id="q0p12" pname="e" oct="5" dur="16"/>
+                    <note xml:id="q0p18" pname="d" oct="5" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p24" pname="c" oct="5" dur="16"/>
+                    <note xml:id="q0p30" pname="b" oct="4" dur="16"/>
+                    <note xml:id="q0p36" pname="a" oct="4" dur="16"/>
+                    <note xml:id="q0p42" pname="g" oct="4" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p48" pname="a" oct="4" dur="16"/>
+                    <note xml:id="q0p54" pname="b" oct="4" dur="16"/>
+                    <note xml:id="q0p60" pname="c" oct="5" dur="16"/>
+                    <note xml:id="q0p66" pname="b" oct="4" dur="16"/>
+                  </beam>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p0" pname="b" oct="3" dur="4"/>
+                  <note xml:id="q1p24" pname="d" oct="4" dur="4"/>
+                  <note xml:id="q1p48" pname="g" oct="3" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p0" pname="g" oct="2" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="105"/>
+            </measure>
+            <measure n="2" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <beam>
+                    <note xml:id="q0p72" pname="a" oct="4" dur="8"/>
+                    <note xml:id="q0p84" pname="g" oct="4" dur="16"/>
+                    <note xml:id="q0p90" pname="a" oct="4" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p96" pname="b" oct="4" dur="16"/>
+                    <note xml:id="q0p102" pname="c" oct="5" dur="16"/>
+                    <note xml:id="q0p108" pname="d" oct="5" dur="16"/>
+                    <note xml:id="q0p114" pname="e" oct="5" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p120" pname="d" oct="5" dur="16"/>
+                    <note xml:id="q0p126" pname="c" oct="5" dur="16"/>
+                    <note xml:id="q0p132" pname="a" oct="4" dur="16"/>
+                    <note xml:id="q0p138" pname="f" oct="4" dur="16" accid.ges="s"/>
+                  </beam>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p72" pname="d" oct="4" dur="4"/>
+                  <note xml:id="q1p96" pname="a" oct="3" dur="4"/>
+                  <note xml:id="q1p120" pname="d" oct="4" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p72" pname="f" oct="2" dur="2" dots="1" accid.ges="s"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="106"/>
+            </measure>
+            <measure n="3" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <beam>
+                    <note xml:id="q0p144" pname="g" oct="4" dur="8"/>
+                    <note xml:id="q0p156" pname="a" oct="4" dur="16"/>
+                    <note xml:id="q0p162" pname="b" oct="4" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p168" pname="c" oct="5" dur="16"/>
+                    <note xml:id="q0p174" pname="d" oct="5" dur="16"/>
+                    <note xml:id="q0p180" pname="e" oct="5" dur="16"/>
+                    <note xml:id="q0p186" pname="d" oct="5" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p192" pname="c" oct="5" dur="16"/>
+                    <note xml:id="q0p198" pname="b" oct="4" dur="16"/>
+                    <note xml:id="q0p204" pname="a" oct="4" dur="16"/>
+                    <note xml:id="q0p210" pname="g" oct="4" dur="16"/>
+                  </beam>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p144" pname="b" oct="3" dur="4"/>
+                  <note xml:id="q1p168" pname="g" oct="3" dur="4"/>
+                  <note xml:id="q1p192" pname="b" oct="3" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p144" pname="e" oct="2" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="106"/>
+            </measure>
+            <measure n="4" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <beam>
+                    <note xml:id="q0p216" pname="d" oct="5" dur="8"/>
+                    <note xml:id="q0p228" pname="e" oct="5" dur="16"/>
+                    <note xml:id="q0p234" pname="f" oct="5" dur="16" accid.ges="s"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p240" pname="g" oct="5" dur="16"/>
+                    <note xml:id="q0p246" pname="f" oct="5" dur="16" accid.ges="s"/>
+                    <note xml:id="q0p252" pname="e" oct="5" dur="16"/>
+                    <note xml:id="q0p258" pname="d" oct="5" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p264" pname="c" oct="5" dur="16"/>
+                    <note xml:id="q0p270" pname="b" oct="4" dur="16"/>
+                    <note xml:id="q0p276" pname="a" oct="4" dur="16"/>
+                    <note xml:id="q0p282" pname="f" oct="4" dur="16" accid.ges="s"/>
+                  </beam>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p216" pname="a" oct="3" dur="4"/>
+                  <note xml:id="q1p240" pname="f" oct="3" dur="4" accid.ges="s"/>
+                  <note xml:id="q1p264" pname="d" oct="4" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p216" pname="d" oct="2" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="106"/>
+            </measure>
+            <measure n="5" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <beam>
+                    <note xml:id="q0p288" pname="b" oct="4" dur="8"/>
+                    <note xml:id="q0p300" pname="c" oct="5" dur="16"/>
+                    <note xml:id="q0p306" pname="b" oct="4" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p312" pname="a" oct="4" dur="16"/>
+                    <note xml:id="q0p318" pname="g" oct="4" dur="16"/>
+                    <note xml:id="q0p324" pname="b" oct="4" dur="16"/>
+                    <note xml:id="q0p330" pname="c" oct="5" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p336" pname="d" oct="5" dur="16"/>
+                    <note xml:id="q0p342" pname="e" oct="5" dur="16"/>
+                    <note xml:id="q0p348" pname="f" oct="5" dur="16" accid.ges="s"/>
+                    <note xml:id="q0p354" pname="g" oct="5" dur="16"/>
+                  </beam>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p288" pname="d" oct="4" dur="4"/>
+                  <note xml:id="q1p312" pname="g" oct="3" dur="4"/>
+                  <note xml:id="q1p336" pname="b" oct="3" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p288" pname="b" oct="2" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="110"/>
+            </measure>
+            <measure n="6" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <beam>
+                    <note xml:id="q0p360" pname="e" oct="5" dur="8"/>
+                    <note xml:id="q0p372" pname="f" oct="5" dur="16" accid.ges="s"/>
+                    <note xml:id="q0p378" pname="e" oct="5" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p384" pname="d" oct="5" dur="16"/>
+                    <note xml:id="q0p390" pname="c" oct="5" dur="16"/>
+                    <note xml:id="q0p396" pname="b" oct="4" dur="16"/>
+                    <note xml:id="q0p402" pname="a" oct="4" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p408" pname="g" oct="4" dur="16"/>
+                    <note xml:id="q0p414" pname="a" oct="4" dur="16"/>
+                    <note xml:id="q0p420" pname="b" oct="4" dur="16"/>
+                    <note xml:id="q0p426" pname="c" oct="5" dur="16"/>
+                  </beam>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p360" pname="c" oct="4" dur="4"/>
+                  <note xml:id="q1p384" pname="e" oct="4" dur="4"/>
+                  <note xml:id="q1p408" pname="c" oct="4" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p360" pname="c" oct="3" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="113"/>
+            </measure>
+            <measure n="7" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <beam>
+                    <note xml:id="q0p432" pname="a" oct="4" dur="8"/>
+                    <note xml:id="q0p444" pname="b" oct="4" dur="16"/>
+                    <note xml:id="q0p450" pname="a" oct="4" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p456" pname="g" oct="4" dur="16"/>
+                    <note xml:id="q0p462" pname="f" oct="4" dur="16" accid.ges="s"/>
+                    <note xml:id="q0p468" pname="a" oct="4" dur="16"/>
+                    <note xml:id="q0p474" pname="c" oct="5" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p480" pname="b" oct="4" dur="16"/>
+                    <note xml:id="q0p486" pname="a" oct="4" dur="16"/>
+                    <note xml:id="q0p492" pname="g" oct="4" dur="16"/>
+                    <note xml:id="q0p498" pname="f" oct="4" dur="16" accid.ges="s"/>
+                  </beam>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p432" pname="f" oct="3" dur="4" accid.ges="s"/>
+                  <note xml:id="q1p456" pname="c" oct="4" dur="4"/>
+                  <note xml:id="q1p480" pname="a" oct="3" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p432" pname="d" oct="3" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="104"/>
+            </measure>
+            <measure n="8" right="end">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="q0p504" pname="g" oct="4" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p504" pname="b" oct="3" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p504" pname="g" oct="2" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="86"/>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

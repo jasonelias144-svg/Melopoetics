@@ -1,7 +1,7 @@
 __pycache__/
 *.pyc
 node_modules/
-*.sqlite
-*.wav
-*.mid
+/packages/**/*.sqlite
+/packages/**/*.wav
+/packages/**/*.mid
 /packages/*/output/

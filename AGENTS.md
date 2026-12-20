@@ -27,6 +27,10 @@ handbook; they never loosen it.
   with the reason in `changed`, in the same pull request.
 - **No links to unauthorized copies of books.** Cite the book, edition and
   printed pages instead.
+- **The founder's grandfather is "Jason's grandfather".** Never his family
+  name for him (the founder, 2026-12-20), until he chooses a name of his own.
+  `tools/check_catalogue.py` scans the repository for it, and for private app
+  addresses and Drive links.
 - **Book II of the Well-Tempered Clavier stays out of development.** Do not use
   it to choose examples, set thresholds or tune a method. It is reserved for
   the independent test (docs/RESEARCH_PLAN.md).
