@@ -1,0 +1,222 @@
+{
+ "note": "Codex (AI) wrote these three packages in December 2026 and left them in the project Drive's Melopoetics folder. Each entry gives the file's source and its SHA-256 as copied here. Files taken from a zip have the same size as the loose copy of the same name in the Drive folder. tools/check_provenance.py checks every entry.",
+ "files": [
+  {
+   "path": "packages/figure-study/README.md",
+   "source": "20261220T0735Z-codex-Study-source-and-catalogue.zip (project Drive, Melopoetics, file 1mrKbjkZa4JMCRW-U0scOqq3kc5z6HQ8k)",
+   "source_path": "README.md",
+   "sha256": "fb610d3302e1936a703dede81a600bfc65290569a5e25b7f05ac16147488503f",
+   "changed": null
+  },
+  {
+   "path": "packages/figure-study/SOURCE.md",
+   "source": "20261220T0735Z-codex-Study-source-and-catalogue.zip (project Drive, Melopoetics, file 1mrKbjkZa4JMCRW-U0scOqq3kc5z6HQ8k)",
+   "source_path": "SOURCE.md",
+   "sha256": "116434ddc5809eeac1a104385bf6c3f41858887a2939e92c9278cb15122bbbbf",
+   "changed": null
+  },
+  {
+   "path": "packages/figure-study/examples/a-shore.json",
+   "source": "20261220T0735Z-codex-Study-source-and-catalogue.zip (project Drive, Melopoetics, file 1mrKbjkZa4JMCRW-U0scOqq3kc5z6HQ8k)",
+   "source_path": "examples/a-shore.json",
+   "sha256": "ec40b5dd5f88dd7ffa4d286669f1669619f9d55cae51dc4722c92e44c474374e",
+   "changed": null
+  },
+  {
+   "path": "packages/figure-study/examples/figures-71-78.json",
+   "source": "20261220T0735Z-codex-Study-source-and-catalogue.zip (project Drive, Melopoetics, file 1mrKbjkZa4JMCRW-U0scOqq3kc5z6HQ8k)",
+   "source_path": "examples/figures-71-78.json",
+   "sha256": "50dee6519e08bd317820b49c111515e064adb4f77e6895c35284da74cb6be6d5",
+   "changed": null
+  },
+  {
+   "path": "packages/figure-study/examples/pairs.json",
+   "source": "20261220T0735Z-codex-Study-source-and-catalogue.zip (project Drive, Melopoetics, file 1mrKbjkZa4JMCRW-U0scOqq3kc5z6HQ8k)",
+   "source_path": "examples/pairs.json",
+   "sha256": "9ecc7a21b4b3ab74ec023c701d99eb42cc08974e0c58c1dcc32e79974acb7ce0",
+   "changed": null
+  },
+  {
+   "path": "packages/figure-study/src/melopoetics/__init__.py",
+   "source": "20261220T0735Z-codex-Study-source-and-catalogue.zip (project Drive, Melopoetics, file 1mrKbjkZa4JMCRW-U0scOqq3kc5z6HQ8k)",
+   "source_path": "src/melopoetics/__init__.py",
+   "sha256": "13989cfb08a4f6057f5f2461f05d0d459c4a2b6ffc01427c89e4e165fe9f5131",
+   "changed": null
+  },
+  {
+   "path": "packages/figure-study/src/melopoetics/__main__.py",
+   "source": "20261220T0735Z-codex-Study-source-and-catalogue.zip (project Drive, Melopoetics, file 1mrKbjkZa4JMCRW-U0scOqq3kc5z6HQ8k)",
+   "source_path": "src/melopoetics/__main__.py",
+   "sha256": "263095db4ea04e54ca034ba95920a5941fd4422ea4753accb6d67f4be0b48899",
+   "changed": null
+  },
+  {
+   "path": "packages/figure-study/src/melopoetics/gestures.py",
+   "source": "20261220T0735Z-codex-Study-source-and-catalogue.zip (project Drive, Melopoetics, file 1mrKbjkZa4JMCRW-U0scOqq3kc5z6HQ8k)",
+   "source_path": "src/melopoetics/gestures.py",
+   "sha256": "142e17d77c647dbe71e65369f9a18e583981e0f40e853b720026c7c11d4da660",
+   "changed": null
+  },
+  {
+   "path": "packages/figure-study/src/melopoetics/square.py",
+   "source": "20261220T0735Z-codex-Study-source-and-catalogue.zip (project Drive, Melopoetics, file 1mrKbjkZa4JMCRW-U0scOqq3kc5z6HQ8k)",
+   "source_path": "src/melopoetics/square.py",
+   "sha256": "b0b18a4c125185c570d8315adf6b6c99a67943bb19323e0ab5257d480826b15a",
+   "changed": null
+  },
+  {
+   "path": "packages/figure-study/tests/test_voices.py",
+   "source": "20261220T0735Z-codex-Study-source-and-catalogue.zip (project Drive, Melopoetics, file 1mrKbjkZa4JMCRW-U0scOqq3kc5z6HQ8k)",
+   "source_path": "tests/test_voices.py",
+   "sha256": "c2a6b3f8b17dbab8668a7df159e93d9e1598df374b9009eef3a2e326b6857f57",
+   "changed": null
+  },
+  {
+   "path": "packages/instrument/examples/figures-79-84.json",
+   "source": "project Drive, Melopoetics, instrument examples folder, file 1HKzB5qmsTjMUpt_YDDAmwroWwrJNGcni",
+   "source_path": "examples/figures-79-84.json",
+   "sha256": "d415727dacce5d97f3ec64b05c3a1c61c86aea1fa93e2d8ef430d4abccce31d5",
+   "changed": null
+  },
+  {
+   "path": "packages/instrument/examples/pair-1.json",
+   "source": "project Drive, Melopoetics, instrument examples folder, file 1K9fakPLFJKKhjv_R0eQWMMmnFe-nGFK4",
+   "source_path": "examples/pair-1.json",
+   "sha256": "668e88d4ef4d1f91aaeb2beb83b7f6d4d9ca9dfd347554543dc218695a4c0ea7",
+   "changed": null
+  },
+  {
+   "path": "packages/instrument/examples/wave-scores.json",
+   "source": "project Drive, Melopoetics, instrument examples folder, file 1w4Vv4xHljeH3nsF44b-LgvRsZgDAsebW",
+   "source_path": "examples/wave-scores.json",
+   "sha256": "4902e8f058c4ed068e797c7c85fd99f2c3ad783e69704e6d2e1cb09be0ca7afe",
+   "changed": null
+  },
+  {
+   "path": "packages/instrument/instrument/README.md",
+   "source": "project Drive, Melopoetics, instrument folder, file 1TqPhklA_y06pnvtDo0GAU_j1YrRVBLkH",
+   "source_path": "instrument/README.md",
+   "sha256": "a72b381ddeeed9a86206354a2240740ce6f3dd433ae9520594545c4b9c119fe8",
+   "changed": null
+  },
+  {
+   "path": "packages/instrument/instrument/SOURCE.md",
+   "source": "project Drive, Melopoetics, instrument folder, file 1AzMbWECMovjelQeZv6nfmKqv8f2xeA41",
+   "source_path": "instrument/SOURCE.md",
+   "sha256": "d5e7c3222dfe57ba3e77bf6b079a06841ee67e79152e33264aa877f45321508b",
+   "changed": null
+  },
+  {
+   "path": "packages/instrument/instrument/index.html",
+   "source": "project Drive, Melopoetics, instrument folder, file 1svOtqbLWK8eeiRwwUtEmG5CuO4U0HeNR",
+   "source_path": "instrument/index.html",
+   "sha256": "9df412430aaf6aa51d2c92e1a2c2705ce5afaf54ce3fa23ea387665d6d951329",
+   "changed": null
+  },
+  {
+   "path": "packages/instrument/instrument/keys.css",
+   "source": "project Drive, Melopoetics, instrument folder, file 1jyb4dJ1NutFrb4Y81fzZON_WvecEoGAi",
+   "source_path": "instrument/keys.css",
+   "sha256": "b36ac314e738c281b6f5a5a386f57bc97ef60bafe72f5a3fbeec67eca9a5e9f1",
+   "changed": null
+  },
+  {
+   "path": "packages/instrument/instrument/keys.js",
+   "source": "project Drive, Melopoetics, instrument folder, file 1LWjQ4n8vGB2orPJ5QsBGcgopDJ67de03",
+   "source_path": "instrument/keys.js",
+   "sha256": "55b204a8e375669c2e7a0e6050cdd450c5fe2cc22371d07a3e944f41fb22af95",
+   "changed": null
+  },
+  {
+   "path": "packages/instrument/instrument/perform.cjs",
+   "source": "project Drive, Melopoetics, instrument folder, file 1QtfGas9mf6T8Jy91YQvPyA--G4-nSJBr",
+   "source_path": "instrument/perform.cjs",
+   "sha256": "248ab6aa508ba0361812f52f10dbef92cf05674066918580e66040b9422b97f8",
+   "changed": null
+  },
+  {
+   "path": "packages/instrument/instrument/reply.js",
+   "source": "project Drive, Melopoetics, instrument folder, file 1-KA65GWpTzArD6W0Fm5QNUnev2KYy8JW",
+   "source_path": "instrument/reply.js",
+   "sha256": "6902111221978437e6e0b08f35a888526515d8b8d3d271d2fea1cfbd41989242",
+   "changed": null
+  },
+  {
+   "path": "packages/instrument/instrument/test-ui.cjs",
+   "source": "project Drive, Melopoetics, instrument folder, file 1pUT7F8xtNbWV3oAIzy9Z5qR47hxKc_s_",
+   "source_path": "instrument/test-ui.cjs",
+   "sha256": "d9faad55df02c826f9b0fbab5b0e2df775cffcab3d7c5ccf9dcfd60981bb913f",
+   "changed": null
+  },
+  {
+   "path": "packages/instrument/instrument/test.cjs",
+   "source": "project Drive, Melopoetics, instrument folder, file 1tzcYH0FmsSn5WJSqDtWDH9M7Bg2jb6n-",
+   "source_path": "instrument/test.cjs",
+   "sha256": "8e198f1f8da82b9c1e79e1050f4ac4b3450753b2687af6177077598906a4ab52",
+   "changed": null
+  },
+  {
+   "path": "packages/instrument/instrument/voice.js",
+   "source": "project Drive, Melopoetics, instrument folder, file 1QM--WgXuGO1ierZfsfG0ZiGG0wDGqm2b",
+   "source_path": "instrument/voice.js",
+   "sha256": "2a36ec9f237e686e4faf084c1a537c7ffbf8c3a6c1f58d2e6624d095c7567aad",
+   "changed": null
+  },
+  {
+   "path": "packages/one-melody/examples/figures-85-89.json",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P)",
+   "source_path": "examples/figures-85-89.json",
+   "sha256": "8bf8765ac36eab143bf1130a602bf4f04e8343070ae49854af2a3aa81c05b503",
+   "changed": null
+  },
+  {
+   "path": "packages/one-melody/examples/ground-35.json",
+   "source": "project Drive, Melopoetics, 20261220T1003Z-codex-one-melody/examples, file 112wjNT99PMvENw78rk6_GAjE5OkRb0cY",
+   "source_path": "examples/ground-35.json",
+   "sha256": "12fefdc0892ca5788c89b376981f192372fd91cf71bb9df86c8d0e2ee649ead6",
+   "changed": null
+  },
+  {
+   "path": "packages/one-melody/ground/README.md",
+   "source": "project Drive, Melopoetics, 20261220T1003Z-codex-one-melody/ground, file 1sN_Zn_GoqJFpvUYF4MMvL_8DQDpWtSS-",
+   "source_path": "ground/README.md",
+   "sha256": "0ac3b4f513578018be33a8f7b522ccd579986a4c628937766424cae0e72e63b1",
+   "changed": null
+  },
+  {
+   "path": "packages/one-melody/ground/SOURCE.md",
+   "source": "project Drive, Melopoetics, 20261220T1003Z-codex-one-melody/ground, file 1p312wgmCFaGMQOT2HyQ33G349dzb5oqC",
+   "source_path": "ground/SOURCE.md",
+   "sha256": "9753470bf2620c4cbbf2b567703f1b05d138157c870c6cc02fe7ac3086b7877f",
+   "changed": null
+  },
+  {
+   "path": "packages/one-melody/ground/keep.js",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P)",
+   "source_path": "keep.js",
+   "sha256": "ae7e6659be97f55079bb92c88c51975332519174232d158e3724f612e15df80c",
+   "changed": null
+  },
+  {
+   "path": "packages/one-melody/ground/test.cjs",
+   "source": "project Drive, Melopoetics, 20261220T1003Z-codex-one-melody/ground, file 13W1UXI6eMB4-7Qm6r9q_FJaabr6MZyjz",
+   "source_path": "ground/test.cjs",
+   "sha256": "8057ff2f3e11e057ecb5fe2dea8c77826761dc7dd48da9d643b2bce034a8ffe7",
+   "changed": null
+  },
+  {
+   "path": "packages/one-melody/ground/try.cjs",
+   "source": "project Drive, Melopoetics, 20261220T1003Z-codex-one-melody/ground, file 14KBfL5oAoPRosAMP8nhRwb_w_iLMdrKe",
+   "source_path": "ground/try.cjs",
+   "sha256": "71e3f4345e7853c8f0a0be4b817f3bed153f48c4b6021f06c1c266dc6ad5a893",
+   "changed": null
+  },
+  {
+   "path": "packages/one-melody/ground/voice.js",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P)",
+   "source_path": "voice.js",
+   "sha256": "e6a079991b343b8adc127bd88bcccecd9b2f66d7d0c90f4fe122746cd97d1781",
+   "changed": null
+  }
+ ]
+}

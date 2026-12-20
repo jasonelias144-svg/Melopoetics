@@ -1,0 +1,441 @@
+[
+  {
+    "figure": 79,
+    "name": "Subsumptio",
+    "title": "A borrowed moment",
+    "start": 385,
+    "stop": 390,
+    "keys": "ABCD",
+    "question": "Which note does the little B belong to?",
+    "detail": "First sing C–D. Shorten C by an eighth and sing B in the time it frees. Now take E–C and make exactly the same cut in E. Again insert B. In both pairs the second long note arrives on time.",
+    "reading": "In C–B–D, B dips just below C before the leap. In E–B–C the same B reaches up for C. Bernhard gives the two gestures different names in the Tractatus.",
+    "rival": "B might sound like a single unchanging ornament if we attend only to its pitch and position in the bar.",
+    "limit": "Ask which pitch lies a step above B. It comes before B in one line and after B in the other. The name also depends on which treatise you open.",
+    "source": "https://eclass.uoa.gr/modules/document/file.php/MUSIC378/%5BDietrich_Bartel%5D_Musica_Poetica.pdf#page=200",
+    "aliases": [
+      "Quaesitio notae",
+      "Cercar della nota"
+    ],
+    "writers": [
+      {
+        "author": "Christoph Bernhard",
+        "work": "Tractatus compositionis augmentatus, p. 72",
+        "date": "17th century",
+        "start": 387,
+        "stop": 387,
+        "print": null,
+        "rule": "In an ascent by step, shorten the first note and append its lower neighbour.",
+        "use": "Decorate the departure.",
+        "caveat": "His preference is for two successive consonances."
+      },
+      {
+        "author": "Christoph Bernhard",
+        "work": "Tractatus compositionis augmentatus, p. 81",
+        "date": "17th century",
+        "start": 386,
+        "stop": 387,
+        "print": null,
+        "rule": "Borrow time from the preceding note to seek the next pitch from below.",
+        "use": "Approach the destination in the quaesitio notae.",
+        "caveat": "The author favours descending passages for this case."
+      },
+      {
+        "author": "Christoph Bernhard",
+        "work": "Ausführlicher Bericht vom Gebrauche der Con- und Dissonantien, p. 148",
+        "date": "17th century",
+        "start": 387,
+        "stop": 389,
+        "print": null,
+        "rule": "The lower addition may come before or after its principal note.",
+        "use": "Unite two positions under one term.",
+        "caveat": "This division differs from that in the Tractatus."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Praecepta der musicalischen Composition, p. 153",
+        "date": "1708",
+        "start": 389,
+        "stop": 389,
+        "print": null,
+        "rule": "Distinguish the lower addition at the beginning from the one at the end of a note.",
+        "use": "Relate musical timing to syllabic anticipation.",
+        "caveat": "The syllable and the note can have different places of arrival."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Musicalisches Lexicon, Cercar della nota",
+        "date": "1732",
+        "start": 389,
+        "stop": 389,
+        "print": null,
+        "rule": "Slip a gentle intermediary between notes a third apart.",
+        "use": "Compare the ornament with accentus.",
+        "caveat": "A passing pitch between thirds is another way to search."
+      }
+    ]
+  },
+  {
+    "figure": 80,
+    "name": "Suspensio",
+    "title": "Before we know the subject",
+    "start": 390,
+    "stop": 392,
+    "keys": "EF",
+    "question": "How long can the music play before we know what it is about?",
+    "detail": "E opens with the four notes of the wave. F moves that bar to the end. The other two bars remain in order. Time the arrival of D–F–A–G.",
+    "reading": "The last bar can make two apparently introductory bars sound purposeful in retrospect. For Scheibe a late solo entrance can tell us how to understand an entire introduction.",
+    "rival": "Having heard the wave before, we may recognize it by expectation alone. Someone meeting F first might take the opening bar for the subject.",
+    "limit": "To try the stronger test, give a first-time listener F alone. Ask what the piece seems to be about after each bar. An unfamiliar beginning by itself proves little.",
+    "source": "https://eclass.uoa.gr/modules/document/file.php/MUSIC378/%5BDietrich_Bartel%5D_Musica_Poetica.pdf#page=203",
+    "aliases": [],
+    "writers": [
+      {
+        "author": "Johann Christoph Gottsched",
+        "work": "Versuch einer critischen Dichtkunst, p. 334",
+        "date": "18th century",
+        "start": 391,
+        "stop": 391,
+        "print": null,
+        "rule": "Let the point emerge only after a circuitous opening.",
+        "use": "Hold the hearer’s attention.",
+        "caveat": "This is a rhetorical comparison."
+      },
+      {
+        "author": "Johann Adolph Scheibe",
+        "work": "Der critische Musicus, p. 694",
+        "date": "1745",
+        "start": 391,
+        "stop": 392,
+        "print": null,
+        "rule": "Allow an entering singer or soloist to disclose the design of an introduction.",
+        "use": "Organize a span of music around later recognition.",
+        "caveat": "A question about the key belongs to another discussion."
+      },
+      {
+        "author": "Johann Nikolaus Forkel",
+        "work": "Allgemeine Geschichte der Musik I, §114, p. 57",
+        "date": "1788",
+        "start": 392,
+        "stop": 392,
+        "print": "FK57",
+        "rule": "Take detours whose point comes into view at the end.",
+        "use": "Delay understanding of a musical sentence.",
+        "caveat": "He distinguishes hesitation from uncertainty."
+      }
+    ]
+  },
+  {
+    "figure": 81,
+    "name": "Suspiratio",
+    "title": "The part that nobody sings",
+    "start": 392,
+    "stop": 394,
+    "keys": "GH",
+    "question": "Can the hand make a rest that the ear cannot hear?",
+    "detail": "Printz starts with a long note followed by two short ones. Replace the first half of that long note with a rest. The remaining three notes are equal. At 75 beats a minute the newly vacant eighth lasts 400 milliseconds.",
+    "reading": "Kircher hears the breathing of a longing creature. Printz supplies a precise way to make space. The player can let the preceding sound drift into that space.",
+    "rival": "The opening rest can feel like an invitation to dance. The score alone does not specify a sigh, sorrow or longing.",
+    "limit": "Begin at bar 2 of H. Give the previous note a release of 30 ms, then 900 ms. The written rest stays put. Its acoustic boundary moves.",
+    "source": "https://eclass.uoa.gr/modules/document/file.php/MUSIC378/%5BDietrich_Bartel%5D_Musica_Poetica.pdf#page=204",
+    "aliases": [
+      "Stenasmus"
+    ],
+    "writers": [
+      {
+        "author": "Athanasius Kircher",
+        "work": "Musurgia universalis II, book VIII, pp. 144–145",
+        "date": "1650",
+        "start": 393,
+        "stop": 394,
+        "print": "K145",
+        "rule": "Short interruptions can suggest panting and longing.",
+        "use": "Hear broken breathing in the image of a deer seeking water.",
+        "caveat": "His ascending gradation offers a second possible cause of the effect."
+      },
+      {
+        "author": "Wolfgang Caspar Printz",
+        "work": "Phrynis Mitilenaeus II, p. 60, §§31–32",
+        "date": "1696",
+        "start": 394,
+        "stop": 394,
+        "print": "PZ60",
+        "rule": "Divide the opening long note of a figura corta between rest and sound in equal shares.",
+        "use": "Generate a family of figures from a measured cut.",
+        "caveat": "The definition gives a pattern. It does not require a particular feeling."
+      },
+      {
+        "author": "Tomáš Baltazar Janovka",
+        "work": "Clavis, p. 55",
+        "date": "1701",
+        "start": 394,
+        "stop": 394,
+        "print": null,
+        "rule": "Sighs may enter through pauses.",
+        "use": "Represent a sighing spirit.",
+        "caveat": "This entry follows the expressive tradition."
+      },
+      {
+        "author": "Mauritius Vogt",
+        "work": "Conclave, p. 7",
+        "date": "1719",
+        "start": 394,
+        "stop": 394,
+        "print": null,
+        "rule": "Hear a sighing or groaning passage.",
+        "use": "Identify stenasmus.",
+        "caveat": "There is no specified proportion here."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Musicalisches Lexicon, Figura suspirans",
+        "date": "1732",
+        "start": 394,
+        "stop": 394,
+        "print": null,
+        "rule": "A rest takes half the opening long value. The three sounding values match.",
+        "use": "Describe an alteration of the corta.",
+        "caveat": "Look under Figura in this account."
+      }
+    ]
+  },
+  {
+    "figure": 82,
+    "name": "Synaeresis",
+    "title": "One mouthful of sound",
+    "start": 394,
+    "stop": 396,
+    "keys": "IJZ",
+    "question": "Can a syllable join two pitches that the fingers play separately?",
+    "detail": "Sing “Sea surges” and then “The sea surges” on D–F–A–G. In I, carry Sea over D and F. In J, put The on D and sea on F. The keys and timing stay identical.",
+    "reading": "Vogt directs us toward the fit of words to notes. Burmeister joins two portions of time. Both make us ask what counts as one.",
+    "rival": "A listener who hears only the synthesizer receives exactly the same audio in I and J. The different sung attacks come from the reader.",
+    "limit": "Sing the lines first. The vowel stops have no consonants. Vogt’s printed example Z and our underlay trial are different pieces.",
+    "source": "https://eclass.uoa.gr/modules/document/file.php/MUSIC378/%5BDietrich_Bartel%5D_Musica_Poetica.pdf#page=205",
+    "aliases": [],
+    "writers": [
+      {
+        "author": "Joachim Burmeister",
+        "work": "Musica autoschediastikē",
+        "date": "1601",
+        "start": 395,
+        "stop": 396,
+        "print": null,
+        "rule": "Two portions contract into a single unit.",
+        "use": "Explain the rhythmic union otherwise called syncopa.",
+        "caveat": "Dissonance is not the defining condition of this account."
+      },
+      {
+        "author": "Mauritius Vogt",
+        "work": "Conclave thesauri magnae artis musicae, p. 152",
+        "date": "1719",
+        "start": 396,
+        "stop": 396,
+        "print": "VGp152",
+        "rule": "Relate two notes to one syllable, or two syllables to a note.",
+        "use": "Ask how text and musical events divide time.",
+        "caveat": "Compare the Latin wording and spacing in print. Our sea exercise isolates one direction."
+      }
+    ]
+  },
+  {
+    "figure": 83,
+    "name": "Syncopatio",
+    "title": "A note with two lives",
+    "start": 396,
+    "stop": 405,
+    "keys": "KLM",
+    "question": "Who makes the dissonance when the singer does nothing?",
+    "detail": "G enters over C. In K the singer attacks G again when D arrives. In L the singer holds G across the bar. The interval above the bass changes from a fifth to a fourth, then G descends to F sharp. In M the bass goes first to E.",
+    "reading": "Bernhard’s narrower example needs preparation, a dissonance and a downward step to consonance. L does all three. The mild third in M still has the displaced rhythm that interests Walther.",
+    "rival": "An accent in the bass can draw so much attention that the reattack of G in K goes unnoticed.",
+    "limit": "K and L have the same written pitch at each beat but different attacks. L and M share an upper line. Compare each to L separately. Compound intervals are reduced here.",
+    "source": "https://eclass.uoa.gr/modules/document/file.php/MUSIC378/%5BDietrich_Bartel%5D_Musica_Poetica.pdf#page=206",
+    "aliases": [
+      "Ligatura"
+    ],
+    "writers": [
+      {
+        "author": "Joachim Burmeister",
+        "work": "Hypomnematum musicae poeticae",
+        "date": "1599",
+        "start": 399,
+        "stop": 400,
+        "print": null,
+        "rule": "A held note can make the vertical situation look different from its role in time.",
+        "use": "Distinguish relative from absolute agreement.",
+        "caveat": "Inspect the preceding sound as well as the present one."
+      },
+      {
+        "author": "Joachim Burmeister",
+        "work": "Musica poetica, p. 60",
+        "date": "1606",
+        "start": 400,
+        "stop": 400,
+        "print": null,
+        "rule": "A portion of the preceding beat remains bound into the next.",
+        "use": "Prepare a dissonance at the beginning of a metrical division.",
+        "caveat": "This is a more specific hearing than contraction alone."
+      },
+      {
+        "author": "Johannes Nucius",
+        "work": "Musices poeticae, sig. G3v",
+        "date": "1613",
+        "start": 400,
+        "stop": 400,
+        "print": null,
+        "rule": "Long values press against the beat until the cadence.",
+        "use": "Follow the upper part across the tactus.",
+        "caveat": "He considers the figure familiar enough to need no example."
+      },
+      {
+        "author": "Joachim Thuringus",
+        "work": "Opusculum, p. 119",
+        "date": "1624",
+        "start": 400,
+        "stop": 400,
+        "print": null,
+        "rule": "Longer notes extend against the beat with shorter ones.",
+        "use": "Locate a graceful shift, often in the upper part.",
+        "caveat": "The account does not prescribe a particular resolution here."
+      },
+      {
+        "author": "Athanasius Kircher",
+        "work": "Musurgia universalis I, book V, p. 368",
+        "date": "1650",
+        "start": 400,
+        "stop": 400,
+        "print": null,
+        "rule": "He names the second principal figure and refers back to an earlier discussion.",
+        "use": "Preserve his classification.",
+        "caveat": "A cross-reference offers limited evidence for a specific rule."
+      },
+      {
+        "author": "Christoph Bernhard",
+        "work": "Tractatus compositionis augmentatus, pp. 67, 70, 77",
+        "date": "17th century",
+        "start": 401,
+        "stop": 401,
+        "print": null,
+        "rule": "A shifted note passes from consonance to dissonance. Descend one step to a consonance.",
+        "use": "Test the ordinary resolution in L.",
+        "caveat": "He also treats subdivisions and exceptional resolutions."
+      },
+      {
+        "author": "Christoph Bernhard",
+        "work": "Ausführlicher Bericht vom Gebrauche der Con- und Dissonantien, p. 144",
+        "date": "17th century",
+        "start": 402,
+        "stop": 402,
+        "print": null,
+        "rule": "The displaced value has two different harmonic portions and a descending resolution.",
+        "use": "Recognize even an implied shift.",
+        "caveat": "A dot can do the work of a visible tie."
+      },
+      {
+        "author": "Tomáš Baltazar Janovka",
+        "work": "Clavis, p. 47",
+        "date": "1701",
+        "start": 402,
+        "stop": 402,
+        "print": null,
+        "rule": "A displacement strikes against an evenly measured beat.",
+        "use": "Distinguish cases with and without intervening dissonance.",
+        "caveat": "He qualifies the consonant use as improper."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Praecepta der musicalischen Composition, p. 140",
+        "date": "1708",
+        "start": 402,
+        "stop": 403,
+        "print": null,
+        "rule": "Trace shifts with or without intermingled dissonance.",
+        "use": "Separate the metric event from the harmonic event.",
+        "caveat": "The rules of the dissonant case are more restrictive."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Musicalisches Lexicon, Syncopatio",
+        "date": "1732",
+        "start": 403,
+        "stop": 404,
+        "print": null,
+        "rule": "Compare a consonant shift shared by all parts with one heard in a single part and a consonant-to-dissonant tie.",
+        "use": "Hear the same distribution of time against several basses.",
+        "caveat": "The text can require the performer to subdivide a shifted value."
+      },
+      {
+        "author": "Johann Adolph Scheibe",
+        "work": "Der critische Musicus, p. 698",
+        "date": "1745",
+        "start": 404,
+        "stop": 405,
+        "print": null,
+        "rule": "Binding across the accent can sweeten dissonances or involve only consonances.",
+        "use": "Explain the effect of displacement.",
+        "caveat": "Do not require a clash in every instance."
+      }
+    ]
+  },
+  {
+    "figure": 84,
+    "name": "Synonymia",
+    "title": "The other voice in the light",
+    "start": 405,
+    "stop": 408,
+    "keys": "NO",
+    "question": "When is a changed thought still the same thought?",
+    "detail": "In Forkel’s two bars, G–F–E begins on top. E–D–C rises an octave in the second bar, placing G–F–E underneath. The three pairs of thirds open into sixths. The initiating C returns.",
+    "reading": "Forkel lets a detail disclose a different side of a thought. In O, the sound of each line follows its contour through the exchange. In N, the sounds stay attached to the upper and lower positions.",
+    "rival": "A listener tracking only the top of the texture gets G–F–E followed by E–D–C an octave higher and may hear a new melody.",
+    "limit": "Compare the two bars on the page. Then compare the two performances. The octave displacement is Forkel’s. The changes of tone and spatial position between N and O are ours.",
+    "source": "https://eclass.uoa.gr/modules/document/file.php/MUSIC378/%5BDietrich_Bartel%5D_Musica_Poetica.pdf#page=210",
+    "aliases": [],
+    "writers": [
+      {
+        "author": "Johann Georg Ahle",
+        "work": "Musicalische Sommer-Gespräche, p. 17",
+        "date": "1690s",
+        "start": 407,
+        "stop": 407,
+        "print": null,
+        "rule": "Closely related verbs of rejoicing and praise accumulate in a text.",
+        "use": "Vary an utterance through near equivalents.",
+        "caveat": "The example gives words."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Praecepta der musicalischen Composition, p. 158",
+        "date": "1708",
+        "start": 407,
+        "stop": 407,
+        "print": null,
+        "rule": "He includes synonymia among the resources for working out a text.",
+        "use": "Preserve the connection to Ahle.",
+        "caveat": "A list gives no unique musical recipe."
+      },
+      {
+        "author": "Johann Mattheson",
+        "work": "Der vollkommene Capellmeister, pp. 124–125",
+        "date": "1739",
+        "start": 407,
+        "stop": 407,
+        "print": null,
+        "rule": "A passage can recur higher or lower.",
+        "use": "Connect clausulae synonymae to fugal repercussio.",
+        "caveat": "Study XXXIII approached the same idea through the answering voice."
+      },
+      {
+        "author": "Johann Nikolaus Forkel",
+        "work": "Allgemeine Geschichte der Musik I, §101, pp. 51–52",
+        "date": "1788",
+        "start": 407,
+        "stop": 408,
+        "print": "FK52",
+        "rule": "Small alterations can let a sentiment appear in another aspect.",
+        "use": "Move one descending line above its partner.",
+        "caveat": "The next illustration concerns circumlocution. Keep the two examples separate."
+      }
+    ]
+  }
+]

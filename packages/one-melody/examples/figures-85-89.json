@@ -1,0 +1,563 @@
+[
+  {
+    "figure": 85,
+    "name": "Tirata",
+    "title": "An arrow or a walk?",
+    "start": 409,
+    "stop": 412,
+    "keys": "ABXYZ",
+    "question": "How fast must a line rise before you can see it fly?",
+    "detail": "Both scales travel from G to G. Play A and draw the gesture in the air. Play B three times more slowly. Does your hand still make one gesture?",
+    "reading": "Walther has room for a measured line. Mattheson wants something that shoots. Printz would also ask how far it gets. Variation II gives the octave to the quick notes. III takes the same steps at walking pace.",
+    "rival": "Perhaps the distance is the decisive thing. Try drawing the shape silently, without a pulse.",
+    "limit": "Bach’s Variation 27 climbs six scale degrees and turns. Its unequal durations make it a useful neighbour to a tirata. A rising contour alone cannot decide the name.",
+    "source": "https://eclass.uoa.gr/modules/document/file.php/MUSIC378/%5BDietrich_Bartel%5D_Musica_Poetica.pdf#page=212",
+    "aliases": [],
+    "writers": [
+      {
+        "author": "Wolfgang Caspar Printz",
+        "work": "Phrynis Mitilenaeus II, p. 49, §§21–22",
+        "date": "1696",
+        "start": 409,
+        "stop": 410,
+        "print": "PZ49",
+        "rule": "Four fast notes follow one another by step.",
+        "use": "Name the ascending and descending tirata meza.",
+        "caveat": "Count the four notes in this short version."
+      },
+      {
+        "author": "Wolfgang Caspar Printz",
+        "work": "Phrynis Mitilenaeus II, p. 64, §§10–14",
+        "date": "1696",
+        "start": 410,
+        "stop": 410,
+        "print": "PZ64",
+        "rule": "Join runs in a single direction. A defectiva exceeds a fifth but stops short of an octave. A perfecta spans the octave and an aucta exceeds it.",
+        "use": "Sort the extended figures by span.",
+        "caveat": "The sixth and seventh fit one class."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Musicalisches Lexicon, Tirata",
+        "date": "1732",
+        "start": 410,
+        "stop": 411,
+        "print": null,
+        "rule": "A line of equal values can rise or fall slowly, although a conspicuously rapid type is common.",
+        "use": "Compare the stroke with the flourish.",
+        "caveat": "A rest and a long landing are frequent in the narrower sense."
+      },
+      {
+        "author": "Johann Mattheson",
+        "work": "Der vollkommene Capellmeister, p. 117, §§43–44",
+        "date": "1739",
+        "start": 411,
+        "stop": 411,
+        "print": "JM117",
+        "rule": "Project a succession of steps with the impetus of a shot.",
+        "use": "Compare a quick line with a leisurely scale.",
+        "caveat": "He objects to giving a slow run the same name."
+      },
+      {
+        "author": "Meinrad Spieß",
+        "work": "Tractatus musicus compositorio-practicus, p. 156",
+        "date": "1746",
+        "start": 411,
+        "stop": 412,
+        "print": "MS156",
+        "rule": "Several equal notes travel step by step. They may be bound or free.",
+        "use": "An octave gives the whole and a fifth the half.",
+        "caveat": "He points back to Walther."
+      }
+    ]
+  },
+  {
+    "figure": 86,
+    "name": "Tmesis",
+    "title": "A cut inside a word",
+    "start": 412,
+    "stop": 413,
+    "keys": "CD",
+    "question": "Can a single singer fall silent while the music continues?",
+    "detail": "Sing “Suspiro ad te” in one line. It means “I sigh for you.” Now let a little silence into the word for sighing. In the second version you can hear the word doing what it says.",
+    "reading": "Vogt inserts rests in one part. The cut is the tmesis. If you listen instead to the breath the singer takes, you have turned towards suspiratio. In our fourth variation the other musicians keep playing.",
+    "rival": "A pause at the natural end of a thought can have exactly the same duration.",
+    "limit": "C is a control I made by filling the spaces in D. In the printed example we know where the rests fall. How much a singer actually inhales is another question.",
+    "source": "https://eclass.uoa.gr/modules/document/file.php/MUSIC378/%5BDietrich_Bartel%5D_Musica_Poetica.pdf#page=214",
+    "aliases": [
+      "Sectio"
+    ],
+    "writers": [
+      {
+        "author": "Johannes Susenbrotus",
+        "work": "Epitome, p. 35",
+        "date": "16th century",
+        "start": 413,
+        "stop": 413,
+        "print": null,
+        "rule": "Insert material between parts of a compound word.",
+        "use": "Hear the cut in speech.",
+        "caveat": "This is the rhetorical analogy. A rest is a different kind of insertion."
+      },
+      {
+        "author": "Mauritius Vogt",
+        "work": "Conclave, p. 7",
+        "date": "1719",
+        "start": 413,
+        "stop": 413,
+        "print": "VGp7",
+        "rule": "A small rest cuts into a syncopatio.",
+        "use": "Connect Tmema with the short breath.",
+        "caveat": "Syncopatio and suspensio name different things in our last group."
+      },
+      {
+        "author": "Mauritius Vogt",
+        "work": "Conclave, p. 152",
+        "date": "1719",
+        "start": 413,
+        "stop": 413,
+        "print": "VGp152",
+        "rule": "Space the breaks through a single vocal line.",
+        "use": "Interrupt suspiro while it is being sung.",
+        "caveat": "The syllabic divisions in the early print and modern presentation differ. Our D follows Bartel’s vocal reading."
+      },
+      {
+        "author": "Meinrad Spieß",
+        "work": "Tractatus musicus compositorio-practicus, p. 156",
+        "date": "1746",
+        "start": 413,
+        "stop": 413,
+        "print": "MS156",
+        "rule": "Let the word or affect determine the incisions.",
+        "use": "The example uses suspiro.",
+        "caveat": "The text gives the pauses their particular purpose."
+      }
+    ]
+  },
+  {
+    "figure": 87,
+    "name": "Transitus",
+    "title": "The passing stranger",
+    "start": 413,
+    "stop": 427,
+    "keys": "EFG",
+    "question": "What makes the middle D sound as though it cannot stay?",
+    "detail": "The high voice plays E, D, C. Count the low C pulses. In E, D slips between beats. In F, it arrives on the third beat and rubs against C. In G, the lower voice moves to G beneath D.",
+    "reading": "Bernhard distinguishes regular from irregular placement. In the latter case he favours a short downward step to resolution. The change of bass in G removes the dissonance while leaving the melody alone.",
+    "rival": "Perhaps the extra pressure comes entirely from landing on a beat. Compare F with G. Then listen for the two different jobs of the same D.",
+    "limit": "A step in a tune, a dissonance in two voices and a transition in a speech can each be called a passage. Mark which you mean. The writers disagree on where the exceptions belong.",
+    "source": "https://eclass.uoa.gr/modules/document/file.php/MUSIC378/%5BDietrich_Bartel%5D_Musica_Poetica.pdf#page=214",
+    "aliases": [
+      "Celeritas",
+      "Commissura",
+      "Deminutio",
+      "Symblema",
+      "Quasi transitus"
+    ],
+    "writers": [
+      {
+        "author": "Joachim Burmeister",
+        "work": "Hypomnematum musicae poeticae",
+        "date": "1599",
+        "start": 418,
+        "stop": 418,
+        "print": null,
+        "rule": "Replace a larger time value with smaller neighbouring steps. Agreement and friction can alternate.",
+        "use": "Mix consonant and dissonant moments.",
+        "caveat": "The sum of the smaller values is significant."
+      },
+      {
+        "author": "Joachim Burmeister",
+        "work": "Musica autoschediastikē",
+        "date": "1601",
+        "start": 418,
+        "stop": 418,
+        "print": null,
+        "rule": "Listen across the voices at the opening and close of a beat.",
+        "use": "Compare full with partial agreement.",
+        "caveat": "Trace the parts which move together or stay."
+      },
+      {
+        "author": "Joachim Burmeister",
+        "work": "Musica poetica, p. 60",
+        "date": "1606",
+        "start": 418,
+        "stop": 419,
+        "print": "BUR416",
+        "rule": "Separate a longer symblema from one packed into half a tactus.",
+        "use": "Place a perceptible change within the measure.",
+        "caveat": "He questions the ornamental force of the shorter case."
+      },
+      {
+        "author": "Johannes Nucius",
+        "work": "Musices poeticae, sig. F4",
+        "date": "1613",
+        "start": 419,
+        "stop": 419,
+        "print": null,
+        "rule": "Directa admits the clash as the hand goes down. Cadens allows it in the other part of the pulse.",
+        "use": "A consonance that follows can justify the friction.",
+        "caveat": "Cadences and suspensions belong in the comparison."
+      },
+      {
+        "author": "Joachim Thuringus",
+        "work": "Opusculum, p. 98",
+        "date": "1624",
+        "start": 420,
+        "stop": 420,
+        "print": null,
+        "rule": "Compare the two placements of a commissura and keep the passing value short.",
+        "use": "Use an ascending or descending succession.",
+        "caveat": "His duration limit belongs to his notation."
+      },
+      {
+        "author": "Athanasius Kircher",
+        "work": "Musurgia universalis I, book V, p. 366",
+        "date": "1650",
+        "start": 420,
+        "stop": 421,
+        "print": null,
+        "rule": "The parts can admit brief dissonances within an ordered motion.",
+        "use": "Distinguish the clash on the beat from the one in the lift.",
+        "caveat": "Commissura, symblema and celeritas meet here."
+      },
+      {
+        "author": "Christoph Bernhard",
+        "work": "Tractatus compositionis augmentatus, pp. 64–65",
+        "date": "17th century",
+        "start": 422,
+        "stop": 423,
+        "print": null,
+        "rule": "An adjacent step slips between consonances against a slower part.",
+        "use": "Describe transitus and the unusual accent of quasi-transitus.",
+        "caveat": "He discusses triple time separately."
+      },
+      {
+        "author": "Christoph Bernhard",
+        "work": "Tractatus compositionis augmentatus, p. 86",
+        "date": "17th century",
+        "start": 423,
+        "stop": 423,
+        "print": null,
+        "rule": "An inverted transitus puts the dissonance first.",
+        "use": "Tie its freedom to recitative.",
+        "caveat": "The absence of a regular felt beat matters in that example."
+      },
+      {
+        "author": "Christoph Bernhard",
+        "work": "Ausführlicher Bericht vom Gebrauche der Con- und Dissonantien, pp. 146–147, 152",
+        "date": "17th century",
+        "start": 423,
+        "stop": 424,
+        "print": null,
+        "rule": "Distinguish regular and irregular passing notes. In the irregular case the accented dissonance descends a step.",
+        "use": "Compare the short dissonance with its equally short resolution.",
+        "caveat": "He limits quasi-transitus here to recitative."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Praecepta der musicalischen Composition, p. 150",
+        "date": "1708",
+        "start": 424,
+        "stop": 425,
+        "print": null,
+        "rule": "Let one part hold still while the other proceeds in short steps.",
+        "use": "Make room for both placements of the clash.",
+        "caveat": "A leap would change this example."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Musicalisches Lexicon, Commissura, Symblema and Transitus",
+        "date": "1732",
+        "start": 425,
+        "stop": 426,
+        "print": null,
+        "rule": "Observe the consonant and dissonant subdivisions in relation to a second part.",
+        "use": "Follow the competing names across entries.",
+        "caveat": "The articles differ in breadth."
+      },
+      {
+        "author": "Johann Mattheson",
+        "work": "Der vollkommene Capellmeister, p. 115",
+        "date": "1739",
+        "start": 426,
+        "stop": 426,
+        "print": "JM115",
+        "rule": "Separate a clash in passing from the player’s way of ornamenting a principal note.",
+        "use": "A rapid trill and a turn can decorate the point of passage.",
+        "caveat": "His subject here is performance."
+      },
+      {
+        "author": "Johann Mattheson",
+        "work": "Der vollkommene Capellmeister, p. 238",
+        "date": "1739",
+        "start": 426,
+        "stop": 426,
+        "print": "JM238",
+        "rule": "Make a connection between what has preceded and what follows.",
+        "use": "Relate parts of an oration.",
+        "caveat": "This occurrence operates on a larger scale."
+      },
+      {
+        "author": "Johann Adolph Scheibe",
+        "work": "Der critische Musicus, p. 698",
+        "date": "1745",
+        "start": 426,
+        "stop": 427,
+        "print": null,
+        "rule": "Set adjacent moving notes against a slower part and ask which supplies the harmony.",
+        "use": "Compare regular and irregular passage.",
+        "caveat": "An accented sound can serve its unaccented successor as an approach."
+      }
+    ]
+  },
+  {
+    "figure": 88,
+    "name": "Tremolo",
+    "title": "One bird learns from another",
+    "start": 427,
+    "stop": 431,
+    "keys": "HIJKL",
+    "question": "How many notes are you hearing? How many times does the sound begin?",
+    "detail": "First there is a steady G. Then a single G swells and recedes. Then a player strikes G repeatedly. At last G and A alternate. In the fifth take A speaks first.",
+    "reading": "Praetorius includes a repeated pitch under trillo. He says a singer needs a living example, like a bird learning from another. A century later Mattheson distinguishes one trembling pitch from two neighbouring notes in a trill.",
+    "rival": "Rapid attacks can merge into a continuous shimmer. Turn the sound down and watch the written attacks. Which distinction survives?",
+    "limit": "Our one-note study varies amplitude six times a second. That is a deliberately simple demonstration. Neither this rate nor our electronic sound is a prescription for singing.",
+    "source": "https://eclass.uoa.gr/modules/document/file.php/MUSIC378/%5BDietrich_Bartel%5D_Musica_Poetica.pdf#page=221",
+    "aliases": [
+      "Trillo"
+    ],
+    "writers": [
+      {
+        "author": "Michael Praetorius",
+        "work": "Syntagma musicum III, p. 235",
+        "date": "1619",
+        "start": 428,
+        "stop": 428,
+        "print": null,
+        "rule": "A voice trembles about one note. The musical examples also touch a neighbour.",
+        "use": "Compare vocal and instrumental execution.",
+        "caveat": "The verbal description and written example need to be read together."
+      },
+      {
+        "author": "Michael Praetorius",
+        "work": "Syntagma musicum III, p. 237",
+        "date": "1619",
+        "start": 428,
+        "stop": 429,
+        "print": null,
+        "rule": "One trillo repeats a pitch. Another takes several shapes.",
+        "use": "A living demonstration passes detail from one singer to another, like one bird learning from another.",
+        "caveat": "He gives notation to help the beginner even while stressing its limits."
+      },
+      {
+        "author": "Wolfgang Caspar Printz",
+        "work": "Phrynis Mitilenaeus II, p. 48, §§13–15",
+        "date": "1696",
+        "start": 429,
+        "stop": 429,
+        "print": "PZ48",
+        "rule": "A tremolo reaches a neighbouring pitch.",
+        "use": "Contrast four moving notes with a longer flourish.",
+        "caveat": "His terminology differs from Mattheson’s."
+      },
+      {
+        "author": "Wolfgang Caspar Printz",
+        "work": "Phrynis Mitilenaeus II, p. 63, §§1–4",
+        "date": "1696",
+        "start": 429,
+        "stop": 430,
+        "print": "PZ63",
+        "rule": "In the vocal description, a trillo pulses on a pitch and a trilletto is gentler.",
+        "use": "Listen to the manner of articulation.",
+        "caveat": "Read the separate string directions as well."
+      },
+      {
+        "author": "Mauritius Vogt",
+        "work": "Conclave, p. 7",
+        "date": "1719",
+        "start": 430,
+        "stop": 430,
+        "print": "VGp7",
+        "rule": "Tremula wavers in place. Trilla moves rapidly between neighbours.",
+        "use": "Count distinct pitches.",
+        "caveat": "Speed changes too."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Musicalisches Lexicon, Tremolo and Trillo",
+        "date": "1732",
+        "start": 430,
+        "stop": 430,
+        "print": null,
+        "rule": "Bowed reiteration can imitate a trembling organ. An alternating trill starts from above.",
+        "use": "Compare the first attack in K and L.",
+        "caveat": "He also records overlap in usage."
+      },
+      {
+        "author": "Johann Mattheson",
+        "work": "Der vollkommene Capellmeister, p. 114, §§28–31",
+        "date": "1739",
+        "start": 431,
+        "stop": 431,
+        "print": "JM114",
+        "rule": "A wind supply can fluctuate on one key. A trillo clearly alternates two neighbours.",
+        "use": "Separate the sounds by the number of notes required.",
+        "caveat": "Our demonstration of intensity is a model of one aspect of that difference."
+      }
+    ]
+  },
+  {
+    "figure": 89,
+    "name": "Variatio",
+    "title": "What do you keep?",
+    "start": 432,
+    "stop": 438,
+    "keys": "MNO",
+    "question": "Which notes would you keep if the ornament disappeared?",
+    "detail": "Begin with M. Sing only the first note of each half bar in N. The notes you recover are D, B, A, G. Try the same thing in O. What holds the three together now?",
+    "reading": "Walther and Spieß ask that a listener can still make out the underlying melody. Printz also describes a broader practice of variation. In O the bass returns exactly while every one of the four high notes at those points changes.",
+    "rival": "Even when the upper melody has gone, the bass, timing and point of arrival can keep a family resemblance alive.",
+    "limit": "Keeping the first pitch of each unit is my rule for these examples. A player might hear a stronger note later. Try choosing your own eight notes from the eleventh variation.",
+    "source": "https://eclass.uoa.gr/modules/document/file.php/MUSIC378/%5BDietrich_Bartel%5D_Musica_Poetica.pdf#page=224",
+    "aliases": [
+      "Coloratura",
+      "Diminutio",
+      "Passaggio"
+    ],
+    "writers": [
+      {
+        "author": "Michael Praetorius",
+        "work": "Syntagma musicum III, pp. 232, 240",
+        "date": "1619",
+        "start": 434,
+        "stop": 434,
+        "print": null,
+        "rule": "Divide a long note, with passaggi that may use steps or leaps.",
+        "use": "Cultivate apt vocal ornament.",
+        "caveat": "This is one organization of the family of names."
+      },
+      {
+        "author": "Christoph Bernhard",
+        "work": "Tractatus compositionis augmentatus, p. 73",
+        "date": "17th century",
+        "start": 434,
+        "stop": 435,
+        "print": null,
+        "rule": "Small notes hurry to the next principal note. A variation may itself admit a further division.",
+        "use": "Combine passing figures with the longer movement.",
+        "caveat": "The route can be difficult to catalogue exhaustively."
+      },
+      {
+        "author": "Christoph Bernhard",
+        "work": "Ausführlicher Bericht vom Gebrauche der Con- und Dissonantien, p. 149",
+        "date": "17th century",
+        "start": 435,
+        "stop": 435,
+        "print": null,
+        "rule": "Smaller pitches take the place of a longer one as they run on to the next.",
+        "use": "Treat passagio and variatio together.",
+        "caveat": "The destination remains important."
+      },
+      {
+        "author": "Wolfgang Caspar Printz",
+        "work": "Phrynis Mitilenaeus II, p. 46, §§6–10",
+        "date": "1696",
+        "start": 435,
+        "stop": 435,
+        "print": "PZ46",
+        "rule": "He distinguishes alteration with the old pattern audible from the wider case in which it may disappear.",
+        "use": "Compare changes of melody, ensemble and register.",
+        "caveat": "His larger list is discussed by Bartel on p. 433."
+      },
+      {
+        "author": "Wolfgang Caspar Printz",
+        "work": "Phrynis Mitilenaeus II, p. 65",
+        "date": "1696",
+        "start": 435,
+        "stop": 435,
+        "print": null,
+        "rule": "Combine running figures, including circles and straight runs.",
+        "use": "Describe a passaggio.",
+        "caveat": "A composite passage can contain a tirata."
+      },
+      {
+        "author": "Tomáš Baltazar Janovka",
+        "work": "Clavis, pp. 23, 34, 96",
+        "date": "1701",
+        "start": 435,
+        "stop": 436,
+        "print": null,
+        "rule": "One long duration can break into many. Rapid groups can span more than a second.",
+        "use": "Trace coloratura and its cross-references.",
+        "caveat": "His entry for diminutions points elsewhere."
+      },
+      {
+        "author": "Mauritius Vogt",
+        "work": "Conclave, p. 148",
+        "date": "1719",
+        "start": 436,
+        "stop": 436,
+        "print": "VGp148",
+        "rule": "A series of figures can generate a passage or let a player recover the ordered pattern beneath it.",
+        "use": "Travel both ways between ornament and plan.",
+        "caveat": "Our method of picking notes is an experiment."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Praecepta der musicalischen Composition, p. 153",
+        "date": "1708",
+        "start": 436,
+        "stop": 436,
+        "print": null,
+        "rule": "Several rapid runs can stand where a single long note stood.",
+        "use": "Compare passaggio with variatio.",
+        "caveat": "Later dictionary articles offer further distinctions."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Musicalisches Lexicon, Coloratura, Diminutio, Passaggio and Variatio",
+        "date": "1732",
+        "start": 436,
+        "stop": 437,
+        "print": null,
+        "rule": "His account of variation keeps the main pitches audible. A passaggio has a singer’s breath as a limit.",
+        "use": "Recognize the outline within the colour.",
+        "caveat": "A capacity for one breath differs between singers."
+      },
+      {
+        "author": "Johann Mattheson",
+        "work": "Der vollkommene Capellmeister, p. 116",
+        "date": "1739",
+        "start": 437,
+        "stop": 437,
+        "print": "JM116",
+        "rule": "A few principal sounds give rise to many smaller ones.",
+        "use": "Hear a half circle as one way to divide a line.",
+        "caveat": "He also comments on common terminology."
+      },
+      {
+        "author": "Johann Adolph Scheibe",
+        "work": "Compendium musices",
+        "date": "18th century",
+        "start": 437,
+        "stop": 438,
+        "print": null,
+        "rule": "Vary the dissonance before it resolves.",
+        "use": "Attend to the time before arrival.",
+        "caveat": "This is an especially narrow case."
+      },
+      {
+        "author": "Meinrad Spieß",
+        "work": "Tractatus musicus compositorio-practicus, p. 156",
+        "date": "1746",
+        "start": 438,
+        "stop": 438,
+        "print": "MS156",
+        "rule": "The listener can still grasp and retain the basic melody or idea.",
+        "use": "Use divisions, steps and leaps freely within that condition.",
+        "caveat": "Among the means he names is the tirata. Our last entry points back to our first today."
+      }
+    ]
+  }
+]
