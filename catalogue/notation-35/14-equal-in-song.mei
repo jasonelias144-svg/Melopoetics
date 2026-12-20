@@ -1,0 +1,347 @@
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Equal in song</title>
+        <respStmt>
+          <persName role="composer">Codex (AI)</persName>
+        </respStmt>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef keysig="1s" meter.count="3" meter.unit="4">
+            <staffGrp symbol="bracket" bar.thru="true">
+              <staffDef n="1" lines="5" clef.shape="G" clef.line="2">
+                <label>S</label>
+                <labelAbbr>S</labelAbbr>
+                <instrDef midi.instrnum="53" midi.channel="1"/>
+              </staffDef>
+              <staffDef n="2" lines="5" clef.shape="G" clef.line="2">
+                <label>A</label>
+                <labelAbbr>A</labelAbbr>
+                <instrDef midi.instrnum="68" midi.channel="2"/>
+              </staffDef>
+              <staffDef n="3" lines="5" clef.shape="G" clef.line="2" clef.dis="8" clef.dis.place="below">
+                <label>T</label>
+                <labelAbbr>T</labelAbbr>
+                <instrDef midi.instrnum="73" midi.channel="3"/>
+              </staffDef>
+              <staffDef n="4" lines="5" clef.shape="F" clef.line="4">
+                <label>B</label>
+                <labelAbbr>B</labelAbbr>
+                <instrDef midi.instrnum="19" midi.channel="4"/>
+              </staffDef>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="1" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <mRest/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p0" pname="d" oct="5" dur="4">
+                    <verse n="1">
+                      <syl wordpos="i" con="d">Mid</syl>
+                    </verse>
+                  </note>
+                  <beam>
+                    <note xml:id="q1p24" pname="b" oct="4" dur="8">
+                      <verse n="1">
+                        <syl wordpos="t">way</syl>
+                      </verse>
+                    </note>
+                    <note xml:id="q1p36" pname="a" oct="4" dur="8">
+                      <verse n="1">
+                        <syl>through</syl>
+                      </verse>
+                    </note>
+                  </beam>
+                  <note xml:id="q1p48" pname="g" oct="4" dur="4">
+                    <verse n="1">
+                      <syl>a</syl>
+                    </verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <beam>
+                    <note xml:id="q2p0" pname="g" oct="3" dur="8"/>
+                    <note xml:id="q2p12" pname="a" oct="3" dur="16"/>
+                    <note xml:id="q2p18" pname="b" oct="3" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q2p24" pname="c" oct="4" dur="16"/>
+                    <note xml:id="q2p30" pname="d" oct="4" dur="16"/>
+                  </beam>
+                  <note xml:id="q2p36" pname="e" oct="4" dur="4" dots="1"/>
+                </layer>
+              </staff>
+              <staff n="4">
+                <layer n="1">
+                  <note xml:id="q3p0" pname="g" oct="2" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="95"/>
+            </measure>
+            <measure n="2" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <beam>
+                    <note xml:id="q0p72" pname="a" oct="4" dur="8"/>
+                    <note xml:id="q0p84" pname="b" oct="4" dur="16"/>
+                    <note xml:id="q0p90" pname="c" oct="5" dur="16" accid="s"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p96" pname="d" oct="5" dur="16"/>
+                    <note xml:id="q0p102" pname="e" oct="5" dur="16"/>
+                  </beam>
+                  <note xml:id="q0p108" pname="f" oct="5" dur="4" dots="1" accid.ges="s"/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p72" pname="a" oct="4" dur="2">
+                    <verse n="1">
+                      <syl>word,</syl>
+                    </verse>
+                  </note>
+                  <note xml:id="q1p120" pname="f" oct="4" dur="4" accid.ges="s">
+                    <verse n="1">
+                      <syl>the</syl>
+                    </verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p72" pname="d" oct="4" dur="2"/>
+                  <note xml:id="q2p120" pname="a" oct="3" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="4">
+                <layer n="1">
+                  <note xml:id="q3p72" pname="f" oct="2" dur="2" dots="1" accid.ges="s"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="95"/>
+            </measure>
+            <measure n="3" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="q0p144" pname="g" oct="5" dur="2"/>
+                  <note xml:id="q0p192" pname="e" oct="5" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p144" pname="g" oct="4" dur="4" dots="1">
+                    <verse n="1">
+                      <syl wordpos="i" con="d">oth</syl>
+                    </verse>
+                  </note>
+                  <note xml:id="q1p180" pname="a" oct="4" dur="8"/>
+                  <note xml:id="q1p192" pname="b" oct="4" dur="4">
+                    <verse n="1">
+                      <syl wordpos="t">er</syl>
+                    </verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p144" pname="b" oct="3" dur="4" dots="1"/>
+                  <note xml:id="q2p180" pname="a" oct="3" dur="8"/>
+                  <note xml:id="q2p192" pname="g" oct="3" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="4">
+                <layer n="1">
+                  <note xml:id="q3p144" pname="e" oct="2" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="104"/>
+            </measure>
+            <measure n="4" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="q0p216" pname="d" oct="5" dur="2"/>
+                  <note xml:id="q0p264" pname="c" oct="5" dur="4">
+                    <verse n="1">
+                      <syl wordpos="i" con="d">re</syl>
+                    </verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p216" pname="d" oct="5" dur="2">
+                    <verse n="1">
+                      <syl>shore</syl>
+                    </verse>
+                  </note>
+                  <rest dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p216" pname="a" oct="3" dur="4"/>
+                  <note xml:id="q2p240" pname="f" oct="3" dur="4" accid.ges="s"/>
+                  <note xml:id="q2p264" pname="a" oct="3" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="4">
+                <layer n="1">
+                  <note xml:id="q3p216" pname="d" oct="2" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="93"/>
+            </measure>
+            <measure n="5" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="q0p288" pname="b" oct="4" dur="2">
+                    <verse n="1">
+                      <syl wordpos="m" con="d">mem</syl>
+                    </verse>
+                  </note>
+                  <note xml:id="q0p336" pname="g" oct="4" dur="4">
+                    <verse n="1">
+                      <syl wordpos="t">bers</syl>
+                    </verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p288" pname="g" oct="4" dur="4"/>
+                  <note xml:id="q1p312" pname="d" oct="4" dur="4"/>
+                  <note xml:id="q1p336" pname="b" oct="3" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p288" pname="d" oct="4" dur="2"/>
+                  <note xml:id="q2p336" pname="b" oct="3" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="4">
+                <layer n="1">
+                  <note xml:id="q3p288" pname="b" oct="2" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="89"/>
+            </measure>
+            <measure n="6" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="q0p360" pname="e" oct="5" dur="4">
+                    <verse n="1">
+                      <syl>how</syl>
+                    </verse>
+                  </note>
+                  <note xml:id="q0p384" pname="d" oct="5" dur="4"/>
+                  <note xml:id="q0p408" pname="c" oct="5" dur="4">
+                    <verse n="1">
+                      <syl>the</syl>
+                    </verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p360" pname="c" oct="4" dur="4"/>
+                  <note xml:id="q1p384" pname="g" oct="3" dur="4"/>
+                  <note xml:id="q1p408" pname="e" oct="4" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p360" pname="g" oct="3" dur="2"/>
+                  <note xml:id="q2p408" pname="c" oct="4" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="4">
+                <layer n="1">
+                  <note xml:id="q3p360" pname="c" oct="3" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="83"/>
+            </measure>
+            <measure n="7" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="q0p432" pname="a" oct="4" dur="4" dots="1">
+                    <verse n="1">
+                      <syl>song</syl>
+                    </verse>
+                  </note>
+                  <note xml:id="q0p468" pname="f" oct="4" dur="8" accid.ges="s"/>
+                  <note xml:id="q0p480" pname="a" oct="4" dur="4">
+                    <verse n="1">
+                      <syl wordpos="i" con="d">be</syl>
+                    </verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p432" pname="c" oct="4" dur="4"/>
+                  <note xml:id="q1p456" pname="a" oct="3" dur="4"/>
+                  <note xml:id="q1p480" pname="f" oct="3" dur="4" accid.ges="s"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p432" pname="a" oct="3" dur="2"/>
+                  <note xml:id="q2p480" pname="d" oct="3" dur="4"/>
+                </layer>
+              </staff>
+              <staff n="4">
+                <layer n="1">
+                  <note xml:id="q3p432" pname="d" oct="3" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="78"/>
+            </measure>
+            <measure n="8" right="end">
+              <staff n="1">
+                <layer n="1">
+                  <note xml:id="q0p504" pname="g" oct="4" dur="2" dots="1">
+                    <verse n="1">
+                      <syl wordpos="t">gan.</syl>
+                    </verse>
+                  </note>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p504" pname="b" oct="3" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <staff n="3">
+                <layer n="1">
+                  <note xml:id="q2p504" pname="d" oct="4" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <staff n="4">
+                <layer n="1">
+                  <note xml:id="q3p504" pname="g" oct="2" dur="2" dots="1"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="62"/>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

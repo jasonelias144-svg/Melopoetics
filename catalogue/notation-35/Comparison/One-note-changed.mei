@@ -1,0 +1,94 @@
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>One note changed</title>
+        <respStmt>
+          <persName role="composer">Codex (AI), experimental alteration after J. S. Bach</persName>
+        </respStmt>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef keysig="1s" meter.count="6" meter.unit="8">
+            <staffGrp symbol="bracket" bar.thru="true">
+              <staffDef n="1" lines="5" clef.shape="G" clef.line="2">
+                <label>II</label>
+                <labelAbbr>II</labelAbbr>
+                <instrDef midi.instrnum="46" midi.channel="1"/>
+              </staffDef>
+              <staffDef n="2" lines="5" clef.shape="F" clef.line="4">
+                <label>I</label>
+                <labelAbbr>I</labelAbbr>
+                <instrDef midi.instrnum="46" midi.channel="2"/>
+              </staffDef>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="1" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <mRest/>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <beam>
+                    <note xml:id="q1p0" pname="g" oct="3" dur="8"/>
+                    <note xml:id="q1p12" pname="a" oct="3" dur="16"/>
+                    <note xml:id="q1p18" pname="b" oct="3" dur="16"/>
+                    <note xml:id="q1p24" pname="c" oct="4" dur="16"/>
+                    <note xml:id="q1p30" pname="d" oct="4" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q1p36" pname="e" oct="4" dur="16"/>
+                    <note xml:id="q1p42" pname="d" oct="4" dur="16"/>
+                    <note xml:id="q1p48" pname="c" oct="4" dur="16"/>
+                    <note xml:id="q1p54" pname="d" oct="4" dur="16"/>
+                    <note xml:id="q1p60" pname="e" oct="4" dur="8"/>
+                  </beam>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="82"/>
+            </measure>
+            <measure n="2" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <beam>
+                    <note xml:id="q0p72" pname="a" oct="4" dur="8"/>
+                    <note xml:id="q0p84" pname="b" oct="4" dur="16"/>
+                    <note xml:id="q0p90" pname="c" oct="5" dur="16"/>
+                    <note xml:id="q0p96" pname="d" oct="5" dur="16"/>
+                    <note xml:id="q0p102" pname="e" oct="5" dur="16"/>
+                  </beam>
+                  <beam>
+                    <note xml:id="q0p108" pname="f" oct="5" dur="16" accid.ges="s"/>
+                    <note xml:id="q0p114" pname="e" oct="5" dur="16"/>
+                    <note xml:id="q0p120" pname="d" oct="5" dur="16"/>
+                    <note xml:id="q0p126" pname="e" oct="5" dur="16"/>
+                    <note xml:id="q0p132" pname="f" oct="5" dur="8" accid.ges="s"/>
+                  </beam>
+                </layer>
+              </staff>
+              <staff n="2">
+                <layer n="1">
+                  <note xml:id="q1p72" pname="f" oct="3" dur="8" accid.ges="s"/>
+                  <rest dur="8"/>
+                  <rest dur="8"/>
+                  <note xml:id="q1p108" pname="d" oct="4" dur="8"/>
+                  <rest dur="8"/>
+                  <rest dur="8"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="82"/>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

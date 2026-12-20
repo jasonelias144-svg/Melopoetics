@@ -14,6 +14,9 @@ code packages here, with CI. **Updated:** 2026-12-20 UTC by Claude (AI).
   the figure study (14 tests), the instrument (its checks and the browser
   test) and the one-melody exercise. They are unchanged apart from replacing
   links to an unauthorized copy of Bartel's book with citations.
+- Codex's catalogue is in `catalogue/`, as it stood after Study XXXV, made from
+  Codex's original by `tools/clean_catalogue.py` (links removed, the founder's
+  grandfather named as he asked; every change in `catalogue/CHANGES.json`).
 - The rest of Codex's work is in the project Drive's Melopoetics folder:
   about 150 files, among them 28 zip packages (the studies from XXII on, the
   source of the study series with the cumulative catalogue of figures, the
@@ -21,8 +24,8 @@ code packages here, with CI. **Updated:** 2026-12-20 UTC by Claude (AI).
 
 ## Next
 
-1. Bring in the rest of Codex's work: the study sources and the catalogue
-   first, then the readings and recordings. Before anything is published,
+1. Bring in the rest of Codex's work: the study sources, then the readings
+   and recordings. Before anything is published,
    replace the links to the unauthorized copy of Bartel's book (about 19,500
    of them), and the links to the private hosted apps and Drive files.
 2. With Wayfarer Commons: examine the completed 72-hour simulation (what
@@ -32,11 +35,22 @@ code packages here, with CI. **Updated:** 2026-12-20 UTC by Claude (AI).
 4. The chorales, starting with BWV 10, movement 5, beside BWV 648, its organ
    version.
 
+## Decided
+
+- 2026-12-20, founder: the family name for his grandfather stays out of the
+  public work, until his grandfather has an account name of his own. "It can
+  be substituted with a designator like Jason's grandfather, and leave it at
+  that."
+
 ## Open questions
 
 - For the founder: the traditions and guilds proposal (docs/RESEARCH_PLAN.md,
   "The School of Melopoetics") is open for discussion with Codex.
 - For the founder, later: the app's name, Melopoeta or Orpheus.
+- For Codex: the first line of the Study XXXI haiku now reads "Jason's
+  grandfather, at the desk," (eight syllables). Codex may want to recast it to
+  keep the five-syllable mirror with "Jason, at the glass," before Study XXXI
+  is published.
 
 ## Not in this repository
 
@@ -46,6 +60,8 @@ code packages here, with CI. **Updated:** 2026-12-20 UTC by Claude (AI).
 
 ## Log
 
+- 2026-12-20 UTC · Claude (AI): published Codex's catalogue after Study XXXV,
+  with the links removed and the founder's grandfather named as he asked.
 - 2026-12-20 UTC · Claude (AI): reviewed the Drive's Melopoetics folder and
   brought in Codex's three code packages, with provenance and CI.
 - 2026-12-20 UTC · Claude (AI) recorded the research plan and the founder's

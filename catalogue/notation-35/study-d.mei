@@ -1,0 +1,75 @@
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Suspiro ad te</title>
+        <respStmt>
+          <persName role="composer">Mauritius Vogt</persName>
+        </respStmt>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef keysig="0" meter.count="4" meter.unit="4">
+            <staffGrp>
+              <staffDef n="1" lines="5" clef.shape="G" clef.line="2">
+                <instrDef midi.instrnum="53" midi.channel="1"/>
+              </staffDef>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="1" right="single">
+              <staff n="1">
+                <layer n="1">
+                  <rest dur="4"/>
+                  <note xml:id="q0p24" pname="e" oct="5" dur="4">
+                    <verse n="1">
+                      <syl wordpos="i" con="d">Sus</syl>
+                    </verse>
+                  </note>
+                  <rest dur="4"/>
+                  <note xml:id="q0p72" pname="d" oct="5" dur="4">
+                    <verse n="1">
+                      <syl wordpos="m" con="d">pi</syl>
+                    </verse>
+                  </note>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="76"/>
+            </measure>
+            <measure n="2" right="end">
+              <staff n="1">
+                <layer n="1">
+                  <rest dur="4"/>
+                  <beam>
+                    <note xml:id="q0p120" pname="c" oct="5" dur="8">
+                      <verse n="1">
+                        <syl wordpos="t">ro</syl>
+                      </verse>
+                    </note>
+                    <note xml:id="q0p132" pname="d" oct="5" dur="8">
+                      <verse n="1">
+                        <syl>ad</syl>
+                      </verse>
+                    </note>
+                  </beam>
+                  <note xml:id="q0p144" pname="b" oct="4" dur="4">
+                    <verse n="1">
+                      <syl>te.</syl>
+                    </verse>
+                  </note>
+                  <rest dur="4"/>
+                </layer>
+              </staff>
+              <tempo staff="1" tstamp="1" midi.bpm="76"/>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

@@ -1,0 +1,150 @@
+﻿term,first_seen,status,accounts,chapters,other_forms
+Apotomia,I.2,explained,2,3,Apotome
+Hypotyposis,I.2,explained,5,5,Hypotyposis / Idea musica / Prosopopoeia
+Pathopoeia,I.2,explained,6,6,Parthopoeia / Parthopeia / Prosopopoeia / Hypotyposis
+Antithesis,I.3,explained,11,10,Contrapositum / Antitheton / Antithesin / Contrapositio / Gegensatz
+Mimesis,I.3,explained,13,8,Ethophonia / Mimisis / Imitatio / Fuga / Mimeses / Mimesis / Noema / Repetitio / Imitatione / Imitazione / Aemulatio vocum / Nachahmung / Diminutio
+Anabasis,I.4,explained,6,6,Ascensio / Ascensus / Auffahrt
+Anadiplosis,I.4,explained,6,7,ana/epanadiplosis / Anadyplosis / Reduplicatio
+Analepsis,I.4,explained,3,3,ana/epanalepsis
+Antimetabole,I.4,named only,0,1,
+Antistrophe,I.4,named only,0,1,
+Catabasis,I.4,explained,5,6,Descensus / Cantabasis / Subjectum catabatum / Abfahrt
+Circulatio,I.4,explained,9,4,Cyclosis / Kyklosis / Circulatio / Circulo mezo / Circulo mezzo / Circulo / Circulus / Circolo / Circolo mezzo / Halb-Circkel
+Climax,I.4,explained,10,10,Gradatio / Climax
+Confirmatio,I.4,named only,0,1,
+Congeries,I.4,explained,2,3,Congeries / Synathroismus
+Distributio,I.4,explained,3,4,Zergliederung / Distributio
+Ellipsis,I.4,explained,7,6,Verbeißen / Ellipsis
+Epanadiplosis,I.4,explained,3,4,ana/epanadiplosis / Reduplicatio / Epanadiplosis
+Epanalepsis,I.4,explained,5,6,ana/epanalepsis / Resumptio / Epanalepsis / Epanodos / Resumtio
+Exclamatio,I.4,explained,6,5,Ecphonesis / Ecphonisis / Exclamation / Ausruf / Exclamatio / Inclamatio
+Heterolepsis,I.4,explained,3,4,Heterolepsis / Transitus
+Hypallage,I.4,explained,5,3,Hypallage / Fuga contraria / Antimetabole / Antistrophe / Revert / Counterchange
+Hyperbole,I.4,explained,5,3,Hyperbole / Hypobole / Ambitus / Licentia / Modus deficiens / Modus superfluus / Mutatio toni
+Incrementum,I.4,named only,0,1,Auxesis
+Paragoge,I.4,explained,6,4,Manubrium / Supplementum / Expolitio / Cauda / Executore
+Paronomasia,I.4,explained,3,5,Verstärkung / Paronomasie / Polyptoton
+Redundantia,I.4,explained,1,1,
+Schematoides,I.4,explained,2,3,
+Transitus,I.4,explained,19,5,Transitus irregularis / Transitus regularis / Commissura / Durchgang / Celeritas / Deminutio / Quasi transitus / Symblema
+Anaphora,II.1,explained,15,10,Repetitio / Mimesis
+Anaploce,II.1,explained,1,2,
+Apocope,II.1,explained,5,4,
+Aposiopesis,II.1,explained,6,8,Reticentia
+Auxesis,II.1,explained,3,2,Incrementum / Noema
+Faux Bourdon,II.1,explained,10,3,Simul procedentia / Catachresis / Faux Bourdon / Simul mota / Falso Bordone / Falso bordone / Isobatus / Pleonasmus / Falso bordon / Falsobordone
+Fuga imaginaria,II.1,explained,1,1,
+Fuga realis,II.1,explained,1,1,
+Hypobole,II.1,explained,1,1,
+Metalepsis,II.1,explained,3,2,Transumptio / Metalepsis
+Noema,II.1,explained,5,4,Noëma
+Palillogia,II.1,explained,1,1,Palilogia
+Parembole,II.1,explained,2,2,paremobole / Interjectio / Parembole
+Parrhesia,II.1,explained,7,5,Parrhisia / Licentia / Hyperbole
+Pleonasmus,II.1,explained,4,2,Symblema / Syncopa / Falso bordone / Isobatus / Falsobordone
+Symblema,II.1,explained,2,2,
+Syncopa,II.1,explained,1,1,Syneresis
+Antistaechon,II.10,explained,2,3,Antistæchon / Permutatio
+Coulé,II.10,named only,0,1,
+Harpegiatura,II.10,named only,0,1,Harpegiaturae
+Herbeccio,II.10,named only,0,1,
+Metabasis,II.10,explained,2,3,Diabasis / Transgressio / Überschreitung
+Polyptoton,II.10,explained,2,3,Paronomasia
+Prosonomasia,II.10,named only,0,1,
+Synaeresis,II.10,explained,2,2,Sinaeresis / Sineresis
+Tmesis,II.10,explained,4,4,Sectio
+Tremula,II.10,named only,0,1,
+Trilla,II.10,named only,0,1,
+Celeritas,II.11,pointer only,1,1,
+Figura muta,II.11,named only,0,1,
+Acciaccatura,II.12,explained,3,3,Acciacatur / Acciacatura
+Antanaclasis,II.12,named only,0,1,
+Apostrophe,II.12,named only,0,1,
+Epanorthosis,II.12,named only,0,1,Epamorthosis / Epamothosis / Wiederruf
+Expolitio,II.12,explained,1,1,
+Interrogatio,II.12,explained,3,3,Frage / Question / Interrogatio
+Mordant,II.12,named only,0,2,Mordent
+Paradoxus,II.12,named only,0,1,Paradoxa
+Paralepsis,II.12,named only,0,1,Paraleipsis
+Parenthesis,II.12,explained,1,2,Parenthesis / Zwischen-Satz
+Ploce,II.12,named only,0,1,
+Ribattuta,II.12,explained,2,3,Repercussio / Tenuta
+Tenuta,II.12,named only,0,2,
+Diminutio,II.13,explained,3,2,Diminutio Notarum / Diminutio Subjecti / Diminutio
+Imitatio,II.13,named only,0,1,Æmulatio vocum
+Dubitatio,II.14,explained,2,3,Zweifel / Dubitation / Dubitatio
+Gradatio,II.14,named only,0,2,Aufsteigen / Gradation
+Hyperbaton,II.14,explained,3,2,Versetzung / Hyperbatus / Hypobatus / Hyperbaton / Inversion
+Suspensio,II.14,explained,3,3,Aufhalten / Suspension
+Commissura,II.2,explained,4,5,Commissura cadens / Commissura directa / Celeritas / Symblema
+Complexio,II.2,explained,5,6,Complexum / Complexus / Symploce / Symploke / Semplica in the survey / Complexio
+Fuga,II.2,explained,14,7,"Fuga fracta / Fuga partialis / Fuga totalis / Cancrizans / Inversa or contraria / Perpetua or longa / Reciproca / Totalis, ligata, partialis, libera, soluta / In alio sensu / Fuga / Mimesis / Copulatio / Ploce / Fuga imaginaria / Fuga realis / Multisona / Unisona / Fuga integra / Fuga ligata / Fuga mera / Consequens / Dux / Fuga libera"
+Homioteleuton,II.2,explained,2,2,Homoeoteleuton / Homoioteleuton
+Repetitio,II.2,explained,2,5,Mimesis / Repititio / Wiederholung
+Syncopatio,II.2,explained,16,7,Ligatura / Syncopsis
+Homioptoton,II.3,explained,2,3,Homiæoptoton / Homoeoptoton / Homoioptoton / Similiter desinens / Homoioptoton in Kircher
+Pausa,II.3,explained,6,6,Stenasmus / Stenasmus / Suspiratio / Suspiratio / Pausae / Pauses / Caesurae / Figura muta
+Abruptio,II.4,explained,8,6,Repentina abruptio
+Catachresis,II.4,named only,0,1,
+Homoiosis,II.4,explained,1,2,Assimilatio / Homoeosis
+Prosopopoeia,II.4,explained,1,2,Prosopopeia / Prosopopœia
+Anticipatio,II.6,explained,4,3,Prolepsis / Anticipatio notae / Anticipatione della nota / Praeceptio / Praesumptio
+Cadentiae duriusculae,II.6,named only,0,1,Cadentia duriuscula
+Consonantiae impropriae,II.6,explained,2,2,Consonantiae impropriae / Sexta superflua / Tertia deficiens
+Extensio,II.6,explained,2,2,Extensio / Multiplicatio / Agoge
+Inchoatio imperfectae,II.6,named only,0,1,Inchoatio imperfecta
+Longinqua distantia,II.6,explained,1,2,
+Mora,II.6,explained,1,2,Syncopatio
+Multiplicatio,II.6,explained,3,3,Syncopatio / Transitus / Verkleinerung
+Mutatio toni,II.6,explained,8,2,Mixtio modi / Modus superfluus / Transpositio modi / Consociatio modi / Aequatio modi / Extensio modi / Alteratio modi / Mutatio per modum aut tonum / Mutatione
+Passus duriusculus,II.6,explained,1,2,Tertia deficiens
+Prolongatio,II.6,explained,1,2,
+Quaesitio notae,II.6,named only,0,1,
+Quasi-syncopatio,II.6,named only,0,1,Quasisyncopatio
+Quasi-transitus,II.6,named only,0,2,Quasitransitus
+Retardatio,II.6,explained,5,4,
+Saltus duriusculus,II.6,explained,1,2,
+Sexta superflua,II.6,named only,0,1,
+Subsumtio,II.6,named only,0,2,Subsumptio
+Superjectio,II.6,explained,5,4,Accentus
+Syncopatio catachrestica,II.6,named only,0,1,
+Tertia deficiens,II.6,named only,0,1,
+Transitus inversus,II.6,named only,0,1,
+Variatio,II.6,explained,14,5,Variationes / Coloratura / Diminutio / Passaggio
+Accentus,II.7,explained,9,5,"Intendentes, remittentes / Accent / Vorschlag / Überschlag / Accentus Musicus / Circumflexus / Intendens / Remittens / Varius / Accento / Accentus ascendens / Accentus descendens / Überwurf / le port de voix / Stimm-Einfall"
+Bombi,II.7,named only,0,1,Bombus / Schwermer
+Bombilans,II.7,named only,0,2,Figura bombilans
+Circulo,II.7,named only,0,3,Circolo / Circulatio / Circulus
+Circulo mezo,II.7,named only,0,4,Circolo mezzo / Mezocircolo / Circolo Mezzo
+Corta,II.7,explained,3,5,Figura corta / Curta / Corta
+Groppo,II.7,explained,4,5,Groppo / Gruppo
+Messanza,II.7,explained,3,4,Misticanza / Mistichanza / Quodlibet / Mixtio
+Mistichanza composta,II.7,named only,0,1,Misticanza composta
+Passaggio,II.7,named only,0,1,
+Salti composti,II.7,explained,3,2,
+Salto semplice,II.7,explained,2,2,
+Suspirans,II.7,explained,1,2,Figura suspirans / Stenasmus / Suspiratio
+Tirata,II.7,explained,5,5,Tirata mezza / Tirata perfetta
+Tirata meza,II.7,named only,0,1,Tirata mezza
+Tremamento longo,II.7,named only,0,1,
+Tremolo,II.7,explained,7,3,Trillo
+Trilletto,II.7,named only,0,2,
+Trillo,II.7,named only,0,3,Triller
+Asyndeton,II.8,explained,1,2,
+Emphasis,II.8,explained,3,5,Emphasin / Nachdruck / Emphasis
+Epanodos,II.8,explained,2,3,Epanalepsis / Epanodos / Reditus
+Epistrophe,II.8,named only,0,5,Epiphora / Wiederkehr / Epistrophe
+Epizeuxis,II.8,explained,3,4,Adjunctio / Subjunctio / Epizeuxis
+Polysyndeton,II.8,explained,3,3,Polysyntheton / Asyndeton / Emphasis
+Synonymia,II.8,explained,4,3,
+Assimilatio,III.15,explained,2,1,Homoiosis / Assimilatio
+Bombus,III.18,explained,4,1,Bombi / Schwärmer / Bomba / Bombo / Bombilans / Figura bombilans
+Cadentia duriuscula,III.19,explained,1,1,Cadentiae duriusculae
+Epiphora,III.35,explained,5,1,Epistrophe / Epiphora / Wiederkehr
+Homoioptoton,III.43,explained,6,1,Homioteleuton / Homoioteleuton / Homioptoton / Homoioptoton / Similiter desinens / Aposiopesis / Homoeoptoton / Homoeoteleuton
+Inchoatio imperfecta,III.48,explained,1,1,Generalbass / Inchoatio imperfecta
+Palilogia,III.59,explained,3,1,Palillogia
+Repercussio,III.72,explained,2,1,
+Subsumptio,III.79,explained,5,1,Cercar della nota / Quaesitio notae
+Suspiratio,III.81,explained,5,1,Stenasmus

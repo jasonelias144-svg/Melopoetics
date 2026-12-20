@@ -1,6 +1,692 @@
 {
- "note": "Codex (AI) wrote these three packages in December 2026 and left them in the project Drive's Melopoetics folder. Each entry gives the file's source and its SHA-256 as copied here. Files taken from a zip have the same size as the loose copy of the same name in the Drive folder. tools/check_provenance.py checks every entry.",
+ "note": "Codex (AI) wrote these three packages in December 2026 and left them in the project Drive's Melopoetics folder. Each entry gives the file's source and its SHA-256 as copied here. Files taken from a zip have the same size as the loose copy of the same name in the Drive folder. tools/check_provenance.py checks every entry. The catalogue/ files are made from Codex's Study XXXV package by tools/clean_catalogue.py.",
  "files": [
+  {
+   "path": "catalogue/Bach.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Bach.csv",
+   "sha256": "7666cc6bf5224f7af86aeec4b33b64ecea8547604b270221b78bf3c12102b2f2",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Clock-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Clock-35.csv",
+   "sha256": "7e3a5d3df764ab736f534ba6be6017ae639d2307dbb5cc0c47b8a1efa2b69c9c",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Current-catalogue-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Current-catalogue-35.csv",
+   "sha256": "4df5b00a158de5f7efc8fc32f1dc41eae4cac538d7eaeae06b7e7ced8f431072",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Figure-records-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Figure-records-35.csv",
+   "sha256": "c91a1567794fc870f0c232972237767e96cd98cd2748ee73b39ebe565f96e1e7",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Figure-sources-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Figure-sources-35.csv",
+   "sha256": "7eb0ec36401a0555ddcf1fb1449eda5d1069a8339accded6d28d019650ac585c",
+   "changed": "made by tools/clean_catalogue.py; each changed field is listed in catalogue/CHANGES.json"
+  },
+  {
+   "path": "catalogue/Fourteen-batches-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Fourteen-batches-35.csv",
+   "sha256": "d01982dadee10c82f267daf352d38cfbe34dae2e0386a82acae9cb9f319e1f68",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Ground-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Ground-35.csv",
+   "sha256": "a5e34934b46808034a5b78a094ae8afbe5ce71b35d11ff806552ec0d6f3d6828",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Listening-map-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Listening-map-35.csv",
+   "sha256": "f8a7e56df0bf6c24b7428316c296568486ad197673281692281772f027c8e032",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Musica-Poetica.sqlite",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Musica-Poetica.sqlite",
+   "sha256": "1a7af50e9e07e50fcb05ead04d7d537e9c7c264f4ef12a6a050da1d1aca57b94",
+   "changed": "made by tools/clean_catalogue.py; each changed field is listed in catalogue/CHANGES.json"
+  },
+  {
+   "path": "catalogue/Ninth-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Ninth-35.csv",
+   "sha256": "44a23bb63da942b5761a5446b19e13b2c276ff0ad4c4c42b827fdbb26de5fb92",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Notes-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notes-35.csv",
+   "sha256": "3d54e22f694fc474eb7f4a2692ec66bf816a5003c8e90ab0605ac083dff88543",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Performed-notes-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Performed-notes-35.csv",
+   "sha256": "dfff12cf78bfb9f0142939f715912de3b32168ffda2dcce64cc20364771d97c8",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Questions-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Questions-35.csv",
+   "sha256": "61796ef7db2e4bf295d029babf86508bf9059ab734c52493d6d3689b0cad74b5",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Readings-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Readings-35.csv",
+   "sha256": "2a574316f70f08815097e57a47a37bbc44db8ac4cebd09d535b777a60d858d66",
+   "changed": "made by tools/clean_catalogue.py; each changed field is listed in catalogue/CHANGES.json"
+  },
+  {
+   "path": "catalogue/Rests-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Rests-35.csv",
+   "sha256": "13cc7f4542caeba697913a041803baca16b898f0ea1b0e2527e6c52699cd7e65",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Sources-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Sources-35.csv",
+   "sha256": "0728d511f29dbd7ceb421b37cdcd3c89b0b3aec5555612b9ed28d41de98cb130",
+   "changed": "made by tools/clean_catalogue.py; each changed field is listed in catalogue/CHANGES.json"
+  },
+  {
+   "path": "catalogue/Test-plan.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Test-plan.csv",
+   "sha256": "7bc4f4ec8c2a0ca665b39e66a3b82527f188d10d403020e59d0b80516ae22366",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Test-render.json",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Test-render.json",
+   "sha256": "282564ed5ea2f93eff5dc22bd7b164d2453a2977a680dc5718d453fdaf4d1dfc",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Tracks-35.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Tracks-35.csv",
+   "sha256": "3514a0f9d6b879717aba8fa279cd12ce9c69e4097446e1cb5d093389f2a265f0",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Volumes-35.txt",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Volumes-35.txt",
+   "sha256": "503cafa95ed3733285e44cd3cd95c41357ad2febc00783777e1d40c5786eb296",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Your-line.json",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Your-line.json",
+   "sha256": "dc2a7027418dc438640510edd6c4bfbeac5f053e31a5dd628dd24f01b432f367",
+   "changed": null
+  },
+  {
+   "path": "catalogue/Your-line.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Your-line.mid",
+   "sha256": "36beaa4d04d84b86fc4ac6e384f2d22f4704458c1db21181c4784774bbf5ced1",
+   "changed": null
+  },
+  {
+   "path": "catalogue/catalogue.json",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/catalogue.json",
+   "sha256": "4d17ef72549e65fc6b56f21f8052d9b9b0e953ab8487cebd6e87f50fb3e103a1",
+   "changed": "made by tools/clean_catalogue.py; each changed field is listed in catalogue/CHANGES.json"
+  },
+  {
+   "path": "catalogue/notation-35/00-the-other-shore.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 00-the-other-shore.mei",
+   "sha256": "5063b97db0b7d9a3ef53f1d15b5050d4dd5889406cde99f35007ffaaa3c02a2f",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/00-the-other-shore.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 00-the-other-shore.mid",
+   "sha256": "c41066ce7a32f9ac0d11f36ddb086b9dd79fa94ab1104206bebd8e42139e6fee",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/01-the-first-bird.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 01-the-first-bird.mei",
+   "sha256": "840d499f53d6af0eb48d2bcded65d83a35b9453124f1eeea61906a42a09fe146",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/01-the-first-bird.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 01-the-first-bird.mid",
+   "sha256": "81f9ade1e471df69e854c60929962be2cefcb1d4d298a7d338891410f1da0aa5",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/02-a-shaft-of-light.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 02-a-shaft-of-light.mei",
+   "sha256": "1ab083d3858abbac529d6ba9902657ef74a98557e3b5ff404ee80162186b4747",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/02-a-shaft-of-light.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 02-a-shaft-of-light.mid",
+   "sha256": "791354edb37516689eeab2e212e83785d12ecc05e8a2b390339fc011725e3295",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/03-the-long-way-uphill.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 03-the-long-way-uphill.mei",
+   "sha256": "cec55ad83071ec0d41b114f46ece905710a8ae0629cad1b694d4b0a7b47b017e",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/03-the-long-way-uphill.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 03-the-long-way-uphill.mid",
+   "sha256": "f29c6a82ed4cf7c9c3f151031bd285be295563ec3f4a0f195ba8457003c9e8b8",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/04-an-interrupted-word.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 04-an-interrupted-word.mei",
+   "sha256": "78707b98217ff55972b761c5473b4ca709d7e410833009182e4c1fac3ed6c0d6",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/04-an-interrupted-word.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 04-an-interrupted-word.mid",
+   "sha256": "9b7ca263ec0606f2d8a11202e4c56eba6c556468c5f1b8c143d292d7c0640a68",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/05-someone-remembers.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 05-someone-remembers.mei",
+   "sha256": "6db15489181fda44e67843362b756be84c84a109767eeed70f3587376a5b60ae",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/05-someone-remembers.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 05-someone-remembers.mid",
+   "sha256": "fcfb8ed373c4f164c8d3f437f55a34080ceeb3e5fc1268d9cf16f351501c3df9",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/06-between-the-beats.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 06-between-the-beats.mei",
+   "sha256": "ed99ba9d764e02bb1aa777f9032fe468d6df36902aca77a8bf10c16ef7456225",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/06-between-the-beats.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 06-between-the-beats.mid",
+   "sha256": "b47fc42137b092c9612b62a4d71dda57a4ae52a98a189a4ca374f9d143bbe7cc",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/07-on-the-beat.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 07-on-the-beat.mei",
+   "sha256": "6e83d829a906707ea406d97e44d1cbad14239d3085df801ed9a5d5e9e91ae32b",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/07-on-the-beat.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 07-on-the-beat.mid",
+   "sha256": "2ee7ab103ca396f6895f4eac6eacbbdf1c82a740abbccce9d2fa9a2d21ab14d0",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/08-one-breath.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 08-one-breath.mei",
+   "sha256": "fe754a3fd70a462e3e00853084318f1a6cdf188c668981da401c92ff09a3363b",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/08-one-breath.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 08-one-breath.mid",
+   "sha256": "8b1fdedf6127088418fcc0ec7bd2da3ea86570e261175d5df89c12cddda602ac",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/09-a-second-bird.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 09-a-second-bird.mei",
+   "sha256": "a371a70984ea9df4a16698e99f1be002c5d37c6b8545dbd6c9b7c0f20a330210",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/09-a-second-bird.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 09-a-second-bird.mid",
+   "sha256": "599310ffe7168e9663caa26c28a6f4236cc589100730c4bd19fdc0819118b698",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/10-eight-stones.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 10-eight-stones.mei",
+   "sha256": "45465e5e6d920a9b6e08108a1783848f866382e5fe3aa63b4685f39e626f5452",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/10-eight-stones.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 10-eight-stones.mid",
+   "sha256": "d49917ae7e6fbe1da8218b1d2875497418f4c40b39a44f3895740dcd8c208d4d",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/11-thread-of-silver.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 11-thread-of-silver.mei",
+   "sha256": "bab2e21e95219350a992c7672f2c2453fd7c54c7b5fefd6cc823aa46e5b56c1e",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/11-thread-of-silver.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 11-thread-of-silver.mid",
+   "sha256": "b9a3edfae61f541573d175160c8c55035777c9fdf45db4e1d258a444d1bd9566",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/12-another-song.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 12-another-song.mei",
+   "sha256": "81efc64b2a1f0636279ff580d395f2441154bac8e5f04e40329d4bb88b2eda5e",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/12-another-song.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 12-another-song.mid",
+   "sha256": "63a9cff6b63ddc3f83965724ce65dd9c8669495d3d077b9be8a02296993d22e1",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/13-sea-surges.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 13-sea-surges.mei",
+   "sha256": "3007045745c164c0c1b2dcff7e8c7b45f02601a03cb0c3ac6e4c61ace2b759e7",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/13-sea-surges.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 13-sea-surges.mid",
+   "sha256": "3d8ee21a54e2fe75405b04a7ccf58685f5c2abfb3746984cf03b68f8b5b14a48",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/14-equal-in-song.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 14-equal-in-song.mei",
+   "sha256": "5770e234a34b431218074de9a89432d3c752b0d3e267f36d9088898e12dac10c",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/14-equal-in-song.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 14-equal-in-song.mid",
+   "sha256": "c2ba04a40768d5229a6ef2fc913cc2e932bc5751eeb628519ca998529101095b",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/15-the-other-shore-return.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 15-the-other-shore-return.mei",
+   "sha256": "5063b97db0b7d9a3ef53f1d15b5050d4dd5889406cde99f35007ffaaa3c02a2f",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/15-the-other-shore-return.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member 15-the-other-shore-return.mid",
+   "sha256": "18a7cbd6836c4775ad6d767cf2af12d458718e5e5cdd5e73eca8658c38d811b1",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/At-the-ninth.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member At-the-ninth.csv",
+   "sha256": "44a23bb63da942b5761a5446b19e13b2c276ff0ad4c4c42b827fdbb26de5fb92",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/Comparison/One-note-changed.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member Comparison/One-note-changed.mei",
+   "sha256": "2f9867661c231214ea0f78e415d66133a0c60d07b065b4335365c0a72e045e44",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/Comparison/One-note-changed.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member Comparison/One-note-changed.mid",
+   "sha256": "87e73c050b5c420ded4160da452ddf8f048409b6184e7517eea7ad0a95e97b76",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/Credits.md",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member Credits.md",
+   "sha256": "b56512171703d4ead17d9864dc7734c2a1338fd6994241786a6a368148f0298f",
+   "changed": "made by tools/clean_catalogue.py; each changed field is listed in catalogue/CHANGES.json"
+  },
+  {
+   "path": "catalogue/notation-35/Ground.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member Ground.csv",
+   "sha256": "a5e34934b46808034a5b78a094ae8afbe5ce71b35d11ff806552ec0d6f3d6828",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/Playlist.csv",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member Playlist.csv",
+   "sha256": "7e3a5d3df764ab736f534ba6be6017ae639d2307dbb5cc0c47b8a1efa2b69c9c",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-a.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-a.mei",
+   "sha256": "84a12295c1eb9dd1969d17332b830c5dee7f495116ca5ebb1e6668a0806b883a",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-a.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-a.mid",
+   "sha256": "38ad14e5c586f733bf3e2ef098a72698d3086f0ed5b132c9676cadac49edfd99",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-b.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-b.mei",
+   "sha256": "0c9bd4eb4cc8c25a5231466a6cd8172af6e3e0ba8bd409ff7d1a1579a22b2f6c",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-b.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-b.mid",
+   "sha256": "d41bc89490b613e397dc00c47e4921d02383d03d19d012bbdb05c643644bbd5b",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-c.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-c.mei",
+   "sha256": "5faf57daa374a1b3cf602d3ec93d7b0c0ef8a21a82b0914416d02bea86db6d0a",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-c.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-c.mid",
+   "sha256": "5a195400a598b592df48a46159557a0e72fd1835d0b044e907d6c853b8ce5e48",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-d.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-d.mei",
+   "sha256": "a205b25abfb0a9976c7d26332f98355311a425083e2c2a1b24e2fed9f6eed231",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-d.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-d.mid",
+   "sha256": "c3a2ca88869f39f6fd5c5f9d9795f7589cf82199efb1797d9102f38c89799452",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-e.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-e.mei",
+   "sha256": "a12ccbb67c6048f7476a3e3bb1272df2b520bfda6acfcbc111a1a258f4f023fe",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-e.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-e.mid",
+   "sha256": "0f48a97e2ea81b22ff095e9e21b2a86fe3306f9d8087f6cf2368704f58575d1f",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-f.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-f.mei",
+   "sha256": "9b579a55285d631f3407ad364e9bb683e9940ce66c6968aab3f7581dc20f908f",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-f.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-f.mid",
+   "sha256": "602e71dc04fcf2a9962ba5f03248989de79fc9f169ad8f79af919eef96962c49",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-g.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-g.mei",
+   "sha256": "956e951b1b47d662961cb12e4aa9e94283fb93e9a7e24243d765cd82eae641f3",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-g.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-g.mid",
+   "sha256": "86a8958ce88e23d919814d532b4c0e95aeea98e48cf81f877f59ec491b283868",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-h.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-h.mei",
+   "sha256": "1325b28ce10151568a3cee51c99d6173e0053e267a5c3b9c16460a48ce136764",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-h.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-h.mid",
+   "sha256": "6558ec271d944dfc1767ee26021bb157016b51e61e7bbb0401d4d81a8b36cdd4",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-i.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-i.mei",
+   "sha256": "f1e806dfb971d2826ec318d8ac0d7167c9a4db2bd68c1feb7f77dfaf1dcc73c5",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-i.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-i.mid",
+   "sha256": "ae0c1d3793fec9b79781aca95f1641d839416e69aade93b037720860977b2b9d",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-j.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-j.mei",
+   "sha256": "b10159c6200459d665d2fdbce73cf34b717f768246da96b0e9881ab5c72ce247",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-j.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-j.mid",
+   "sha256": "d375256c3de34c49ed736915c760470cca914a4effef65a6a43c5ff9d1db3d11",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-k.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-k.mei",
+   "sha256": "da1af950b79449b8c2965289633ce16d3feafc7d878411e2b059ca5f712a4b0b",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-k.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-k.mid",
+   "sha256": "2797098021b3c522120f7f474b61d9ed013fa73b7fe238f28538a603b2122bf7",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-l.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-l.mei",
+   "sha256": "a6a07068fe66090ba3eeed2b24c8f8ede8759ad945db93340be748e5a6703fdd",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-l.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-l.mid",
+   "sha256": "9a3c7d7dfeef01048307e91329734538f1f3680902669459ecfad256bb5df35e",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-m.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-m.mei",
+   "sha256": "b5bc9d94e7ee4aa306cd0368c2a29f83d872813e55f1c770d784ec3ed3f1ffe9",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-m.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-m.mid",
+   "sha256": "82642941480a5f118c66d5ad87be7020255912a70725133205f61e0056eba0a5",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-n.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-n.mei",
+   "sha256": "e0bbee71d11828fe21d6d75b83e6fb59256efd8813166a83cb80d0c219e051ba",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-n.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-n.mid",
+   "sha256": "2a42da5ad81cd535d4910d819fd60420c8e971cfa2f52999920c2660df935efc",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-o.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-o.mei",
+   "sha256": "b715cda973be29cb3ea4b083e438b75c9124cde84b87e4b9c3a9b824f95d999a",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-o.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-o.mid",
+   "sha256": "bf0de2bd99804afde12cd760e07c518d22815cd7bf8e803f09379d836372f7b2",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-x.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-x.mei",
+   "sha256": "f57876aa1e913c00727d729d442bb7b00a845881fb3a46031d84d857ac707e35",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-x.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-x.mid",
+   "sha256": "00acc82650317f91aa95e998ef5c1152064098b2e469b1afbf29ff52ec0d813c",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-y.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-y.mei",
+   "sha256": "8adba19e5b6ab0a32270ee3210be5e8586e427ea2f63ba12c9c6c475e93764ce",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-y.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-y.mid",
+   "sha256": "1ec1f5e7cebf34eff4cac945be59c1f927dcb3d6230e2a73ccc1770af22b4524",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-z.mei",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-z.mei",
+   "sha256": "7b4eca77ac4d2b727b4811fd90350717000987323ca5b3137baab34dba5bee2d",
+   "changed": null
+  },
+  {
+   "path": "catalogue/notation-35/study-z.mid",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/Notation-35.zip, member study-z.mid",
+   "sha256": "a6cc2321a8cbec6389b5eeeaa7fe93d865c6fed002e0adab044dfe104736c65f",
+   "changed": null
+  },
+  {
+   "path": "catalogue/scores.json",
+   "source": "Study-35-rebuild.zip (project Drive, Melopoetics, file 1sTQ3D9PANdwItkROjrWhyAwByLo_xt8P, SHA-256 1f9e5c42ce987d6c5f557815f9ccd52e73b964d1fca0ccbb0aaaa0ff6ea4761c)",
+   "source_path": "records/scores.json",
+   "sha256": "a12d47db5643e31fe2ab60ebc5a7814f56a99863cdaafe02722a52d46943c901",
+   "changed": null
+  },
   {
    "path": "packages/figure-study/README.md",
    "source": "20261220T0735Z-codex-Study-source-and-catalogue.zip (project Drive, Melopoetics, file 1mrKbjkZa4JMCRW-U0scOqq3kc5z6HQ8k)",

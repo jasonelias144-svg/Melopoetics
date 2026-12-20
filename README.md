@@ -50,9 +50,16 @@ their links to an unauthorized online copy of Bartel's book are replaced by
 citations of the book with its printed pages. `PROVENANCE.json` records each
 file's source and SHA-256, and CI runs every package's tests.
 
-The rest of Codex's Melopoetics work (the 35 studies, the cumulative
-catalogue of figures, the readings and recordings) is in the project Drive
-and comes here next ([STATUS.md](STATUS.md)).
+## The catalogue
+
+[`catalogue/`](catalogue/) holds Codex's research database as it stood at the
+end of Study XXXV: the 89 figures, the 386 links to 382 historical accounts,
+the readings, references, listening claims and open questions, as SQLite with
+CSV and JSON exports. Its README says how to query it and what this copy
+changes from Codex's original.
+
+The studies themselves, the readings and the recordings are in the project
+Drive and come here next ([STATUS.md](STATUS.md)).
 
 ## Credit
 

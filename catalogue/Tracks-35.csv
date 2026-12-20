@@ -1,0 +1,272 @@
+﻿id,title,base,who,basis,bar_one,total_bars,lanes,seconds,score_url_id,edition_note
+D,The long B,dotted-note,"C. Bernhard, Tractatus, via Bartel pp. 168–69. Organ study by Codex (AI).",After Bernhard,1,2,Upper / Bass,6.925792,AB169,Read the long B against the preceding example on p. 168.
+E,Inside a phrase,inside-a-phrase,"C. Bernhard, Tractatus, via Bartel pp. 168–69. Organ study by Codex (AI).",After Bernhard,1,2,Upper / Bass,6.925792,AB168,A torn note in context. Count the extra attacks in both parts.
+H,The missing dot,a-single-eighth,One-variable intervention by Codex (AI) after C. Bernhard. Not a historical example.,Controlled edit,1,2,Upper / Bass,6.925792,AB169,Only the last eighth of the dotted B becomes a rest. An invented comparison.
+Y,One voice arrives,one-voice-arrives,"C. Bernhard, Tractatus, via Bartel pp. 168–69. Organ study by Codex (AI).",After Bernhard,1,4,Upper / Bass,13.241584,AB168,"Two short comparisons with the upper line broken off. A single flat in the signature, as printed."
+X,Both voices arrive,both-voices-arrive,"C. Bernhard, Tractatus, via Bartel pp. 168–69. Organ study by Codex (AI).",After Bernhard,1,4,Upper / Bass,13.241584,AB169,Two short comparisons with the upper line complete. A complete or altered first bar does not imply an exact counterfactual.
+I,After the bass leaves,ja-komm,"J. S. Bach, BWV 106/2d, last four bars. Four voices + continuo reduced for organ by Codex (AI).",Reduction of Bach,52,4,Soprano / Alto / Tenor / Bass / Continuo,15.447792,AB106,Four singing parts and bass line only. Ornament signs left plain in sound. Fermata given finite time.
+P,Three missing downbeats,three-downbeats,"J. S. Bach, BWV 1049/iii. BGA XIX p.124. Five lines for organ by Codex (AI).",Reduction of Bach,1,19,Solo violin / Recorder I / Ripieno II / Viola / Continuo,24.921848,AB1049,"Solo violin, recorder I, second ripieno violin, viola and bass, at a study tempo. Omitted lines checked for the three shared gaps. Page-relative bars."
+T,The Last Syllable,the-last-syllable,"Codex (AI) for Jason, 19 December 2026. A trio after a broken sentence, McAll and C. Bernhard.",New trio,1,32,First voice / Reply / Ground,87.344404,,"In reply to Jason. A new composition, not an attribution to Bach. The file includes a gallery acoustic. The player separates the dry voices."
+XXI-A,The written line,bow-plain,"Mattheson · 1739 · §26 · Codex (AI), organ study",Delivery,1,4,Voice,6.625952,JM113,"Print in soprano clef. Here in treble, two groups of eight syllables, with editorial 2/4."
+XXI-B,Keiser’s turn,bow-inflected,"Mattheson · 1739 · §26 · Codex (AI), organ study",Delivery,1,4,Voice,6.625952,JM114,"As A, with the time of beug divided into two sixteenths. Upper F, then G in the repeat."
+XXI-U,G major,touch-clear,"After Walther · 1732 · p. 6 · Codex (AI), organ study",Chord,1,1,B / G / D / Bass,2.550001,JGw26,"A control. G2 plus D4, G4 and B4. All stable keys last two seconds."
+XXI-C,A brief F sharp,touch-brief,"After Walther · 1732 · p. 6 · Codex (AI), organ study",Chord,1,1,B / G / D / Bass / F sharp,2.550001,JGw26,"Add F#4 at the same instant, lift it after one twelfth of a second. The release tail continues."
+XXI-X,The F sharp stays,touch-held,"After Walther · 1732 · p. 6 · Codex (AI), organ study",Chord,1,1,B / G / D / Bass / F sharp,2.550001,JGw26,Experimental held control. The accidental now lasts as long as the other four keys.
+XXI-S,Soprano I,resurrexit-soprano,"Bach · BWV 232 · Et resurrexit · mm. 1–3 · Codex (AI), organ study",Mass,1,3,Soprano I,5.239095,BA232,Only soprano I. Retain the opening rests of the vocal part.
+XXI-T,Tenor,resurrexit-tenor,"Bach · BWV 232 · Et resurrexit · mm. 1–3 · Codex (AI), organ study",Mass,1,3,Tenor,5.239095,BA232,Only tenor. The octave clef gives the true register.
+XXI-D,From unison,resurrexit-two,"Bach · BWV 232 · Et resurrexit · mm. 1–3 · Codex (AI), organ study",Mass,1,3,Soprano I / Tenor,5.239095,BA232,"Two unchanged parts, initially in literal unison."
+XXI-F,All five voices,resurrexit-five,"Bach · BWV 232 · Et resurrexit · mm. 1–3 · Codex (AI), organ study",Mass,1,3,Soprano I / Soprano II / Alto / Tenor / Bass,5.239095,BA232,"Five vocal lines, no orchestral or continuo parts. Modern clefs. Printed pitches and values, editorial release."
+XXI-W,Before the tenor,wachet-string-line,"Bach · BWV 140/4 · upper strings · Codex (AI), organ study",Index,0,3,Upper strings,4.765384,BA140,Pickup through the rest before a new pickup. One string line rendered on organ.
+XXI-R,One takes a breath,one-takes-a-breath,Codex · a new organ trio (AI),Response,1,16,Upper / Middle / Pedal,32.296208,BW21,A new organ trio. Staggered turns in bars 6 and 12. Hear the short shared rest in bar 14.
+XXII-N,The same four voices,the-same-four,"Codex (AI), demonstration for organ",Choirs,1,4,Soprano / Alto / Tenor / Bass,10.48,EC22,Four parts coalesce in bar 3. The same four repeat bar 3 at the same level.
+XXII-D,The pair returns,the-pair-returns,"Codex (AI), demonstration for organ",Choirs,1,6,Soprano / Alto / Tenor / Bass,15.28,EC22,The four parts rise by a whole tone. The pair recurs once.
+XXII-H,Another four answer,across-the-gallery,"Codex (AI), demonstration for organ",Choirs,1,6,Choir I Soprano / Choir I Alto / Choir I Tenor / Choir I Bass / Choir II Soprano / Choir II Alto / Choir II Tenor / Choir II Bass,15.28,EC22,"Independent parts in two choirs alternate I, II, I, II. The stereo field marks the exchange."
+XXII-B,The ground in F minor,weinen-ground,"J. S. Bach, BWV 12/2, mm. 1–4",Bass,1,4,Continuo,11.314792,B12c,"Continuo only, 3/2. The printed three-flat signature is retained."
+XXII-M,The ground in E minor,crucifixus-ground,"J. S. Bach, BWV 232, Crucifixus, mm. 1–4",Bass,1,4,Continuo,11.314792,B232c,Continuo only. The quarter pulse is matched to the cantata for comparison.
+XXII-W,From Weinen to Klagen,weinen-entries,"J. S. Bach, BWV 12/2, mm. 1–4, three parts",Voices,1,4,Soprano / Alto / Continuo,11.314792,B12c,"Soprano and alto with continuo, mm. 1–4. Ties carry one attack across the bar. Other parts are omitted."
+XXII-X,If the alto kept the interval,an-experiment,"Codex (AI), altered alto after Bach, experimental control",Voices,5,4,Soprano II / Alto / Continuo,11.314792,EC22,Experiment. The three attacks of the opening alto F in the Mass are raised to F sharp. Every other event is retained.
+XXII-C,The alto Bach wrote,crucifixus-entries,"J. S. Bach, BWV 232, Crucifixus, mm. 5–8, three parts",Voices,5,4,Soprano II / Alto / Continuo,11.314792,B232c,"Soprano II and alto with continuo, mm. 5–8. The F natural sounds against the held B. Other parts are omitted."
+XXII-P,Through a Photograph,through-a-photograph,"Codex (AI), new organ trio on three haiku",Poem,1,18,Words / Countervoice / Pedal,38.765085,EC22,"An organ trio. The upper part carries the words in the score. The two pairs of hinge lines preserve pitch, rhythm and speed, with new supporting parts."
+XXIII-N,The customary third,third,"Codex (AI), an alteration of Vogt’s penultimate eighth",Cadence,0,4,Voice / Bass,8.688229166666666,A23,"Editorial F sharp over D. The customary third, reduced by octaves."
+XXIII-E,The last G arrives early,early,"Codex (AI), an alteration of Vogt’s penultimate eighth",Cadence,0,4,Voice / Bass,8.688229166666666,A23,Editorial division of the penultimate eighth. G enters one sixteenth early and is rearticulated.
+XXIII-V,Iam stat immobilis,immobilis,"M. Vogt, Conclave, p. 150",Cadence,0,4,Voice / Bass,8.688229166666666,VGp150,"Vogt. A pickup, two full measures and a final quarter. The last G over D gives a fourth, reduced by octaves."
+XXIII-B,"First the sentence, then the reply",after-sterben,"J. S. Bach, BWV 106/2d · BG XXIII, p. 161, lower system bar 3 to p. 162, first beat",Bach,1,3,Soprano / Alto / Tenor / Bass / Continuo,7.985270833333334,B161,McAll 718. Voices and continuo at the first Ja. Ties from before the extract are sounded at its beginning.
+XXIII-J,This time they overlap,over-sterben,"J. S. Bach, BWV 106/2d · BG XXIII, p. 163, lower system to p. 164, first beat",Bach,1,5,Soprano / Alto / Tenor / Bass / Continuo,14.3010625,B163,Later overlap. Four vocal lines and continuo. A local measure count for both excerpts.
+XXIII-F,One last note in full,a-full-note,"Codex (AI), controlled variant of Vogt’s questions",Rest,1,4,Voice / Continuo,8.2385,A23,"Editorial closing G sung on the last syllable as a continuation, over the last bass C."
+XXIII-K,The singer lets go,cut-off,"Codex (AI), controlled variant of Vogt’s questions",Rest,1,4,Voice / Continuo,8.2385,A23,The added G lasts a sixteenth instead of a quarter.
+XXIII-Q,Quis ergo ridet me?,vogt-asks,"M. Vogt, Conclave, pp. 150–151",Rest,1,4,Voice / Continuo,8.2385,VGp151,Vogt. A rest in the voice over a closing C in the bass.
+XXIII-S,A rest for both,we-wait,"Codex (AI), controlled variant of Vogt’s questions",Rest,1,4,Voice / Continuo,8.2385,A23,One experimental omission relative to Vogt. Remove the final C in the bass.
+XXIII-L,F to G flat · equal,equal-flat,"Codex (AI), interval comparison",Tuning,1,1,Voice,4.037895833333334,A23,"Equal temperament. F to G flat, 100 cents."
+XXIII-R,F to F sharp · equal,equal-sharp,"Codex (AI), interval comparison",Tuning,1,1,Voice,4.037895833333334,A23,"Equal temperament. F to F sharp, identical sound to the preceding trial."
+XXIII-D,F to G flat · limma,limma,"Codex (AI), interval comparison",Tuning,1,1,Voice,4.037895833333334,A23,"F to G flat, 256/243, the Pythagorean limma."
+XXIII-T,F to F sharp · apotome,apotome,"Codex (AI), interval comparison",Tuning,1,1,Voice,4.037895833333334,A23,"F to F sharp, 2187/2048, the Pythagorean apotome."
+XXIII-P,Room for Two More,room-for-two-more,"Codex (AI), an organ trio in fourteen bars",Poem,1,14,The opening voice / The answering voice / Pedal,34.622770833333334,A23,Fourteen bars for organ. Upper voice stops in bar 12. The answer anticipates the closing G by an eighth.
+XXIV-N,A single gesture,one-tree,Codex (AI),Trees,1,4,West / East / Ground,9.4514375,A24,"A downward gesture, a recovery and a turn toward the light. The east staff rests."
+XXIV-E,Two together,two-together,Codex (AI),Trees,1,4,West / East / Ground,9.4514375,A24,Second branch at the same time. Both trees have distinct heights.
+XXIV-V,A travelling answer,a-travelling-answer,Codex (AI),Trees,1,4,West / East / Ground,9.4514375,A24,The identical east branch enters one beat later in each measure.
+XXIV-B,Cedern müssen von den Winden,cedars-in-the-wind,"J. S. Bach, BWV 150, no. 5. BGA XXX, pp. 315–316",Bach,1,9,Bassoon / Alto / Tenor / Bass / Continuo,19.717208333333332,B315,"Organ reading, bars 1–9. Bassoon at the pitch of the voices."
+XXIV-J,Bassoon and continuo,two-bass-parts,"J. S. Bach, BWV 150, no. 5. BGA XXX, pp. 315–316",Bach,5,5,Bassoon / Continuo,11.345104166666667,B315,Only bassoon and running continuo from bars 5–9.
+XXIV-U,The three singers,three-singers,"J. S. Bach, BWV 150, no. 5. BGA XXX, pp. 315–316",Bach,5,5,Alto / Tenor / Bass,11.345104166666667,B315,"Only alto, tenor and bass in bars 5–9. Ties cross the downbeat of bar 8."
+XXIV-F,Sky and leaves and light,with-and,Codex (AI),Words,1,2,Voice / Bass,5.986375,A24,The two conjunctions each get one beat.
+XXIV-K,"Sky, leaves, light",without-and,Codex (AI),Words,1,2,Voice / Bass,5.986375,A24,Hold each noun in place. Let the bass continue under the two openings.
+XXIV-Q,Grow again,grow-again,Codex (AI),Height,1,3,High / Middle / Low,7.803083333333333,A24,"Three iterations in consonant blocks, fixed attack intensities at corresponding points."
+XXIV-S,"Three calls, four taps, a swarm",swarm,Codex (AI),Texture,1,3,Solo,7.546666666666667,A24,"Three spaced, then four quick strokes. Four linked groups in bar 3."
+XXIV-L,A gentler approach,mild-approach,"Codex (AI), one change to Bernhard",Cadence,1,2,Voice / Bass,7.737145833333333,A24,Change the E on beat four to C. The bass stays on F.
+XXIV-R,A major seventh,a-major-seventh,"C. Bernhard, Tractatus, p. 82, via Bartel, p. 214",Cadence,1,2,Voice / Bass,7.737145833333333,MP214,"Bernhard via Bartel. E against F, a compound major seventh."
+XXIV-T,Round either way,round-either-way,"W. C. Printz, Phrynis II, p. 64, via Bartel, p. 218",Circle,1,2,Solo,4.88,MP218,Two orientations of the whole figure from Printz. The pulse is editorial.
+XXIV-P,One Beat Later,one-beat-later,Codex (AI),Poem,1,14,West / East / Ground,31.756354166666668,A24,"Original fourteen-bar organ trio. A delayed neighbor, a swarm, a turn, a rise and a closing descent."
+XXV-A,Up and closer,up-and-closer,Codex (AI),Steps,1,4,Branch,7.195791666666667,A25,"Higher openings, increasing level."
+XXV-B,Up and away,up-and-away,Codex (AI),Steps,1,4,Branch,7.195791666666667,A25,"The same notes as A, with the four levels reversed."
+XXV-C,Down and away,down-and-away,Codex (AI),Steps,1,4,Branch,7.195791666666667,A25,"Lower openings, decreasing level."
+XXV-D,Down and closer,down-and-closer,Codex (AI),Steps,1,4,Branch,7.195791666666667,A25,"The same notes as C, with the four levels reversed."
+XXV-K,A ladder going down,a-ladder-going-down,"J. Burmeister, Musica poetica, via Bartel, p. 222. Opening, values divided by four.",Ladder,1,3,Climax,8.152729166666667,MP222,Two descents. Values divided by four and opening three bars retained.
+XXV-V,"Ambo, once again",ambo-once-again,"Codex (AI) · Virgil, Eclogue VII.4–5",Verse,1,8,Corydon / Thyrsis / Ground,21.305541666666667,V7,"First line alone above the ground, then the answer. The syllables am-bo return on D and C."
+XXV-W,The joins sounded,the-joins-sounded,"J. Burmeister, Hypomnematum, via Bartel, p. 231 · editorial reattacks",Chords,1,5,Upper / Middle / Lower,14.833479166666667,MP231,Four deliberate fresh attacks in the top part.
+XXV-G,The joins held,the-joins-held,"J. Burmeister, Hypomnematum, via Bartel, p. 231",Chords,1,5,Upper / Middle / Lower,14.833479166666667,MP231,Burmeister’s four upper ties. The two lower parts travel in thirds.
+XXV-L,"Two spellings, one key",two-spellings-one-key,"Codex (AI) · after C. Bernhard and Bartel, pp. 232–233",Tuning,1,4,Upper / Lower,8.88,MP233,"A modern equal-tempered comparison. Melody then harmony, twice."
+XXV-R,"Two ratios, one starting note",two-ratios-one-note,"Codex (AI) · after C. Bernhard and Bartel, pp. 232–233",Tuning,1,4,Upper / Lower,8.88,MP233,Two ratios calculated from F. The first is 75/64 and the second is 6/5.
+XXV-T,Which note takes two?,which-note-takes-two,"W. C. Printz, Phrynis II, p. 54, via Bartel, p. 234. Six groups rebarred.",Three,1,2,Corta,6.253125,PZ54,"Six groups from Printz. Three repeated C’s with one lengthened, then a changing contour."
+XXV-M,Room inside a note,room-inside-a-note,Codex (AI),Division,1,4,Branch / Ground,13.1876875,A25,Four quarters. A filled bar. A compressed figure. A further variation.
+XXV-J,Two clocks in one canon,von-himmel-hoch-four,"J. S. Bach, BWV 769, Variatio IV · mm. 1–4, principal notes",Bach,1,4,Upper canon / Free voice / Lower canon / Chorale,18.99320833333333,BA769,Principal notes. Opening ornaments omitted. The last upper note is cut at the end of measure four.
+XXV-P,Under the Rustling Oak,under-the-rustling-oak,"Codex (AI) · text by Virgil, Eclogue VII.4–5",Verse,1,14,Corydon / Thyrsis / Ground,37.82839583333333,V7,Fourteen bars for fourteen pairs of syllables. Two organ lines and ground. A new setting of Virgil VII.4–5.
+XXVI-A,At the threshold I,at-the-threshold-i,"Codex (AI) · after Virgil, Eclogue I.5",Emphasis,1,6,Walker,13.152729166666667,A26,Gain raised on Who. Compare anonymously with B.
+XXVI-B,At the threshold II,at-the-threshold-ii,"Codex (AI) · after Virgil, Eclogue I.5",Emphasis,1,6,Walker,13.152729166666667,A26,"Gain raised on mine. Same tune, syllables, tempo, registration and pan."
+XXVI-V,One sentence under the beech,under-the-beech,"Codex (AI) · Virgil, Eclogue I.5",Distributio,1,4,Singer,13.031895833333333,VIR1,The Latin line sung inwardly to one part.
+XXVI-W,The beech teaches back,the-beech-teaches-back,"Codex (AI) · freely divided from Virgil, I.5",Distributio,1,8,Singer / Grove / Ground,23.737145833333333,VIR1,The first portion grows before the remainder is entrusted to another voice.
+XXVI-C,A path by the water,a-path-by-the-water,Codex (AI),Dubitatio,1,5,Path / Shade / Ground,15.3026875,A26,"Three shared bars, then a route to C."
+XXVI-D,A path into shade,a-path-into-shade,Codex (AI),Dubitatio,1,5,Path / Shade / Ground,15.3026875,A26,The same three bars before a turn to A minor.
+XXVI-E,A fourth stays,a-fourth-stays,"C. Bernhard, Tractatus, p. 84, in Bartel, p. 248",Ellipsis,1,2,Melody / Bass,8.748854166666666,MP248,"Bernhard’s first two bars under the heading, without continuo realization."
+XXVI-F,One note restored,one-note-restored,Codex (AI) · controlled change to Bernhard,Ellipsis,1,2,Melody / Bass,8.748854166666666,MP248,Our control. Change only the last eighth of the upper part over A from D to C sharp.
+XXVI-G,The printed correction,the-printed-correction,"C. Bernhard, Tractatus, p. 84, in Bartel, p. 248",Ellipsis,1,2,Melody / Bass,8.748854166666666,MP248,The printed alternative also changes the approach.
+XXVI-I,Garden · the call,garden-213-call,"J. S. Bach · BWV 213/5 · mm. 19–20, solo only",McAll 760,19,2,Hercules,5.38,BA213,"Garden. 213/5, opening vocal phrase with its tied attack."
+XXVI-J,Church · the call,church-248-call,"J. S. Bach · BWV 248 IV, 39 · mm. 19–20, solo only",McAll 760,19,2,Soprano,5.38,BA248,"Church. 248/39, up a minor third."
+XXVI-K,Garden · give me your answer,garden-213-answer,"J. S. Bach · BWV 213/5 · mm. 43–45, voices only",Answer,43,3,Hercules / Echo,7.63,BA213,The first Nein is sung by Hercules.
+XXVI-L,Church · you yourself say,church-248-answer,"J. S. Bach · BWV 248 IV, 39 · mm. 43–45, voices only",Answer,43,3,Soprano / Echo,7.63,BA248,The principal part says nein twice before the response.
+XXVI-P,Who Will Teach Them Mine?,who-will-teach-them-mine,"Codex (AI) · an answer to Virgil, Eclogue I.5",Poem,1,24,Walker / Grove / Stream,53.05939583333333,A26,A new haiku in two lines of music with a moving ground. No voice samples.
+XXVII-A,One gate,one-gate,Codex (AI) · three miniature cadences in the second version,Epanadiplosis,1,6,Walker / Ground,14.726145833333334,A27,The first and last bars have the same notes and durations.
+XXVII-B,Three paths,three-paths,Codex (AI) · three miniature cadences in the second version,Epiphora,1,6,Walker / Ground,14.726145833333334,A27,"Compare bars two, four and six after distinct approaches."
+XXVII-C,Speak it once more,singet-return,"Codex (AI) · verbs after J. G. Ahle, p. 17",Epanalepsis,1,6,Voice,10.522854166666667,AH17,"Three verbs twice in the same order, a control."
+XXVII-D,Walk the words home,singet-back,"Codex (AI) · verbs after J. G. Ahle, p. 17",Epanodos,1,6,Voice,10.522854166666667,AH17,Three verbs return in reverse. The internal syllables keep their order.
+XXVII-E,From the left,offering-from-the-left,"J. S. Bach · BWV 1079, Canon a 2 · bars 1–18",McAll 27,1,18,Out,40.88004166666666,BA1079R,One reading of the line from the left.
+XXVII-F,From the right,offering-from-the-right,"J. S. Bach · BWV 1079, Canon a 2 · bars 1–18",McAll 27,1,18,Back,40.88004166666666,BA1079R,"The same events backwards, with the rest and three ties."
+XXVII-G,The two walkers,offering-two-walkers,"J. S. Bach · BWV 1079, Canon a 2 · bars 1–18",McAll 27,1,18,Out / Back,40.88004166666666,BA1079R,"The complete lines together. The registers, stops, stereo and tempo are editorial."
+XXVII-N,One attack,one-span-1,"J. Mattheson · §45, p. 243",Epizeuxis,1,2,Voice,5.38,JM243,Mattheson. One sound fills three beats.
+XXVII-H,Two attacks,one-span-2,Codex (AI) · after Mattheson,Epizeuxis,1,2,Voice,5.38,A27,Our two attacks occupy the same three beats.
+XXVII-I,Three attacks,one-span-3,Codex (AI) · after Mattheson,Epizeuxis,1,2,Voice,5.38,A27,Our three equal attacks occupy those beats.
+XXVII-O,Four attacks,one-span-4,"J. Mattheson · §45, p. 243",Epizeuxis,1,2,Voice,5.38,JM243,"Mattheson. Four attacks in a long, short, short, long grouping."
+XXVII-J,Someone is here,someone-is-here,Codex (AI) · a sixth above the gate,Exclamatio,1,2,Cry / Beneath,7.195791666666667,A27,"The same cry above F, B flat, F, B flat."
+XXVII-K,Is someone here?,is-someone-here,Codex (AI) · a sixth above the gate,Exclamatio,1,2,Cry / Beneath,7.195791666666667,A27,"The same cry above D, A, C, D."
+XXVII-L,One beat above A,one-beat-above-a,Codex (AI) · a study after Bernhard,Extensio,1,3,Held / Bass,10.3536875,A27,The fourth above A lasts one beat after the bass moves.
+XXVII-M,Three beats above A,three-beats-above-a,Codex (AI) · a study after Bernhard,Extensio,1,3,Held / Bass,10.3536875,A27,The fourth above A lasts three beats after the bass moves.
+XXVII-P,When the songs may rest,when-the-songs-may-rest,"Codex (AI) · after Virgil, Eclogue VIII.68 and 109",Song,1,16,Reeds / Song / Ground,36.301375,VIR8r,Two calls and a release after Virgil. The first two appearances of the sung part match over changing surroundings.
+XXVIII-A,Three lower voices,three-below,Orlando di Lasso,Faux Bourdon,35,2,Altus / Tenor / Bassus,7.6405625,LO28,"Bars 35–36, altus, tenor, bassus. Shorter values. The four common steps arrive in bar 36."
+XXVIII-B,Three upper voices,three-above,Orlando di Lasso,Faux Bourdon,38,2,Cantus / Altus / Quintus,7.6405625,LO28,"Bars 38–39, cantus, altus, quintus. Shorter values. Ties to bar 40 stop at the edge of the extract."
+XXVIII-C,A fourth from above,vogt-fourths,Mauritius Vogt,Faux Bourdon,1,2,High / Middle / Bass,7.737145833333333,VGp4,"Vogt, p. 4. Three parts on separate staves. At the two-note penultimate sonority the middle part is silent."
+XXVIII-D,"One part, twice",one-twice,Codex (AI),Fuga,1,8,Guide / Follower,20.08,A28,"A six-bar model returns after two bars, one octave lower, through the last attack."
+XXVIII-E,The answer takes a path,two-paths,Codex (AI),Fuga,1,8,Guide / Follower,20.08,A28,The same head is retained. At bar 5 beat 2 the answer departs.
+XXVIII-F,I too will follow,bach-follow,J. S. Bach,Fuga,0,41,Flutes I and II / Soprano / Continuo,59.524625,BA245,"BGA XII.1, p. 25. Upbeat through the first eighth of bar 40. Melody, flute unison and written bass. Trill marked, unexpanded. Selected slurs. Editorial articulation, dynamics and tempo."
+XXVIII-G,The first pitch returns,printz-turn,Wolfgang Caspar Printz,Groppo,1,1,Line,3.1022291666666666,MP291,Two small turns as in Bartel after Printz. One bar for comparison.
+XXVIII-H,Shift the starting point,move-the-accent,Codex (AI),Groppo,1,1,Line,3.1022291666666666,A28,Each of G’s four-note groups rotates one place.
+XXVIII-I,Before the turn,mattheson-before,Johann Mattheson,Groppo,1,1,Line,4.750958333333333,MP292,The unadorned example after Mattheson in Bartel.
+XXVIII-J,A cluster of eight,mattheson-after,Johann Mattheson,Groppo,1,1,Line,4.750958333333333,MP292,Eight attacks replace the first half of the bar. Compare the 1739 beaming and barline.
+XXVIII-K,Step into B,a-place-for-b,Codex (AI),Heterolepsis,1,2,Upper / Bass,7.113770833333334,A28,New approach from A over a sustained bass. A listening control.
+XXVIII-L,Borrow the B,the-borrowed-b,Christoph Bernhard,Heterolepsis,1,2,Upper / Bass,7.113770833333334,MP294,Bernhard’s first example as given in Bartel. An E before the B.
+XXVIII-M,The expected C,across-the-fourth,Codex (AI),Heterolepsis,1,2,Upper / Middle / Lower,8.264625,A28,A new cadential reduction with B rising above an F that resolves to E.
+XXVIII-N,The other resolution,down-to-g,Codex (AI),Heterolepsis,1,2,Upper / Middle / Lower,8.264625,A28,New alternative over the same inner and lower parts. B moves to G instead.
+XXVIII-O,The banks call her name,the-third-name,Codex (AI),Georgics,1,8,Orpheus / Banks / Lyre,23.2951875,VG28,New instrumental setting of three appearances of a name. The third occurs an octave higher in another part.
+XXVIII-P,Now He Can Look Back,now-he-can-look-back,Codex (AI),Metamorphoses,1,40,Eurydice / Orpheus / Lyre,92.48020833333334,A28,Two tercets by Codex and three lines from Ovid XI. The same two bars change their sense through their continuation.
+XXIX-A,An open silence,an-open-silence,Codex (AI),Homoioptoton,1,4,Cantus / Altus / Bassus,13.511583333333334,JGw61,"An unresolved dominant, then two beats of rest in each of three parts."
+XXIX-B,Silence after a close,after-the-cadence,Codex (AI),Homoioteleuton,1,4,Cantus / Altus / Bassus,13.511583333333334,JGw61,A final cadence on D before the same rest. Only the chord on beat two of bar two changes.
+XXIX-C,"Three branches, one ending",one-ending,Codex (AI),Homoioptoton,1,6,Branch / Root,12.619125,K145,Kircher’s sense. Three different beginnings reach exactly the same bar of music.
+XXIX-D,Contrapunctus I,art-of-fugue-i,J. S. Bach,Hypallage,1,4,Alto,11.666520833333333,BGA29,"Rust, p. 3. Alto. Bars 1–4. A half tied to an eighth in bar four."
+XXIX-E,Contrapunctus IV,art-of-fugue-iv,J. S. Bach,Hypallage,1,4,Soprano,11.666520833333333,BGF29,"Rust, p. 13. Soprano. Bars 1–4. The same durations as I."
+XXIX-F,A strict reflection,beyond-the-mirror,Codex (AI),Hypallage,1,4,Model,11.666520833333333,A29,New chromatic reflection of I around the pitch sum 131. Three F sharps replace the Fs of IV.
+XXIX-G,Contrapunctus XII · rectus,art-of-fugue-xii-rectus,J. S. Bach,Hypallage,1,4,Bass,12.218583333333333,BGB29,"Rust, p. 55. Rectus, bass. Bars 1–4."
+XXIX-H,Contrapunctus XII · inversus,art-of-fugue-xii-inversus,J. S. Bach,Hypallage,1,4,Soprano,12.218583333333333,BGB29,"Rust, p. 55. Inversus, soprano. Bars 1–4."
+XXIX-I,At the same instant,two-mirrors,Codex (AI),Hypallage,1,4,I / IV,13.1876875,A29,New superposition of I and IV at written pitch with matched timing.
+XXIX-J,A question overhead,question-above,Codex (AI),Hyperbaton,1,4,Question / Answer,10.110770833333333,SC688,New duet. The question is the upper voice.
+XXIX-K,The question underfoot,question-below,Codex (AI),Hyperbaton,1,4,Answer / Question,10.110770833333333,SC688,"The question moves an octave lower, underneath the same answer. Each part retains its timbre and side."
+XXIX-L,Semper laus ejus,semper-laus,O. di Lasso via J. Burmeister,Hyperbole,1,4,Bassus,13.852979166666668,MP307,"Lasso bass after Burmeister in Bartel, p. 307. Values halved. Modern barlines and a terminal half rest."
+XXIX-M,The upper and lower door,the-two-doors,Codex (AI),Hyperbole,1,6,Dorian,15.425458333333333,A29,A declared octave on D. The upper and lower limits are crossed by step.
+XXIX-N,A name before the song,bird-named,Codex (AI),Hypotyposis,1,6,Bird / Name / Lyre,12.492895833333334,A29,The name is given two bars before the bird call.
+XXIX-O,A song before the name,bird-unseen,Codex (AI),Hypotyposis,1,6,Bird / Name / Lyre,12.492895833333334,A29,The name comes two bars after the call. Same flute and lyre.
+XXIX-P,The two written parts,a-third-at-first,Codex (AI),Inchoatio imperfecta,1,2,Upper / Bass,8.044166666666667,MP312,"Melody and bass alone, beginning with a minor tenth."
+XXIX-Q,The organist begins too,an-organist-enters,Codex (AI),Inchoatio imperfecta,1,2,Upper / Middle I / Middle II / Bass,8.044166666666667,MP312,Two inner parts add the fifth and octave above D3 at the outset.
+XXIX-R,The Unhewn Stone,the-unhewn-stone,Codex (AI),Prosopopoeia,1,36,Bird / Traveller / Stone / Lyre,86.30589583333334,A29,New instrumental scene for two poems after Sophocles. The gestures at the stone and the reply are imagined.
+XXX-A,Cur non credis?,cur-non-credis,F. Gasparini via J. Mattheson,Interrogatio,1,1,Question / Bass,4.63,JM193,Gasparini as printed by Mattheson. The last two notes rise inside a fall from the high point.
+XXX-B,Quid doletis?  ·  I,quid-doletis-1,F. Gasparini via J. Mattheson,Interrogatio,1,1,Question / Bass,4.63,JM193,The ending repeats G. A fifth and octave stand over C.
+XXX-C,Quid doletis?  ·  II,quid-doletis-2,J. Mattheson,Interrogatio,1,1,Question / Bass,4.63,JM193,Mattheson’s third example. The last sung note falls. Check the bass as well.
+XXX-D,"Herr, bin ich’s?",herr-bin-ichs,J. S. Bach,Interrogatio,19,5,Soprano / Alto / Tenor / Bass,11.255791666666667,BGQ30,The eleven Herr entries and twenty-four bin ich’s phrases. Four choral voices only.
+XXX-E,Ich bin’s,ich-bins-10,J. S. Bach,Interrogatio,0,3,Soprano / Alto / Tenor / Bass,8.291770833333333,BGM30,Matthew 10. First line of a reply in A flat.
+XXX-F,Wer hat dich  ·  Matthew,wer-matthaeus-37,J. S. Bach,Interrogatio,0,3,Soprano / Alto / Tenor / Bass,8.291770833333333,BGL30,Matthew 37. First line of a question in F.
+XXX-G,Wer hat dich  ·  John,wer-johannes-11,J. S. Bach,Interrogatio,0,3,Soprano / Alto / Tenor / Bass,8.291770833333333,BGJ30,"John 11, opening line of the first stanza in A. The next stanza supplies an answer."
+XXX-H,Ich bin’s  ·  in F,ich-bins-10-aligned,J. S. Bach,Melodic comparison,0,3,Soprano / Alto / Tenor / Bass,8.291770833333333,BGM30,E lowered three semitones. Keep an ear on the first bass leap.
+XXX-I,Wer hat dich  ·  Matthew  ·  in F,wer-matthaeus-37-aligned,J. S. Bach,Melodic comparison,0,3,Soprano / Alto / Tenor / Bass,8.291770833333333,BGL30,"F unchanged, as the common point of reference."
+XXX-J,Wer hat dich  ·  John  ·  in F,wer-johannes-11-aligned,J. S. Bach,Melodic comparison,0,3,Soprano / Alto / Tenor / Bass,8.291770833333333,BGJ30,G lowered four semitones. Attend to the ending of the bass.
+XXX-K,On the two banks,two-banks,Codex (AI),Longinqua distantia,1,8,Song / Bass,19.054395833333334,MP317,"An exact twelfth, a thirteenth and a return. Listen to the two independent edges."
+XXX-L,A bridge for the ear,bridge-for-the-ear,Codex (AI),Longinqua distantia,1,8,Song / Right hand / Left hand / Bass,19.054395833333334,MP317,Two inner parts enter. All notes of the outer duet stay in place.
+XXX-M,The missing number,three-fours,Codex (AI),Messanza,1,10,Flute / Reed / Lyre,22.422770833333335,MP318,Three routes from one to five. At bar seven the first player puts the figures side by side.
+XXX-N,Trahe me post te,trahe-me-post-te,Mauritius Vogt,Metabasis,1,3,First / Second,11.789083333333334,MP320,Vogt’s two parts after Bartel. Second singer enters at the end of bar one.
+XXX-O,The words we supply,second-half-only,Codex (AI),Metalepsis,1,12,Soprano / Alto / First tenor / Bass / Second tenor,29.6238125,A30,A new miniature on two lines of Jason’s haiku. Each of the five entries can bring a different amount of the poem.
+XXX-P,In the same place,first-noema,Codex (AI),Analepsis,1,12,West treble / West middle / West bass / East treble / East middle / East bass,27.434479166666666,MP325,A brief chordal passage returns at the same pitches in a second three-part choir.
+XXX-Q,A different height,lifted-noema,Codex (AI),Mimesis,1,12,West treble / West middle / West bass / East treble / East middle / East bass,27.434479166666666,MP325,The second choir now answers a fourth higher.
+XXX-S,Speak again  ·  1608,speak-again-1608,Codex (AI),King Lear,1,4,Cordelia / Lear / Lyre,13.00225,KQ30,An excerpted Quarto exchange. The lyre makes the missing turn measurable.
+XXX-T,Speak again  ·  1623,speak-again-1623,Codex (AI),King Lear,1,4,Cordelia / Lear / Lyre,13.00225,KF30,The Folio exchange in the same span. Both cuts omit the intervening maxim.
+XXX-R,No Cause,no-cause,Codex (AI),No Cause,1,36,Gallery flute / Cordelia / Lear / Lyre,94.67233333333333,A30,"Two new tercets, a few words from two scenes and a gallery flute. The map and kneeling are stage choices."
+XXXI-A,The expected step,mora-down,Codex after C. Bernhard,Mora,1,3,Upper / Lower,10.743020833333333,MP332,A comparison. C in place of Bernhard’s upward step.
+XXXI-B,Mora,mora-up,C. Bernhard,Mora,1,3,Upper / Lower,10.743020833333333,MP332,"Second example via Bartel, p. 332. Follow the move from D to E."
+XXXI-C,One G,one-g-once,C. Bernhard,Multiplicatio,1,1,Upper / Lower,5.165708333333333,MP334,The discord lasts one quarter.
+XXXI-D,Four Gs,one-g-four-times,C. Bernhard,Multiplicatio,1,1,Upper / Lower,5.165708333333333,MP334,The same G now has four attacks.
+XXXI-E,Light on the table,light-on-the-table-major,Codex (AI),Mutatio toni,1,4,Upper / Lower,9.4514375,W435,An opening in D major and a return to the tonic.
+XXXI-F,"Light on the table, again",light-on-the-table-minor,Codex (AI),Mutatio toni,1,4,Upper / Lower,9.4514375,W435,The new third bar brings a different sixth and third.
+XXXI-G,Already together,together-already,Codex (AI),Noema,1,6,Treble / Mean / Bass,13.152729166666667,BUR408,The same rhythm throughout.
+XXXI-H,Becoming one,gather-on-one-beat,Codex (AI),Noema,1,6,Treble / Mean / Bass,13.152729166666667,BUR408,All three choose one pulse at bars 3–4.
+XXXI-I,In the same mouth,palilogia-late,Codex (AI),Palilogia,1,4,Upper / Lower,9.88,BUR436,Repeated by the same singer on the same pitches.
+XXXI-J,An answer below,palilogia-early,Codex (AI),Palilogia,1,4,Upper / Lower,9.88,MP343,The second part answers lower.
+XXXI-K,The cadence,arrive-alone,Codex (AI),Paragoge,1,4,Right / Left / Pedal,10.3536875,W462,Stop at bar four.
+XXXI-L,Once we have arrived,arrive-and-stay,Codex (AI),Paragoge,1,8,Right / Left / Pedal,19.827375,W462,One D holds while two parts keep moving.
+XXXI-M,An imitation,two-entries,Codex (AI),Parembole,1,6,Treble / Bass,13.8920625,BUR434,Two voices enter two measures apart.
+XXXI-N,A third chair,a-third-chair,Codex (AI),Parembole,1,6,Treble / Bass / Mean,13.8920625,BUR434,A third travels above the lower voice.
+XXXI-O,Years ago,years-ago-in-an-aside,Codex (AI),Parenthesis,1,4,Upper / Lower,10.609729166666666,JM194,One singer steps down a fifth for the aside.
+XXXI-P,Inside the word,gefangen-duet,J. S. Bach,Bach,17,9,Solo soprano / Solo alto,30.469041666666666,BGA31,Two solo voices from bar 17.
+XXXI-Q,The seven syllables,gefangen-chorus,J. S. Bach,Bach,21,2,Choir soprano / Choir alto / Choir tenor / Choir bass,7.455354166666667,BGA31,Choir II alone in bars 21–22.
+XXXI-S,Two times at once,gefangen-together,J. S. Bach,Bach,17,9,Solo soprano / Solo alto / Choir soprano / Choir alto / Choir tenor / Choir bass,30.469041666666666,BGA31,The six vocal lines from 17 to 25.
+XXXI-T,Their Turns to Speak,their-turns-to-speak,Codex (AI),Of Discourse,1,8,Flute / Teacher / Lyre,16.363854166666666,FB31,A new dance with fourteen syllables from Francis Bacon.
+XXXI-R,The Turning Pencil,the-turning-pencil,Codex (AI),The Turning Pencil,1,36,Flute / Writer / Teacher / Lyre,86.239125,A31,"Two new poems, the dance and an answer for six beats."
+XXXII-A,As before,as-before-32,Codex (AI),Paronomasia,1,4,Flute / Singer / Lyre,13.511583333333334,MP352,All three players repeat the first phrase.
+XXXII-B,Closer,closer-32,Codex (AI),Paronomasia,1,4,Flute / Singer / Lyre,13.511583333333334,MP352,"The singer returns alone, more softly."
+XXXII-C,The third above B,third-above-b,Codex (AI),Parrhesia,1,3,Singer / Lyre,9.768895833333334,BUR446,D over B in bar 2.
+XXXII-D,A liberty,a-liberty,Codex (AI),Parrhesia,1,3,Singer / Lyre,9.768895833333334,BUR446,F over B for one quarter of the second bar.
+XXXII-E,Three steps down,three-steps-down,Codex (AI),Passus duriusculus,1,4,Reed,13.852979166666668,MP358,D C B flat A.
+XXXII-F,Five steps down,five-steps-down,Codex (AI),Passus duriusculus,1,4,Reed,13.852979166666668,MP358,D C sharp C B B flat A in the same span.
+XXXII-G,At the gate,at-the-gate,Codex (AI),Pathopoeia,1,4,Reed / Lyre,11.546666666666667,T126,A reed above a measured tread.
+XXXII-H,Under the boughs,under-the-boughs,Codex (AI),Pathopoeia,1,4,Reed / Lyre,11.546666666666667,T126,The very same reed above a moving lyre.
+XXXII-I,Withdraw,withdraw-32,Codex (AI),Pausa,1,4,Flute / Lyre,11.914479166666666,PZ68,A gradual withdrawal at the four written rests.
+XXXII-J,Make room,make-room-32,Codex (AI),Pausa,1,4,Flute / Lyre,11.914479166666666,PZ68,A separate release before each rest.
+XXXII-K,Room before the close,room-before-the-close,Codex (AI),Pleonasmus,1,5,Singer / Lyre,17.546666666666667,BUR421,Three preparations and resolutions before the close.
+XXXII-L,One pitch for a sentence,one-pitch-for-a-sentence,Codex (AI),Pleonasmus,1,4,Singer / Alto / Tenor / Bass,11.314791666666666,VGp4,Twelve syllables share G. Four voices.
+XXXII-M,On the same step,on-the-same-step,Codex (AI),Polyptoton,1,2,Flute,7.033854166666667,VGp151,A flute stays on its own level.
+XXXII-N,A fourth above,a-fourth-above-32,Codex (AI),Polyptoton,1,2,Flute,7.033854166666667,VGp151,The same flute answers five semitones higher.
+XXXII-O,Four things,four-things,Codex (AI),Polysyndeton,1,5,Singer / Lyre,13.783229166666667,AH17,"Wind, rain, reeds, us."
+XXXII-P,The four empty downbeats,contrapunctus-xi-opening,J. S. Bach,Bach,1,4,Alto,11.202583333333333,BGA32,"Alto, mm. 1–4, Contrapunctus XI. Four silences."
+XXXII-Q,Repeat the bass F,contrapunctus-xi-test,Codex after J. S. Bach,Bach,89,4,Soprano / Alto / Tenor / Bass,12.5873125,BGA32b,Comparison only. At the third quarter of m. 90 substitute F2 for C3 in the bass.
+XXXII-S,As printed,contrapunctus-xi-89,J. S. Bach,Bach,89,4,Soprano / Alto / Tenor / Bass,12.5873125,BGA32b,"Contrapunctus XI, mm. 89–92, four staves. Sound the incoming alto B flat anew."
+XXXII-T,And us,and-us,Codex (AI),Polysyndeton,1,6,Flute / Singer / Lyre,16.199145833333333,AH17,Wind and rain and reeds and us. A free realization.
+XXXII-R,The Third F,the-third-f,Codex (AI),The Third F,1,28,Flute / Writer / Reed / Visitor,90.7123125,A32,"A poem set twice, then its last two lines one more time. The visitor owns bars 21–22."
+XXXIII-A,A fourth equal to its preparation,fourth-a33,Codex (AI),Comparison,1,2,First / Ground,7.836520833333333,MP372,Prepare for one beat. Hold against the new bass for one.
+XXXIII-B,A fourth that outlasts its preparation,fourth-b33,Codex (AI),Comparison,1,2,First / Ground,7.836520833333333,MP372,"One beat before the change, two beats against it."
+XXXIII-C,Answer by a fifth,answer-c33,Codex (AI),Comparison,1,2,Reply / Call,7.033854166666667,MP373,D–A and A–E. Each voice leaps a fifth.
+XXXIII-D,Answer by a fourth,answer-d33,Codex (AI),Comparison,1,2,Reply / Call,7.033854166666667,MP373,D–A and A–D. Just one key changes.
+XXXIII-E,The answer in Contrapunctus I,contrapunctus-i-33,"J. S. Bach · BWV 1080, I · bars 1–6",Edition,1,6,Soprano / Alto,17.243645833333332,BGA33,"Bach, bars 1–6. The soprano answers at bar 5, while the alto continues."
+XXXIII-F,Arrive with the bass,rise-f33,Codex (AI),Comparison,1,2,Singer / Lyre,7.737145833333333,MP375,Both arrive on C together.
+XXXIII-G,Wait for the leading tone,rise-g33,Codex (AI),Comparison,1,2,Singer / Lyre,7.737145833333333,MP375,The bass reaches C a beat before the upper part.
+XXXIII-H,The space of one note,tenuta-h33,Codex (AI),Comparison,1,3,High / Ground,11.020854166666666,MP378,Sustain the A as the lyre moves below it.
+XXXIII-I,"The longer, lower footing",tenuta-i33,Codex (AI),Comparison,1,3,High / Ground,11.020854166666666,MP378,"Dotted pairs contract, then settle into an even trill."
+XXXIII-J,One leap at a time,leaps-j33,Codex (AI),Comparison,1,2,Lyre,6.39725,MP380,"Two quick notes, then room to answer."
+XXXIII-K,Link three leaps,leaps-k33,Codex (AI),Comparison,1,2,Lyre,6.39725,MP380,D–A–F–D. Three leaps in one breath.
+XXXIII-L,A major sixth down,fall-l33,Codex (AI),Comparison,1,1,Voice,4.3085625,MP382,B flat down to D flat. Six letter names.
+XXXIII-M,A diminished seventh down,fall-m33,Codex (AI),Comparison,1,1,Voice,4.3085625,MP382,B flat down to C sharp. Seven letter names. The keys are identical to L.
+XXXIII-N,One vowel,syllables-n33,Codex (AI),Comparison,1,1,Voice,4.63,MP383,Sing “sea” as one syllable across all four pitches.
+XXXIII-O,Four syllables,syllables-o33,Codex (AI),Comparison,1,1,Voice,4.63,MP383,Sing “The sea was new.” One syllable for each pitch.
+XXXIII-P,Kyrie · the last syllable,kyrie-33,"Mauritius Vogt · Conclave, p. 151",Edition,1,2,Earlier / Later,8.152729166666667,VGp151,Vogt. Count three beats before the reply. Both reach “son” on beat seven.
+XXXIII-Q,"I. Her ear, a shore",a-shore-1,Codex (AI),Original composition,1,12,Words / Lyre / Earth,41.0,SH33,"The twelve lines. The middle voice is a lyre, the upper part carries the words."
+XXXIII-R,II. The square · two tides,a-shore-2,Codex (AI),Original composition,1,12,Down / Across / Pedal,61.0,SH33,"The lyre reads across. A flute reads down from halfway, twice as fast."
+XXXIII-S,III. We seek new sea,a-shore-3,Codex (AI),Original composition,1,12,Answer / Words / Earth,42.0,SH33,Read the same twelve lines again. A second singer has learned how to answer.
+XXXIV-W,A Happy Little Wave,a-happy-little-wave,Codex (AI),Original composition,1,32,Crest / Tide / Reed / Deep,104.6989375,WA34,Four lines enter one at a time. At bar 28 they give up a beat together.
+XXXIV-P,The wave,p-34,Codex (AI),Comparison,7,1,Cantus,4.483333333333333,SH33,"The seventh bar of the first reading. Trace the D, F, A and G."
+XXXIV-Q,A crest one beat earlier,q-34,Codex (AI),Comparison,7,1,Cantus,4.483333333333333,SH33,Follow the answering line in the return. Its highest note comes sooner.
+XXXIV-S,"Two lines, one pair of pitches",s-34,Codex (AI),Comparison,7,1,Words / Answer,4.483333333333333,SH33,F and A change hands while the pair of sounding keys stays the same.
+XXXIV-U,Bring back the ground,u-34,Codex (AI),Comparison,7,1,Words / Answer / Ground,4.483333333333333,SH33,Bring back the bass. B flat gives way to F beneath the exchange.
+XXXIV-V,Glück und Segen,v-34,J. S. Bach,Edition,11,2,Tenor,7.15,BW184d,"Bach’s tenor begins with B, D, F sharp and E. Count attacks, not syllables."
+XXXIV-X,With continuo,x-34,J. S. Bach,Edition,11,2,Tenor / Continuo,7.15,BW184d,The tenor part stays intact. Add the six moving bass notes in each bar.
+XXXIV-Y,Four equal steps in time,y-34,Codex (AI),Comparison,1,1,Cantus,4.483333333333333,BR34,Give Bach’s first four pitches the equal durations of the wave.
+XXXIV-A,The step,a-34,Codex (AI),Comparison,1,1,Cantus,4.483333333333333,BR34,C rises one step to D.
+XXXIV-B,Below the departure,b-34,Codex (AI),Comparison,1,1,Cantus,4.483333333333333,BR34,B borrows the last eighth of C.
+XXXIV-C,The fall,c-34,Codex (AI),Comparison,1,1,Cantus,4.483333333333333,BR34,E descends to C.
+XXXIV-D,Below the arrival,d-34,Codex (AI),Comparison,1,1,Cantus,4.483333333333333,BR34,A short B leans up to C.
+XXXIV-E,Say it first,e-34,Codex (AI),Comparison,1,3,Cantus,9.824708333333334,BR34,The wave gives us the subject immediately.
+XXXIV-F,An opening that waits,f-34,Codex (AI),Comparison,1,3,Cantus,9.824708333333334,BR34,Wait two bars for those same four pitches.
+XXXIV-G,Figura corta,g-34,Codex (AI),Comparison,1,4,Cantus,7.55,BR34,Each pair of beats begins with a quarter note.
+XXXIV-H,Figura suspirans,h-34,Codex (AI),Comparison,1,4,Cantus,7.55,BR34,An eighth rest takes the first half of each opening quarter.
+XXXIV-I,"One syllable, two notes",i-34,Codex (AI),Comparison,1,1,Cantus,4.483333333333333,BR34,Carry “Sea” through the first two notes.
+XXXIV-J,Every note a syllable,j-34,Codex (AI),Comparison,1,1,Cantus,4.483333333333333,BR34,Sing “The” and “sea” separately.
+XXXIV-Z,Thousands upon thousands,z-34,M. Vogt,Edition,1,1,Cantus,4.7863541666666665,VGp152,"Vogt, the first bar of the example. Sing the word for thousands twice."
+XXXIV-K,Strike with the bass,k-34,Codex (AI),Comparison,1,2,Cantus / Bass,5.15,BR34,Strike G again when the bass changes.
+XXXIV-L,One key across the change,l-34,Codex (AI),Comparison,1,2,Cantus / Bass,5.15,BR34,Hold G as D enters underneath. Resolve down to F sharp.
+XXXIV-M,Hold into consonance,m-34,Codex (AI),Comparison,1,2,Cantus / Bass,5.15,BR34,Hold G as E enters underneath. Listen for the softer interval.
+XXXIV-N,A thought in two lights,forkel-101,J. N. Forkel,Edition,1,2,Top / Bottom / Opening C,4.9,FK52,In the second bar the new top line is the old lower line raised an octave.
+XXXIV-O,Follow G–F–E,follow-the-three,Codex (AI),Edition,1,2,G F E / E D C / Opening C,4.9,FK52,"Follow G, F, E, first above and then below, in one timbre."
+XXXV-V00,Aria · The other shore,00-the-other-shore,Codex (AI),Original composition,1,8,Song / Companion / Ground,18.515083333333333,SH35,Read the seventeen syllables. Keep an ear on the first bass note of each bar.
+XXXV-V01,I · The first bird,01-the-first-bird,Codex (AI),Original composition,1,8,Song / Companion / Ground,14.995854166666666,SH35,"The song stays put. The smaller voice begins to move inside it, as if trying the tune on."
+XXXV-V02,II · A shaft of light,02-a-shaft-of-light,Codex (AI),Original composition,1,8,Song / Companion / Ground,13.16125,SH35,Eight even sixteenths climb an octave. The flash comes back in the other direction.
+XXXV-V03,III · The long way uphill,03-the-long-way-uphill,Codex (AI),Original composition,1,8,Song / Companion / Ground,17.928916666666666,SH35,The same eight pitches take eight beats. At what point did the arrow become a walk?
+XXXV-V04,IV · An interrupted word,04-an-interrupted-word,Codex (AI),Original composition,1,8,Song / Companion / Ground,17.626729166666667,SH35,Follow “re-mem-bers” in bars 4 and 5. The cut belongs to a single singer. The ground keeps time.
+XXXV-V05,V · Someone remembers,05-someone-remembers,Codex (AI),Original composition,1,8,Song / Companion / Ground,18.3360625,SH35,This time the first singer yields the rest of the word. The second takes “mem-bers” at the original pitches.
+XXXV-V06,VI · Between the beats,06-between-the-beats,Codex (AI),Original composition,1,8,Song / Companion / Ground,14.155291666666667,SH35,The D in bar 6 passes on the second half of beat one. E and C support it.
+XXXV-V07,VII · On the beat,07-on-the-beat,Codex (AI),Original composition,1,8,Song / Companion / Ground,14.155291666666667,SH35,D now strikes on beat two. Moving the same descent by half a beat changes its weight.
+XXXV-V08,VIII · One breath,08-one-breath,Codex (AI),Original composition,1,8,Song / Companion / Ground,18.385270833333333,SH35,One held pitch undulates. Listen for a changing intensity without a second attack.
+XXXV-V09,IX · A second bird,09-a-second-bird,Codex (AI),Original composition,1,8,Song / Companion / Ground,14.555833333333334,SH35,One pitch in little strokes. Then two neighbours take turns. Listen for the turn in bar 4.
+XXXV-V10,X · Eight stones,10-eight-stones,Codex (AI),Original composition,1,8,Song / Ground,18.040375,SH35,I kept just the first high note of each bar. Try singing the missing notes in the gaps.
+XXXV-V11,XI · Thread of silver,11-thread-of-silver,Codex (AI),Original composition,1,8,Song / Companion / Ground,14.261708333333333,SH35,Every one of those eight high notes returns in place. Between them there is room for a whole second tune.
+XXXV-V12,XII · Another song,12-another-song,Codex (AI),Original composition,1,8,Song / Companion / Ground,17.8349375,SH35,A different song above the same eight bass notes. Does that make it a variation of our melody?
+XXXV-V13,XIII · Sea surges,13-sea-surges,Codex (AI),Original composition,1,8,Song / Companion / Echo / Ground,17.858083333333333,SH35,"The second voice brings D, F natural, A, G from “Sea surges, ask.” A changed metre carries the wave over the barline."
+XXXV-V14,XIV · Equal in song,14-equal-in-song,Codex (AI),Original composition,1,8,Song / Companion / Echo / Ground,17.257791666666666,SH35,"A six-note call rises from the third staff. The top answers a bar later, a major ninth higher. The last four bars bring the poem home."
+XXXV-V15,Return · The other shore,15-the-other-shore-return,Codex (AI),Original composition,1,8,Song / Companion / Ground,18.515083333333333,SH35,Nothing has been added to the first eight bars. What can you hear now that you could not hear the first time?
+XXXV-A,The arrow,study-a,Codex (AI),Comparison,1,1,Line,2.4166666666666665,GL35,Eight equal notes occupy four beats. Follow the distance from the first G to the second.
+XXXV-B,The promenade,study-b,Codex (AI),Comparison,1,1,Line,5.75,GL35,The same eight notes take three times as long. Would Mattheson still call this a shot?
+XXXV-X,The lower entry,study-x,J. S. Bach,Edition,1,1,Lower,2.945125,BA988n,"Look for six scale notes, G up to E. Then the contour bends. The durations are unequal."
+XXXV-Y,The answer,study-y,J. S. Bach,Edition,2,1,Upper,2.945125,BA988n,The C sharp matters. Try C natural instead and the intervals no longer match.
+XXXV-Z,At the ninth,study-z,J. S. Bach,Edition,1,2,Upper / Lower,5.14025,BA988n,After ten attacks the leading voice leaves space and adds two short comments under the answer.
+XXXV-C,An uninterrupted word,study-c,Codex (AI),Comparison,1,2,Line,7.065791666666667,GL35,Our control. Five pitches. The opening three are given their full time.
+XXXV-D,Suspiro ad te,study-d,Mauritius Vogt,Edition,1,2,Line,7.065791666666667,VGp152,Vogt. The word for sighing is itself punctured by rests. No second voice supplies the gaps here.
+XXXV-E,Off the beat,study-e,Codex (AI),Comparison,1,1,Line / Ground,4.4423125,GL35,D on the second half of beat two rubs against C. E and C are at home with the bass.
+XXXV-F,On the beat,study-f,Codex (AI),Comparison,1,1,Line / Ground,4.4423125,GL35,The same three pitches and durations enter an eighth later. D lands squarely on beat three and resolves down.
+XXXV-G,A different bass,study-g,Codex (AI),Comparison,1,1,Line / Ground,4.4423125,GL35,The same accented D is now consonant over G. A line can pass by step without making this particular dissonance.
+XXXV-H,One sustained note,study-h,Codex (AI),Comparison,1,1,Line,3.4166666666666665,GL35,A steady pipe supplies a point of comparison.
+XXXV-I,Trembling,study-i,Codex (AI),Comparison,1,1,Line,3.4166666666666665,GL35,"One attack, one pitch. Its loudness moves six times per second in our instrument."
+XXXV-J,"One key, many attacks",study-j,Codex (AI),Comparison,1,1,Line,3.4166666666666665,GL35,Here the voice renews the same note. Count attacks rather than changes of pitch.
+XXXV-K,Two keys,study-k,Codex (AI),Comparison,1,1,Line,3.4166666666666665,GL35,Two pitches alternate. This example begins on the principal note.
+XXXV-L,Begin above,study-l,Codex (AI),Comparison,1,1,Line,3.4166666666666665,GL35,The upper neighbour sounds first. The last G is renewed for the landing.
+XXXV-M,Four pillars,study-m,Codex (AI),Comparison,1,2,Line / Ground,6.083333333333333,GL35,"D, B, A, G. Keep these four principal notes in mind."
+XXXV-N,Another way through,study-n,Codex (AI),Comparison,1,2,Line / Ground,6.083333333333333,GL35,At every half bar the same note is still there. Other notes move around it.
+XXXV-O,The floor alone agrees,study-o,Codex (AI),Comparison,1,2,Line / Ground,6.083333333333333,GL35,All four high pillars have changed. The bass still follows exactly the same path.
