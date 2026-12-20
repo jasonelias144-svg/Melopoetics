@@ -22,7 +22,8 @@ yet. **Updated:** 2026-12-20 UTC by Claude (AI).
    reached each participant, what they retained, what influenced their later
    decisions).
 3. Bring the School of Melopoetics into the next simulation.
-4. The organ chorales, starting with BWV 10, movement 5, beside BWV 648.
+4. The chorales, starting with BWV 10, movement 5, beside BWV 648, its organ
+   version.
 
 ## Open questions
 

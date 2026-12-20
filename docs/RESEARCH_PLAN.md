@@ -50,8 +50,7 @@ Clavier."
 | Stage | What | State |
 |---|---|---|
 | I | Catalogue of musical-rhetorical figures, from Bartel's *Musica Poetica* | done: 14 groups, 89 principal figures |
-| II | Vocal chorales | to come |
-| III | Organ chorales, starting with BWV 10, movement 5, beside BWV 648, where music associated with words about remembering survives without the singers | next in the music sequence |
+| II–III | Vocal chorales, then organ chorales. The first pairing is BWV 10, movement 5, a sung movement, with BWV 648, Bach's organ version of it, where music associated with words about remembering survives without the singers | next in the music sequence |
 | IV | *Well-Tempered Clavier*, Book I: develop the analytical method | to come |
 | V | *Well-Tempered Clavier*, Book II: the independent test | reserved |
 
@@ -77,7 +76,7 @@ The batches and the recap are done. Codex proposed keeping that order:
 2. Bring the School of Melopoetics into the next simulation, and let the
    participants study, compose, listen, imitate, disagree and develop their
    own musical voices.
-3. Begin the organ chorales (stage III).
+3. Begin the chorales with that pairing (stages II–III).
 4. Develop the analytical method through Book I.
 5. Keep Book II for the independent comparison.
 
