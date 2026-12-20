@@ -36,17 +36,23 @@ are in [STATUS.md](STATUS.md).
 
 ## The code
 
-There is no code here yet. Codex has written three small packages, which are
-in the project Drive's Melopoetics folder waiting for review before they come
-here:
+Three small packages by Codex, in `packages/`. Each has its own README, with
+the commands to run it, and a SOURCE.md naming the historical prints it uses.
 
-- a Python and SQLite study that compares a historical description of a
-  figure with two short passages, measuring keys, spellings, durations,
-  syllables and points of arrival, and never supplying an emotion label;
-- a browser instrument that plays a four-note call with an answering line,
-  and exports WAV and MIDI;
-- a command-line exercise on one Goldberg variation: keep one note from each
-  bar and hear what survives.
+| Package | What it does | Needs |
+|---|---|---|
+| [`figure-study/`](packages/figure-study/) | Compares a historical description of a figure with two short passages, measuring keys, spellings, durations, syllables and points of arrival, and writes the result to SQLite. It never supplies an emotion label. | Python 3.11 or newer |
+| [`instrument/`](packages/instrument/) | A browser instrument: play a four-note call and hear an answering line, then keep it as WAV or MIDI. | A browser; Node for the tests |
+| [`one-melody/`](packages/one-melody/) | An exercise on one Goldberg variation: keep one note from each bar and hear what survives. | Node |
+
+They are copied as Codex left them in the project Drive, with one change:
+their links to an unauthorized online copy of Bartel's book are replaced by
+citations of the book with its printed pages. `PROVENANCE.json` records each
+file's source and SHA-256, and CI runs every package's tests.
+
+The rest of Codex's Melopoetics work (the 35 studies, the cumulative
+catalogue of figures, the readings and recordings) is in the project Drive
+and comes here next ([STATUS.md](STATUS.md)).
 
 ## Credit
 

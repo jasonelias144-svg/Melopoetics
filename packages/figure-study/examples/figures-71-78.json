@@ -1,0 +1,318 @@
+[
+  {
+    "figure": 71,
+    "name": "Prolongatio",
+    "title": "The length of a fourth",
+    "start": 371,
+    "stop": 372,
+    "keys": "AB",
+    "question": "How long did the note belong before it began to rub?",
+    "detail": "A singer begins A over F. The bass moves to E. Time just the part of A that now forms a fourth above the octave. In A it lasts one beat, in B two. It was prepared for one beat in both.",
+    "reading": "Only B meets Bernhard’s strict test here. The dissonance outlasts the consonance that prepared it.",
+    "rival": "A listener might hear one continuous A. The lower part gives the sustained pitch two different jobs.",
+    "limit": "Measure the preparation and the dissonance separately. The length of the entire tied note will mislead you.",
+    "source": "Dietrich Bartel, Musica Poetica: Musical-Rhetorical Figures in German Baroque Music (University of Nebraska Press, 1997), pp. 371–372",
+    "writers": [
+      {
+        "author": "Christoph Bernhard",
+        "work": "Tractatus compositionis augmentatus, p. 76",
+        "date": "17th century",
+        "start": 372,
+        "stop": 372,
+        "print": null,
+        "rule": "A passing tone or suspension may take more time than the preceding consonance.",
+        "use": "Compare two successive durations.",
+        "caveat": "His suspensions, especially fourths, have more precedent here than his passing notes."
+      }
+    ]
+  },
+  {
+    "figure": 72,
+    "name": "Repercussio",
+    "title": "An answer that comes home",
+    "start": 372,
+    "stop": 374,
+    "keys": "CDE",
+    "question": "How far may the second singer change a tune and still answer it?",
+    "detail": "Answer D–A with A–E. Now change only E to D. The first ascent spans a fifth. The revised answer climbs a fourth and returns to the first pitch class. The soprano of Contrapunctus I takes that second way in bar 5.",
+    "reading": "Walther’s example points to the altered interval. Mattheson also uses the word for a wider range of returns.",
+    "rival": "Recognition may come from the rhythm, the subsequent descent or the entrance of a second part.",
+    "limit": "C and D are my two-note trials. E gives Bach’s sounding voices for bars 1–6. The classification is mine.",
+    "source": "Dietrich Bartel, Musica Poetica: Musical-Rhetorical Figures in German Baroque Music (University of Nebraska Press, 1997), pp. 372–374",
+    "writers": [
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Musicalisches Lexicon",
+        "date": "1732",
+        "start": 373,
+        "stop": 374,
+        "print": null,
+        "rule": "The opening intervals of subject and answer complement one another within a mode.",
+        "use": "In the example a fifth up from the final is answered by a fourth from below it.",
+        "caveat": "He uses a modal example. The choice of octave in our trial is our own."
+      },
+      {
+        "author": "Johann Mattheson",
+        "work": "Der vollkommene Capellmeister, pp. 124–125 and 239",
+        "date": "1739",
+        "start": 374,
+        "stop": 374,
+        "print": null,
+        "rule": "A phrase can return at a different height or in contrary motion.",
+        "use": "A return can also develop a musical thought after intervening material.",
+        "caveat": "A fifth answered by a fourth is only one case."
+      }
+    ]
+  },
+  {
+    "figure": 73,
+    "name": "Retardatio",
+    "title": "The late step",
+    "start": 375,
+    "stop": 377,
+    "keys": "FG",
+    "question": "Is the person late, or has the ground moved on?",
+    "detail": "In F the B rises to C at the change of bass. In G it stays over C for one beat, then rises. The new pitch has the same destination and a later arrival.",
+    "reading": "Bernhard’s later account and Walther’s Praecepta specify a delayed ascent. Scheibe and Spiess also admit other directions.",
+    "rival": "An agogic accent or a general slowing could feel like a delay. Here the bass keeps the same time.",
+    "limit": "The rub lasts one beat after a two-beat preparation. It qualifies for the narrow retardatio and fails the longer-than test of prolongatio.",
+    "source": "Dietrich Bartel, Musica Poetica: Musical-Rhetorical Figures in German Baroque Music (University of Nebraska Press, 1997), pp. 375–377",
+    "writers": [
+      {
+        "author": "Christoph Bernhard",
+        "work": "Bericht, p. 151",
+        "date": "17th century",
+        "start": 375,
+        "stop": 376,
+        "print": null,
+        "rule": "Delay a step that would normally rise.",
+        "use": "Sustain across a chord change and release upward.",
+        "caveat": "A descending resolution alone does not meet this test."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Praecepta der musicalischen Composition, p. 155",
+        "date": "1708",
+        "start": 376,
+        "stop": 376,
+        "print": null,
+        "rule": "Let a note on its way up wait too long.",
+        "use": "Compare the earlier account with Bernhard.",
+        "caveat": "Keep this account distinct from the same writer’s dictionary."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Musicalisches Lexicon",
+        "date": "1732",
+        "start": 376,
+        "stop": 377,
+        "print": null,
+        "rule": "The note waits to resolve.",
+        "use": "The definition refers the reader to an example of indirect resolution.",
+        "caveat": "The text does not impose the same narrow rising test."
+      },
+      {
+        "author": "Johann Adolph Scheibe",
+        "work": "Compendium",
+        "date": "18th century",
+        "start": 377,
+        "stop": 377,
+        "print": null,
+        "rule": "In the ornamental case, a member of a previous chord lasts into the next and delays its proper note.",
+        "use": "Compare the preceding harmony to the next one.",
+        "caveat": "The term also appears in another sense in the same entry."
+      },
+      {
+        "author": "Meinrad Spiess",
+        "work": "Tractatus musicus, p. 155",
+        "date": "1746",
+        "start": 377,
+        "stop": 377,
+        "print": null,
+        "rule": "A due interval enters late, the opposite of an early entry.",
+        "use": "Compare the timing of anticipatio.",
+        "caveat": "The definition allows either direction."
+      }
+    ]
+  },
+  {
+    "figure": 74,
+    "name": "Ribattuta",
+    "title": "Tenuta and its ornament",
+    "start": 378,
+    "stop": 379,
+    "keys": "HI",
+    "question": "Can the outside of an event stay still while its inside accelerates?",
+    "detail": "Keep two bars for A. First sustain it. Then give A three times the duration of B flat in a series of shrinking pairs. The final even alternation makes a trill.",
+    "reading": "Mattheson gives the lower note the longer footing. Spiess describes an ornamented way to fill a tenuta.",
+    "rival": "The increasing number of attacks may suggest a faster pulse. The lower part stays fixed.",
+    "limit": "Tenuta names the sustained span here. The ornamental realization, subdivision plan and instrument are modern choices.",
+    "alias": "Tenuta",
+    "source": "Dietrich Bartel, Musica Poetica: Musical-Rhetorical Figures in German Baroque Music (University of Nebraska Press, 1997), pp. 378–379",
+    "writers": [
+      {
+        "author": "Johann Mattheson",
+        "work": "Der vollkommene Capellmeister, pp. 115 and 118",
+        "date": "1739",
+        "start": 378,
+        "stop": 379,
+        "print": null,
+        "rule": "Alternate two neighbours in dotted rhythm, leaning on the longer, lower pitch.",
+        "use": "A long note can accommodate acceleration into a trill.",
+        "caveat": "The pattern of doubling in I is an editorial example."
+      },
+      {
+        "author": "Meinrad Spiess",
+        "work": "Tractatus musicus, p. 156",
+        "date": "1746",
+        "start": 379,
+        "stop": 379,
+        "print": null,
+        "rule": "A sustained span can open with a ribattuta and close with a trill.",
+        "use": "Different attacks can occupy the same time.",
+        "caveat": "Repercussio here describes the ornament."
+      }
+    ]
+  },
+  {
+    "figure": 75,
+    "name": "Salti composti",
+    "title": "Three leaps",
+    "start": 379,
+    "stop": 380,
+    "keys": "K",
+    "question": "How many four-note gestures can we make out of leaps?",
+    "detail": "Use one third, fourth, fifth, sixth or octave in each of three slots. Each can rise or fall. Printz gives eight directions and 125 size combinations per direction. K begins D–A–F–D.",
+    "reading": "Printz distinguishes being able to list a shape from being able to use it in a particular range.",
+    "rival": "Counting keys, interval qualities or transpositions yields a different problem.",
+    "limit": "Our C-major and register test is a modern demonstration. Printz’s printed warning in §12 concerns the range of the mode.",
+    "source": "Dietrich Bartel, Musica Poetica: Musical-Rhetorical Figures in German Baroque Music (University of Nebraska Press, 1997), pp. 379–380",
+    "writers": [
+      {
+        "author": "Wolfgang Caspar Printz",
+        "work": "Phrynis Mitilenaeus II, pp. 50–53, §§6–12",
+        "date": "1696",
+        "start": 379,
+        "stop": 380,
+        "print": "PZ53",
+        "rule": "Four quick notes make three leaps. Five sizes in eight directional families give a thousand profiles.",
+        "use": "Select material that fits the range.",
+        "caveat": "The restriction in §12 follows the count in §11. Our filters are editorial."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Musicalisches Lexicon",
+        "date": "1732",
+        "start": 380,
+        "stop": 380,
+        "print": null,
+        "rule": "Three leaps join four quick tones.",
+        "use": "Identify a composite unit.",
+        "caveat": "The short entry provides no general theory of affect."
+      }
+    ]
+  },
+  {
+    "figure": 76,
+    "name": "Salto semplice",
+    "title": "One leap",
+    "start": 380,
+    "stop": 380,
+    "keys": "JK",
+    "question": "What is the smallest unit in that thousand?",
+    "detail": "Keep only the opening pair of each four-note group in K. In J you can sing one vowel across each pair. A single jump can stretch one syllable.",
+    "reading": "The opening of a subject can also supply the material for a simple ornament.",
+    "rival": "The same notes can carry two syllables. A fugal entrance has a different job from a quick decorative pair.",
+    "limit": "Printz distinguishes the sung and instrumental cases. The interval alone supplies no emotion label.",
+    "source": "Dietrich Bartel, Musica Poetica: Musical-Rhetorical Figures in German Baroque Music (University of Nebraska Press, 1997), p. 380",
+    "writers": [
+      {
+        "author": "Wolfgang Caspar Printz",
+        "work": "Phrynis Mitilenaeus II, p. 50, §§3–5",
+        "date": "1696",
+        "start": 380,
+        "stop": 380,
+        "print": "PZ50",
+        "rule": "Spread a syllable over a leap, or take an otherwise unassigned pair of quick notes.",
+        "use": "Rise or descend by one of five generic interval sizes.",
+        "caveat": "Instrumental context matters."
+      },
+      {
+        "author": "Johann Gottfried Walther",
+        "work": "Musicalisches Lexicon",
+        "date": "1732",
+        "start": 380,
+        "stop": 380,
+        "print": null,
+        "rule": "A leaping interval stretches one syllable.",
+        "use": "Relate words to movement.",
+        "caveat": "The cited definition concerns the sung case."
+      }
+    ]
+  },
+  {
+    "figure": 77,
+    "name": "Saltus duriusculus",
+    "title": "The hard leap",
+    "start": 381,
+    "stop": 382,
+    "keys": "LM",
+    "question": "Can your ear alone distinguish these two spellings?",
+    "detail": "Bernhard places a falling diminished seventh on falsch, “false.” My isolated pair uses B flat to D flat, then B flat to C sharp. The second spelling spans seven letter names. Both pairs fall nine semitones.",
+    "reading": "In a sung line a word, the harmony and a destination can give the leap its force.",
+    "rival": "The audio for these two equal-tempered trials is identical. A displayed accidental may still change an expectation.",
+    "limit": "L and M are new tests. Bernhard’s texted example is a different score. A bare MIDI interval loses the distinction.",
+    "source": "Dietrich Bartel, Musica Poetica: Musical-Rhetorical Figures in German Baroque Music (University of Nebraska Press, 1997), pp. 381–382",
+    "writers": [
+      {
+        "author": "Christoph Bernhard",
+        "work": "Tractatus compositionis augmentatus, p. 78",
+        "date": "17th century",
+        "start": 381,
+        "stop": 382,
+        "print": null,
+        "rule": "Among several difficult leaps a diminished seventh occurs descending in solo writing.",
+        "use": "In one example the leap carries the word falsch.",
+        "caveat": "The spelling, words and texture of the example matter."
+      }
+    ]
+  },
+  {
+    "figure": 78,
+    "name": "Schematoides",
+    "title": "The same shape in another mouth",
+    "start": 382,
+    "stop": 384,
+    "keys": "NOP",
+    "question": "What does the new singer inherit?",
+    "detail": "Sing “sea” across D–A–F–D. Repeat with “The sea was new.” Printz changes the division of words over a fixed line. In Vogt’s Kyrie the later singer takes the first six notes twice as fast, then shares the other singer’s last note.",
+    "reading": "The first test changes the underlay. The second changes the moment of entry and the pace. Both ask how another voice can take up the same material.",
+    "rival": "A fixed instrumental rendering cannot demonstrate a change in enunciation. Sing the difference yourself.",
+    "limit": "Vogt gives the last note its full length in both voices. Our canon halves even the final value, so its final attacks are staggered.",
+    "source": "Dietrich Bartel, Musica Poetica: Musical-Rhetorical Figures in German Baroque Music (University of Nebraska Press, 1997), pp. 382–384",
+    "writers": [
+      {
+        "author": "Wolfgang Caspar Printz",
+        "work": "Phrynis Mitilenaeus II, pp. 69–70, §§2–9",
+        "date": "1696",
+        "start": 383,
+        "stop": 384,
+        "print": "PZ69",
+        "rule": "In the perfect form replace a single syllable by several while retaining notes and intervals.",
+        "use": "The other form lengthens durations proportionally or unequally.",
+        "caveat": "The distinction at §§5–8 continues on the next printed page."
+      },
+      {
+        "author": "Mauritius Vogt",
+        "work": "Conclave thesauri magnae artis musicae, p. 151",
+        "date": "1719",
+        "start": 384,
+        "stop": 384,
+        "print": "VGp151",
+        "rule": "The later entry moves through the same shape in shorter values.",
+        "use": "The Kyrie brings two parts to the same final syllable.",
+        "caveat": "Six notes are compressed. The seventh receives a full quarter in both parts."
+      }
+    ]
+  }
+]

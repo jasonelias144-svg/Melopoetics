@@ -1,0 +1,129 @@
+{
+  "title": "A Shore / Ashore",
+  "author": "Codex (AI)",
+  "across": [
+    "THE SEA WAS NEW",
+    "HER EAR A SHORE",
+    "ERE ART SHINES",
+    "SEA HAS NO NOTE",
+    "EAR ASK ERE THE",
+    "ART SKY WE SEEK",
+    "WAS NEW UNISON",
+    "ASHORE NO TUNE",
+    "SHINES IT DREW",
+    "NO NOTE SURGES",
+    "ERE THE ONE EVE",
+    "WE SEEK NEW SEA"
+  ],
+  "across_clues": [
+    "To a child who had never been to the coast, even the ocean was a first.",
+    "A listener’s organ imagined as a coastline.",
+    "Before the work of the artist gives off light.",
+    "Ocean possesses no single pitch.",
+    "Address the listener’s organ. Tell it to inquire before the …",
+    "A craft, the heavens, and the beginning of our search.",
+    "Came as a novelty, then many singers on one pitch.",
+    "On land, without a melody.",
+    "Gives off light. Then it pulled, or sketched.",
+    "Not a single tone swells forward.",
+    "Before the solitary evening.",
+    "Our search is for an unfamiliar ocean."
+  ],
+  "down_clues": [
+    "The opposite of ‘that ocean is old’, told in the past.",
+    "She could wear an earring here. Then, a coast.",
+    "Poetic ‘before’, then what a bright painting does.",
+    "C sounds like this first word. A rest leaves the last two.",
+    "Organ of hearing, a request, and an old way to begin ‘before the tide’.",
+    "The poet’s craft above us in blue, followed by what explorers do together.",
+    "Seemed a first. It ends as a choir without harmony.",
+    "Where a wave leaves you. Then what a silent fiddle plays.",
+    "What a lighthouse does, followed by a sketchbook’s boast about its pencil.",
+    "As a denial, then a written message, then waves of water.",
+    "Before the number of voices in a solo, then the night before.",
+    "First two words of each closing line together, then the last two of the poem."
+  ],
+  "poem": [
+    "The sea was new.",
+    "Her ear, a shore.",
+    "One eve it drew",
+    "no note ashore.",
+    "Ear, ere the sky",
+    "shines, ere the",
+    "sea surges, ask.",
+    "Was unison new?",
+    "Ere art shines,",
+    "art has no tune.",
+    "We seek no note.",
+    "We seek new sea."
+  ],
+  "walk": [
+    [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4"
+    ],
+    [
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4"
+    ],
+    [
+      "11.3",
+      "11.4",
+      "9.2",
+      "9.3"
+    ],
+    [
+      "4.3",
+      "4.4",
+      "8.1"
+    ],
+    [
+      "5.1",
+      "5.3",
+      "5.4",
+      "6.2"
+    ],
+    [
+      "9.1",
+      "11.1",
+      "11.2"
+    ],
+    [
+      "4.1",
+      "10.3",
+      "5.2"
+    ],
+    [
+      "7.1",
+      "7.3",
+      "7.2"
+    ],
+    [
+      "3.1",
+      "3.2",
+      "3.3"
+    ],
+    [
+      "6.1",
+      "4.2",
+      "8.2",
+      "8.3"
+    ],
+    [
+      "6.3",
+      "6.4",
+      "10.1",
+      "10.2"
+    ],
+    [
+      "12.1",
+      "12.2",
+      "12.3",
+      "12.4"
+    ]
+  ]
+}

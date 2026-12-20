@@ -1,0 +1,1989 @@
+[
+ {
+  "id": "fifth",
+  "figure": 72,
+  "description": "First four attacks of the alto and the soprano. Bach, Contrapunctus I, bars 1–2 and 5–6.",
+  "source": "https://s9.imslp.org/files/imglnks/usimg/8/8f/IMSLP02145-BWV1080_1-5.pdf#page=3",
+  "first": [
+   {
+    "pitch": 62,
+    "ticks": 48,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 48,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 48,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 48,
+    "syllable": "",
+    "spelling": "D4"
+   }
+  ],
+  "reply": [
+   {
+    "pitch": 69,
+    "ticks": 48,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 74,
+    "ticks": 48,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 72,
+    "ticks": 48,
+    "syllable": "",
+    "spelling": "C5"
+   },
+   {
+    "pitch": 69,
+    "ticks": 48,
+    "syllable": "",
+    "spelling": "A4"
+   }
+  ],
+  "delay": 384
+ },
+ {
+  "id": "spelling",
+  "figure": 77,
+  "description": "Equal-tempered test on the same two keys. New example by Codex (AI), paired at zero.",
+  "source": "Dietrich Bartel, Musica Poetica: Musical-Rhetorical Figures in German Baroque Music (University of Nebraska Press, 1997), pp. 381–382",
+  "first": [
+   {
+    "pitch": 70,
+    "ticks": 48,
+    "syllable": "",
+    "spelling": "Bb4"
+   },
+   {
+    "pitch": 61,
+    "ticks": 48,
+    "syllable": "",
+    "spelling": "Db4"
+   }
+  ],
+  "reply": [
+   {
+    "pitch": 70,
+    "ticks": 48,
+    "syllable": "",
+    "spelling": "Bb4"
+   },
+   {
+    "pitch": 61,
+    "ticks": 48,
+    "syllable": "",
+    "spelling": "C#4"
+   }
+  ],
+  "delay": 0
+ },
+ {
+  "id": "underlay",
+  "figure": 78,
+  "description": "One syllable and four. Sing both over the same pitches. New example by Codex (AI).",
+  "source": "Dietrich Bartel, Musica Poetica: Musical-Rhetorical Figures in German Baroque Music (University of Nebraska Press, 1997), pp. 382–384",
+  "first": [
+   {
+    "pitch": 62,
+    "ticks": 24,
+    "syllable": "Sea",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 24,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 24,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 24,
+    "syllable": "",
+    "spelling": "D4"
+   }
+  ],
+  "reply": [
+   {
+    "pitch": 62,
+    "ticks": 24,
+    "syllable": "The",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 24,
+    "syllable": "sea",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 24,
+    "syllable": "was",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 24,
+    "syllable": "new.",
+    "spelling": "D4"
+   }
+  ],
+  "delay": 0
+ },
+ {
+  "id": "kyrie",
+  "figure": 78,
+  "description": "The earlier and later parts in Vogt, Conclave, p. 151. Final quarter retained.",
+  "source": "https://www.digitale-sammlungen.de/en/view/bsb10497520?page=175",
+  "first": [
+   {
+    "pitch": 60,
+    "ticks": 24,
+    "syllable": "Ky-",
+    "spelling": "C4"
+   },
+   {
+    "pitch": 52,
+    "ticks": 24,
+    "syllable": "ri-",
+    "spelling": "E3"
+   },
+   {
+    "pitch": 53,
+    "ticks": 24,
+    "syllable": "e",
+    "spelling": "F3"
+   },
+   {
+    "pitch": 52,
+    "ticks": 24,
+    "syllable": "e-",
+    "spelling": "E3"
+   },
+   {
+    "pitch": 50,
+    "ticks": 24,
+    "syllable": "le-",
+    "spelling": "D3"
+   },
+   {
+    "pitch": 55,
+    "ticks": 24,
+    "syllable": "i-",
+    "spelling": "G3"
+   },
+   {
+    "pitch": 48,
+    "ticks": 24,
+    "syllable": "son",
+    "spelling": "C3"
+   }
+  ],
+  "reply": [
+   {
+    "pitch": 60,
+    "ticks": 12,
+    "syllable": "Ky-",
+    "spelling": "C4"
+   },
+   {
+    "pitch": 52,
+    "ticks": 12,
+    "syllable": "ri-",
+    "spelling": "E3"
+   },
+   {
+    "pitch": 53,
+    "ticks": 12,
+    "syllable": "e",
+    "spelling": "F3"
+   },
+   {
+    "pitch": 52,
+    "ticks": 12,
+    "syllable": "e-",
+    "spelling": "E3"
+   },
+   {
+    "pitch": 50,
+    "ticks": 12,
+    "syllable": "le-",
+    "spelling": "D3"
+   },
+   {
+    "pitch": 55,
+    "ticks": 12,
+    "syllable": "i-",
+    "spelling": "G3"
+   },
+   {
+    "pitch": 48,
+    "ticks": 24,
+    "syllable": "son",
+    "spelling": "C3"
+   }
+  ],
+  "delay": 72
+ },
+ {
+  "id": "tides",
+  "figure": 78,
+  "description": "A Shore / Ashore, II. A new octave canon by Codex (AI), after the idea in Vogt.",
+  "source": "https://www.digitale-sammlungen.de/en/view/bsb10497520?page=175",
+  "first": [
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 67,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 57,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A3"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 61,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C#4"
+   },
+   {
+    "pitch": 57,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A3"
+   },
+   {
+    "pitch": 59,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "B3"
+   },
+   {
+    "pitch": 61,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C#4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 61,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C#4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 72,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C5"
+   },
+   {
+    "pitch": 69,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 67,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 67,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 72,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C5"
+   },
+   {
+    "pitch": 67,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 70,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "Bb4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 60,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 61,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C#4"
+   },
+   {
+    "pitch": 58,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "Bb3"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 67,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 57,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A3"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 67,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 74,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 72,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C5"
+   },
+   {
+    "pitch": 70,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "Bb4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 73,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C#5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 73,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C#5"
+   },
+   {
+    "pitch": 71,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "B4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 70,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "Bb4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 67,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 61,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C#4"
+   },
+   {
+    "pitch": 57,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A3"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 67,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 70,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "Bb4"
+   },
+   {
+    "pitch": 67,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 67,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 60,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C4"
+   },
+   {
+    "pitch": 58,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "Bb3"
+   },
+   {
+    "pitch": 55,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G3"
+   },
+   {
+    "pitch": 58,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "Bb3"
+   },
+   {
+    "pitch": 55,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G3"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 58,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "Bb3"
+   },
+   {
+    "pitch": 57,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A3"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 57,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A3"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 60,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C4"
+   },
+   {
+    "pitch": 57,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A3"
+   },
+   {
+    "pitch": 60,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 67,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 60,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C4"
+   },
+   {
+    "pitch": 55,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G3"
+   },
+   {
+    "pitch": 58,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "Bb3"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 67,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 60,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C4"
+   },
+   {
+    "pitch": 57,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A3"
+   },
+   {
+    "pitch": 58,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "Bb3"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 60,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C4"
+   },
+   {
+    "pitch": 55,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G3"
+   },
+   {
+    "pitch": 58,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "Bb3"
+   },
+   {
+    "pitch": 60,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "C4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 67,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 65,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "F4"
+   },
+   {
+    "pitch": 64,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "E4"
+   },
+   {
+    "pitch": 57,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "A3"
+   },
+   {
+    "pitch": 62,
+    "ticks": 12,
+    "syllable": "",
+    "spelling": "D4"
+   }
+  ],
+  "reply": [
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 81,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 79,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 69,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 73,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C#5"
+   },
+   {
+    "pitch": 69,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 71,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "B4"
+   },
+   {
+    "pitch": 73,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C#5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 73,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C#5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 81,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A5"
+   },
+   {
+    "pitch": 84,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C6"
+   },
+   {
+    "pitch": 81,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A5"
+   },
+   {
+    "pitch": 79,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 79,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G5"
+   },
+   {
+    "pitch": 84,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C6"
+   },
+   {
+    "pitch": 79,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 82,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "Bb5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 72,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 81,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 73,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C#5"
+   },
+   {
+    "pitch": 70,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "Bb4"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 79,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 69,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 79,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 81,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A5"
+   },
+   {
+    "pitch": 86,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D6"
+   },
+   {
+    "pitch": 84,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C6"
+   },
+   {
+    "pitch": 82,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "Bb5"
+   },
+   {
+    "pitch": 81,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A5"
+   },
+   {
+    "pitch": 85,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C#6"
+   },
+   {
+    "pitch": 88,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E6"
+   },
+   {
+    "pitch": 85,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C#6"
+   },
+   {
+    "pitch": 83,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "B5"
+   },
+   {
+    "pitch": 81,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 81,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A5"
+   },
+   {
+    "pitch": 82,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "Bb5"
+   },
+   {
+    "pitch": 81,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A5"
+   },
+   {
+    "pitch": 79,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G5"
+   },
+   {
+    "pitch": 73,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C#5"
+   },
+   {
+    "pitch": 69,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 79,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G5"
+   },
+   {
+    "pitch": 81,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 82,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "Bb5"
+   },
+   {
+    "pitch": 79,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 81,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 79,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 72,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C5"
+   },
+   {
+    "pitch": 70,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "Bb4"
+   },
+   {
+    "pitch": 67,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 70,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "Bb4"
+   },
+   {
+    "pitch": 67,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 70,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "Bb4"
+   },
+   {
+    "pitch": 69,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 69,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 72,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C5"
+   },
+   {
+    "pitch": 69,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 72,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 79,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G5"
+   },
+   {
+    "pitch": 81,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 72,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C5"
+   },
+   {
+    "pitch": 67,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 70,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "Bb4"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 81,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A5"
+   },
+   {
+    "pitch": 79,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 72,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C5"
+   },
+   {
+    "pitch": 69,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 70,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "Bb4"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 72,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C5"
+   },
+   {
+    "pitch": 67,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G4"
+   },
+   {
+    "pitch": 70,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "Bb4"
+   },
+   {
+    "pitch": 72,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "C5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 79,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "G5"
+   },
+   {
+    "pitch": 81,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A5"
+   },
+   {
+    "pitch": 77,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "F5"
+   },
+   {
+    "pitch": 76,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "E5"
+   },
+   {
+    "pitch": 69,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "A4"
+   },
+   {
+    "pitch": 74,
+    "ticks": 6,
+    "syllable": "",
+    "spelling": "D5"
+   }
+  ],
+  "delay": 864
+ }
+]

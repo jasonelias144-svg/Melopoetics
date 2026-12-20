@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>At the keys · Melopoetics</title>
+<link rel="stylesheet" href="keys.css">
+</head><body>
+<header><span>Melopoetics</span><span>Study XXXIV</span></header>
+<main>
+<p class="sr" id="status" role="status"></p>
+<p id="fault" role="alert" hidden></p>
+
+ <div class="spread" id="keysHead"><h1>At the keys</h1><button class="minor" id="allOff">All notes off</button></div>
+ <p class="note" id="keyNote">Play four notes to change the call. Lock it to play freely without replacing your melody.</p>
+ <div class="four" id="palette"><button data-preset="nib">Quill</button><button data-preset="clear">Pipe</button><button data-preset="gallery">Gallery</button><button data-preset="breath">Choir</button></div>
+ <div id="ivory" role="group" aria-label="Playable piano keyboard"></div>
+ <div class="spread under">
+  <button id="lower" class="minor" aria-label="One octave lower">− Octave</button>
+  <output id="pName" aria-live="off"></output>
+  <button id="higher" class="minor" aria-label="One octave higher">+ Octave</button>
+ </div>
+ <div class="spread tune"><h2>A four-note call</h2><div class="grouped"><button id="holdCall" class="minor" aria-pressed="false">Lock</button><button id="resetWave" class="minor">Reset</button></div></div>
+ <div class="four" id="call"></div>
+ <div class="spread readout"><output id="intervals" aria-label="Signed intervals in semitones"></output><button id="audition">Play call</button></div>
+ <div class="duo"><button class="primary" id="reply">Hear the reply</button><button id="fresh">New reply</button></div>
+ <div class="frame">
+  <div id="exchange" aria-label="Three bars of music"></div>
+  <div class="spread"><h2>Shape the sound</h2><span id="patchName" class="micro"></span></div>
+  <div id="sliders">
+   <label>Attack<input type="range" id="a" aria-label="Attack in milliseconds" min="1" max="550" step="1"><output for="a" id="a-out"></output></label>
+   <label>Decay<input type="range" id="d" aria-label="Decay in milliseconds" min="1" max="900" step="1"><output for="d" id="d-out"></output></label>
+   <label>Sustain<input type="range" id="s" aria-label="Sustain percent" min="0" max="100" step="1"><output for="s" id="s-out"></output></label>
+   <label>Release<input type="range" id="r" aria-label="Release in milliseconds" min="1" max="1600" step="1"><output for="r" id="r-out"></output></label>
+   <label id="spreadRow">Spread<input type="range" id="width" aria-label="Choir detuning amount" min="0" max="240" step="1"><output for="width" id="width-out"></output></label>
+   <label>Pulse<input type="range" id="pulse" min="48" max="128" step="1" value="75" aria-label="Tempo in quarter notes per minute"><output for="pulse" id="pulse-out"></output></label>
+  </div>
+  <p class="note">Each change applies to your next attack or replay. Spread moves the two outer ranks of the choir slightly apart in pitch.</p>
+  <h2>The 400 ms rest</h2>
+  <div id="envelope"></div>
+  <p class="note" id="tail"></p>
+  <div class="duo"><button id="quick">30 ms release</button><button id="linger">900 ms release</button></div>
+  <button id="gap" class="primary">Play the rest study</button>
+  <p>Count from the last note in one bar to the first note of the next. Only the release changes between the two tests. The rest stays an eighth at 75 beats a minute, independent of your call’s tempo.</p>
+  <p class="note">After Printz, <i>Phrynis</i> II, p. 60. Take the first half of a long note and give it to silence.</p>
+  <h2>Keep this answer</h2>
+  <p id="description">Your call sounds alone, then with a new line below it. In the third bar that line rises an octave. Both save buttons preserve this same take. The WAV captures the instrument. The MIDI holds the two parts for editing.</p>
+  <div class="duo"><button id="saveWav">Save WAV</button><button id="saveMidi">Save MIDI</button></div>
+  <button id="saveRecipe">Save notes and settings</button>
+  <label class="load">Open saved settings<input type="file" id="loadRecipe" accept="application/json,.json"></label>
+  <div id="saved" role="status" class="note"></div>
+  <details><summary>Play on a computer</summary><p>Use A W S E D F T G Y H U J K for the keys from C to the next C. Escape cuts off the sound. The notes stay on this page until you reload or leave. Export a take to keep it.</p></details>
+ </div>
+
+</main>
+<footer>Equal in song and ready to answer.</footer>
+<script src="voice.js"></script>
+<script src="reply.js"></script>
+<script src="keys.js"></script>
+</body></html>

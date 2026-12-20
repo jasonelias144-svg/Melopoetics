@@ -1,0 +1,24 @@
+{
+  "format": "melopoetics/pair-1",
+  "call": [
+    62,
+    65,
+    69,
+    67
+  ],
+  "answer": [
+    58,
+    57,
+    60,
+    64
+  ],
+  "preset": "nib",
+  "controls": {
+    "a": 2,
+    "d": 104,
+    "s": 26,
+    "r": 30,
+    "width": 100,
+    "pulse": 75
+  }
+}
