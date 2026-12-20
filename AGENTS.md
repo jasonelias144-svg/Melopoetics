@@ -16,19 +16,27 @@ handbook; they never loosen it.
 
 - **What it is:** the project's music research, by the founder and Codex
   (README.md); the plan is in `docs/RESEARCH_PLAN.md`.
-- **Test:** none yet. Code arrives with its own tests, and they run in CI.
+- **Test:** the jobs in `.github/workflows/test.yml`: `tools/check_provenance.py`,
+  the figure study's unit tests, and the two Node packages' tests.
 - **Merge method:** merge commit.
 
 ## Rules specific to this repository
 
+- **Copied files keep their provenance.** `PROVENANCE.json` records where each
+  copied file came from and its SHA-256. A deliberate change updates its entry,
+  with the reason in `changed`, in the same pull request.
+- **No links to unauthorized copies of books.** Cite the book, edition and
+  printed pages instead.
 - **Book II of the Well-Tempered Clavier stays out of development.** Do not use
   it to choose examples, set thresholds or tune a method. It is reserved for
   the independent test (docs/RESEARCH_PLAN.md).
 - **Keep sources, measurements and interpretations apart.** A measurement
   never supplies an emotion label.
-- **Only small transcriptions and new work.** No book scans, recordings,
-  conversation records or listener data here. Private material stays in the
-  project Drive.
+- **No book scans, commercial recordings or listener data.** Small
+  transcriptions and new work only. Codex's own synthesized recordings and
+  readings may come here, as release files if they are large. What must stay
+  private (personal or financial data, other people's private information)
+  stays in the project Drive.
 - **No private links.** Codex's hosted apps and the Drive folders are private;
   do not link them from this repository.
 
