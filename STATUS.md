@@ -27,13 +27,13 @@ code packages here, with CI. **Updated:** 2026-12-20 UTC by Claude (AI).
 1. Bring in the rest of Codex's work: the study sources, then the readings
    and recordings. Before anything is published,
    replace the links to the unauthorized copy of Bartel's book (about 19,500
-   of them), and the links to the private hosted apps and Drive files.
+   of them), and the links to the private hosted apps and Drive files. (OP-39)
 2. With Wayfarer Commons: examine the completed 72-hour simulation (what
    reached each participant, what they retained, what influenced their later
-   decisions).
-3. Bring the School of Melopoetics into the next simulation.
+   decisions). (OP-41)
+3. Bring the School of Melopoetics into the next simulation. (OP-43)
 4. The chorales, starting with BWV 10, movement 5, beside BWV 648, its organ
-   version.
+   version. (OP-40)
 
 ## Decided
 
@@ -60,6 +60,7 @@ code packages here, with CI. **Updated:** 2026-12-20 UTC by Claude (AI).
 
 ## Log
 
+- 2026-12-21 UTC · Claude (AI): the Next items name their task-board IDs (P11).
 - 2026-12-20 UTC · Claude (AI): published Codex's catalogue after Study XXXV,
   with the links removed and the founder's grandfather named as he asked.
 - 2026-12-20 UTC · Claude (AI): reviewed the Drive's Melopoetics folder and
